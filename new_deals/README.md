@@ -1,14 +1,14 @@
 # New deals (beyond the original 49)
 
-Everything here was found after the starter brief, when the sample was widened from New England / New York / PJM to all US electric and gas utilities. **The original 49 deals are not in this folder** (see `../original_49_deals/`), except in the combined table, which puts all lists side by side.
+Deals beyond the starter brief, from widening the sample from New England / New York / PJM to all US electric and gas utilities. **The original 49 deals are not in this folder** (see `../original_49_deals/`), except in the combined table, which puts all lists side by side.
 
 | File | What it is | Status |
 |---|---|---|
 | `candidate_deals_verified.csv` | **Main file.** 35 new deals (`C01`–`C35`): foreign control changes, foreign minority stakes, a blocked foreign deal, and domestic PE/infrastructure-fund deals, plus domestic deals that were blocked or are pending. | 30 rows Y, 5 partial |
-| `candidate_deals_additions.csv` | 3 rows added later (`C36`–`C38`): Mountaineer Gas (WV), missed by both lists. 2005 sale to IGS/ArcLight, 2011 entry of iCON (London), 2021 sale to UGI. Same columns as the main file. | C36 N, C37 partial, C38 Y |
+| `candidate_deals_additions.csv` | 3 more rows (`C36`–`C38`): Mountaineer Gas (WV). 2005 sale to IGS/ArcLight, 2011 entry of iCON (London), 2021 sale to UGI. Same columns as the main file. | C36 N, C37 partial, C38 Y |
 | `domestic_mna_candidates.csv` | Control group: domestic **strategic** utility M&A since 2000 (`D01`–`D66`, `F01`–`F03`). | 61 rows Y, 2 partial; D46 is a duplicate of D44 and not counted |
 | `all_deals_combined.xlsx` (+ `.csv`) | All four lists in one 150-row table (the 49 + the 35 + the 3 + the 63), color-coded. | — |
-| `CHANGELOG_verification.md` | Corrections made while verifying these lists, and open coding questions. | — |
+| `CHANGELOG_verification.md` | Corrections with sources, and open coding questions. | — |
 
 ## Groups
 `candidate_deals_verified.csv`, column `group`:
@@ -19,16 +19,16 @@ Everything here was found after the starter brief, when the sample was widened f
 - E: domestic fund minority stake (1)
 - F: domestic deal blocked or pending (5)
 
-`domestic_mna_candidates.csv`: G1 completed strategic M&A; G2 blocked, terminated or pending; G4_domestic_fund for PE deals found along the way (SEMCO 2007, New Mexico Gas 2009/2014, all Lindsay Goldberg).
+`domestic_mna_candidates.csv`: G1 completed strategic M&A; G2 blocked, terminated or pending; G4_domestic_fund for private equity deals (SEMCO 2007, New Mexico Gas 2009/2014, all Lindsay Goldberg).
 
 ## Coding of ownership country
 - `control_country` (main coding): headquarters country of whoever makes the decisions, i.e. the strategic buyer's parent, or the fund's GP/manager.
 - `manager_registered_country`: where the manager or acquisition vehicle is registered, for robustness checks.
 - `known_foreign_lp`: known foreign investors in the fund (`unknown` if not found, `n/a` for strategic or listed buyers).
-- Cells containing "guess" are inferences without a source.
+- Cells containing "unverified" are inferences without a source document.
 
 ## Verification standard (same as for the 49)
-`Y`: a primary source (SEC filing, regulator order or release, or a party's own announcement) supports the closing date or regulator decision date. `partial`: the year is supported but the exact date or the stake split relies on a secondary source. `N`: not yet checked.
+`Y`: a primary source (SEC filing, regulator order or release, or a party's own announcement) supports the closing date or regulator decision date. `partial`: the year is supported but the exact date or the stake split relies on a secondary source. `N`: no primary source for the closing.
 
 ## Combined table colors (`all_deals_combined.xlsx`)
 Font color: black = the original 49 (40 rows), blue = new (91 rows), red = blocked/terminated or out of scope (19 rows: 5 water, Pine Tree, the D46 duplicate, 12 blocked/terminated). Red overrides the other colors. Bold = ambiguous coding (8 rows, see the `Ambiguous` sheet). Pending or partly closed deals (45 AES, C35 TXNM, C13 Duke Florida) are not red. `related_rows` links different transactions involving the same utility; `Duplicate_check` lists them.

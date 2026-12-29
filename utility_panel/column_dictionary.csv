@@ -1,0 +1,130 @@
+column,group,type,non_missing_rows,description
+utility_id_eia,key,Int64,96399,"EIA utility ID. 99999 is an EIA adjustment row, not a company"
+state,key,str,96399,"Two-letter state code; PR, VI, GU and AS also appear"
+year,key,int32,96399,Report year
+utility_name_eia,EIA-861,string,96399,Utility name as reported that year
+entity_type,EIA-861,string,95414,"EIA ownership type (Investor Owned, Cooperative, Municipal, Retail Power Marketer, Behind the Meter, ...)"
+short_form,EIA-861,bool,96399,"True if the utility filed the short form EIA-861S (2012 on): totals only, no class or service split"
+eia_adjustment_row,EIA-861,boolean,96399,True for EIA state adjustment rows (ID 99999). Drop before utility-level work
+nerc_region,EIA-861,category,40252,NERC region
+ba_codes,EIA-861,string,96399,"Balancing authority codes, separated by semicolons"
+distribution_activity,EIA-861,boolean,40252,Utility reports distribution activity (from 2007)
+transmission_activity,EIA-861,boolean,40252,Utility reports transmission activity (from 2007)
+generation_activity,EIA-861,boolean,40252,Utility reports generation activity (from 2007)
+customers_distribution,EIA-861,Int64,81589,Customers (served by the wires company: bundled + delivery-only)
+mwh_distribution,EIA-861,float64,81552,"Sales, MWh (served by the wires company: bundled + delivery-only)"
+revenue_usd_distribution,EIA-861,float64,81552,"Revenue, US dollars (served by the wires company: bundled + delivery-only)"
+customers_bundled,EIA-861,Int64,81455,Customers (supplied with both energy and delivery)
+mwh_bundled,EIA-861,float64,81453,"Sales, MWh (supplied with both energy and delivery)"
+revenue_usd_bundled,EIA-861,float64,81453,"Revenue, US dollars (supplied with both energy and delivery)"
+customers_delivery_only,EIA-861,Int64,1875,Customers (delivery only; the energy is bought from another seller)
+mwh_delivery_only,EIA-861,float64,1840,"Sales, MWh (delivery only; the energy is bought from another seller)"
+revenue_usd_delivery_only,EIA-861,float64,1840,"Revenue, US dollars (delivery only; the energy is bought from another seller)"
+customers_energy_only,EIA-861,Int64,15148,"Customers (energy only, sold over another company's wires)"
+mwh_energy_only,EIA-861,float64,15148,"Sales, MWh (energy only, sold over another company's wires)"
+revenue_usd_energy_only,EIA-861,float64,15148,"Revenue, US dollars (energy only, sold over another company's wires)"
+avg_price_bundled_cents_kwh,EIA-861,float64,81232,"All customers: average bundled price, cents per kWh = bundled revenue / bundled MWh"
+res_customers_distribution,EIA-861,Int64,62185,Residential customers (served by the wires company: bundled + delivery-only)
+res_mwh_distribution,EIA-861,float64,62186,"Residential sales, MWh (served by the wires company: bundled + delivery-only)"
+res_revenue_usd_distribution,EIA-861,float64,62186,"Residential revenue, US dollars (served by the wires company: bundled + delivery-only)"
+res_customers_bundled,EIA-861,Int64,62090,Residential customers (supplied with both energy and delivery)
+res_mwh_bundled,EIA-861,float64,62091,"Residential sales, MWh (supplied with both energy and delivery)"
+res_revenue_usd_bundled,EIA-861,float64,62091,"Residential revenue, US dollars (supplied with both energy and delivery)"
+res_customers_delivery_only,EIA-861,Int64,1687,Residential customers (delivery only; the energy is bought from another seller)
+res_mwh_delivery_only,EIA-861,float64,1688,"Residential sales, MWh (delivery only; the energy is bought from another seller)"
+res_revenue_usd_delivery_only,EIA-861,float64,1688,"Residential revenue, US dollars (delivery only; the energy is bought from another seller)"
+res_avg_price_bundled_cents_kwh,EIA-861,float64,60656,"Residential average bundled price, cents per kWh = bundled revenue / bundled MWh"
+reliability_standard,EIA-861 reliability,str,13142,ieee_standard or other_standard: which definition the SAIDI/SAIFI values use (reliability data start in 2013)
+reliability_customers,EIA-861 reliability,float64,13135,Customers in the reliability table
+saidi_w_med,EIA-861 reliability,float64,12921,"SAIDI, minutes, with major event days"
+saidi_wo_med,EIA-861 reliability,float64,11646,"SAIDI, minutes, without major event days"
+saifi_w_med,EIA-861 reliability,float64,11968,"SAIFI, interruptions, with major event days"
+saifi_wo_med,EIA-861 reliability,float64,10666,"SAIFI, interruptions, without major event days"
+caidi_w_med,EIA-861 reliability,float64,11914,"CAIDI, minutes, with major event days"
+caidi_wo_med,EIA-861 reliability,float64,10583,"CAIDI, minutes, without major event days"
+outages_recorded_automatically,EIA-861 reliability,boolean,12984,Outages are recorded automatically
+customers_source,EIA-861,str,96399,"Where the customer count comes from: EIA-861 sales tables (via PUDL) or, for Texas wires companies, the raw reliability or Delivery_Companies sheet"
+utility_id_ferc1,parent (FERC Form 1 page 102),float64,4806,FERC Form 1 respondent ID (PUDL numbering)
+utility_name_ferc1,parent (FERC Form 1 page 102),str,4806,Respondent name in Form 1
+parent_ultimate_parent,parent (FERC Form 1 page 102),str,4928,"Ultimate controlling party at year end; ""(self/independent)"" means no parent"
+parent_control_country,parent (FERC Form 1 page 102),str,4928,Headquarters country of the controlling party (main coding)
+parent_foreign_control,parent (FERC Form 1 page 102),str,4928,"Y = controlling party is foreign, N = US. Blank = no parent record or a joint venture coded ""mixed"""
+parent_parent_type,parent (FERC Form 1 page 102),str,4928,"Type of controlling party (strategic_listed, infra_fund, sovereign_fund, cooperative, self, ...)"
+parent_ownership_pct,parent (FERC Form 1 page 102),float64,3472,"Percent held by the controlling party. For most consortia, the largest holder only"
+parent_manager_registered_country,parent (FERC Form 1 page 102),str,4202,Country where the manager or acquisition vehicle is registered (robustness)
+parent_known_foreign_lp,parent (FERC Form 1 page 102),str,4200,Known foreign investors behind the owner
+parent_foreign_minority_holder,parent (FERC Form 1 page 102),str,60,Foreign holders that do not control the utility
+parent_foreign_minority_country,parent (FERC Form 1 page 102),str,60,Their countries
+parent_foreign_minority_pct,parent (FERC Form 1 page 102),float64,59,Their combined percent; blank if not known
+parent_assignment,parent (FERC Form 1 page 102),str,4928,"How the row was coded: rule, manual, reviewed, ... Inferred rows are flagged in parent_guess"
+parent_guess,parent (FERC Form 1 page 102),str,16,"Y = the parent is inferred without a source document (16 rows, all coded US)"
+state_choice_status,state reform (rules in force on July 1),str,96371,"Retail choice: full, limited, closed_to_new or none"
+state_choice_res,state reform (rules in force on July 1),float64,96371,"Residential choice: 0 none, 1 partial, 2 full"
+state_choice_nonres,state reform (rules in force on July 1),float64,96371,"Non-residential choice: 0 none, 1 partial, 2 full"
+state_choice_full,state reform (rules in force on July 1),float64,96371,1 if status is full
+state_choice_any,state reform (rules in force on July 1),float64,96371,1 if status is full or limited
+state_ever_enacted,state reform (rules in force on July 1),float64,96371,1 if the state ever passed a retail choice law or order
+state_cca_active,state reform (rules in force on July 1),float64,96371,1 for California from 2010 (community choice aggregation)
+state_gen_policy,state reform (rules in force on July 1),str,96371,"State policy on separating generation; ""none found"" does not prove there was none"
+state_nonutility_supply_pct,state reform (rules in force on July 1),float64,96371,Percent of retail MWh sold by energy-only sellers
+state_iou_self_supply_pct,state reform (rules in force on July 1),float64,86813,"Average self-supply ratio of investor-owned utilities, percent, weighted by delivered MWh. Blank for TX and NE"
+state_iou_self_supply_coverage_pct,state reform (rules in force on July 1),float64,92399,Percent of investor-owned delivered MWh behind the previous column
+state_iou_own_gen_pct_of_state_gen,state reform (rules in force on July 1),float64,92399,Generation owned by investor-owned utilities as a percent of generation in the state
+state_iou_own_gen_level,state reform (rules in force on July 1),str,96371,"Self-supply level: high (>= 1/3), middle (10% to 1/3), low (< 10%)"
+utility_choice_applies,state reform (rules in force on July 1),Int64,61854,1 if customers of this utility can choose a retailer under the state rule; blank if not determined
+utility_choice_basis,state reform (rules in force on July 1),str,96399,Reason for utility_choice_applies
+utility_ever_delivery_only,state reform (rules in force on July 1),bool,96399,True if the utility ever reports delivery-only sales
+utility_choice_full,state reform (rules in force on July 1),Int64,61854,utility_choice_applies x state_choice_full. Recommended for utility-level work
+correction_note,corrections,str,96399,Basis for a corrected parent value; empty otherwise
+behind_the_meter_row,corrections,bool,96399,True for rooftop solar (behind-the-meter) companies
+us_territory_row,corrections,bool,96399,True for US territories
+eia_anomaly_flag,corrections,str,96399,Known anomaly in the EIA filing
+customers_clean_method,corrections,str,96399,"How customers_distribution_clean was set, if not a plain copy"
+customers_distribution_clean,corrections,float64,78686,"Cleaned distribution customers. Recommended for totals and shares. Blank for adjustment, territory and behind-the-meter rows; Niagara Mohawk 2001-02 and NYSEG 2001 use the 2003 delivery-only count"
+mkt_retail_market_flag,state market concentration,str,96371,"Read before using retail HHI. ""ok"" = usable; other values name the problem"
+mkt_retail_res_flag,state market concentration,str,96371,Same for the residential market
+mkt_sales_twh,state market concentration,float64,96371,"Retail sales in the state by identified sellers, TWh"
+mkt_competitive_supply_pct,state market concentration,float64,96371,Percent of sales by competitive retailers
+mkt_res_competitive_supply_pct,state market concentration,float64,96371,"Same, residential"
+mkt_nonres_competitive_supply_pct,state market concentration,float64,96371,"Same, non-residential"
+mkt_cca_supply_pct,state market concentration,float64,96371,Percent of sales by community choice aggregators
+mkt_all_hhi,state market concentration,float64,96371,HHI over all sellers including utilities. Without retail choice it only reflects the number of utilities
+mkt_retail_hhi,state market concentration,float64,38957,"HHI of competitive retailers by MWh, affiliates grouped (0 to 10,000)"
+mkt_retail_hhi_low,state market concentration,float64,38957,Lower bound: unidentified sales treated as many tiny sellers
+mkt_retail_hhi_high,state market concentration,float64,38957,Upper bound: unidentified sales given to the largest seller
+mkt_retail_hhi_ungrouped,state market concentration,float64,38957,Retail HHI without grouping affiliates
+mkt_retail_n_sellers,state market concentration,float64,38957,Number of competitive retail groups (many are tiny)
+mkt_retail_n_sellers_1pct,state market concentration,float64,38957,Number of retail groups with at least 1 percent
+mkt_retail_top1_name,state market concentration,str,38957,Largest competitive retail group
+mkt_retail_top1_pct,state market concentration,float64,38957,"Its share, percent"
+mkt_retail_top3_pct,state market concentration,float64,38957,"Share of the top three, percent"
+mkt_retail_affiliate_pct,state market concentration,float64,38957,Percent of competitive sales by retailers that share a parent with a wires company in the state
+mkt_retail_unidentified_pct,state market concentration,float64,38957,Percent of competitive sales that EIA does not assign to a seller
+mkt_retail_res_hhi,state market concentration,float64,31673,Residential retail HHI by MWh
+mkt_retail_res_hhi_customers,state market concentration,float64,31673,Residential retail HHI by customers
+mkt_retail_res_n_sellers_1pct,state market concentration,float64,31673,Residential retail groups with at least 1 percent
+mkt_retail_res_top3_pct,state market concentration,float64,31673,"Residential share of the top three, percent"
+mkt_retail_nonres_hhi,state market concentration,float64,38761,Non-residential retail HHI by MWh
+mkt_cap_total_gw,state market concentration,float64,96371,"Total generating capacity (storage excluded) in the state, GW"
+mkt_cap_hhi,state market concentration,float64,96371,"HHI of owners by generating capacity (storage excluded), affiliates grouped. Biased low: many project companies are not linked to a parent"
+mkt_cap_hhi_ungrouped,state market concentration,float64,96371,"Same, affiliates not grouped"
+mkt_cap_top1_pct,state market concentration,float64,96371,"Share of the largest owner, percent"
+mkt_cap_top1_name,state market concentration,str,96371,Largest owner
+mkt_cap_top3_pct,state market concentration,float64,96371,"Share of the top three owners, percent"
+mkt_cap_effective_owners,state market concentration,float64,96371,"10,000 / HHI"
+mkt_firm_total_gw,state market concentration,float64,96371,"Total capacity without wind, solar and storage in the state, GW"
+mkt_firm_hhi,state market concentration,float64,96371,"HHI of owners by capacity without wind, solar and storage, affiliates grouped. Biased low: many project companies are not linked to a parent"
+mkt_firm_hhi_ungrouped,state market concentration,float64,96371,"Same, affiliates not grouped"
+mkt_firm_top1_pct,state market concentration,float64,96371,"Share of the largest owner, percent"
+mkt_firm_top1_name,state market concentration,str,96371,Largest owner
+mkt_firm_top3_pct,state market concentration,float64,96371,"Share of the top three owners, percent"
+mkt_firm_effective_owners,state market concentration,float64,96371,"10,000 / HHI"
+mkt_gen_total_twh,state market concentration,float64,89596,"Total net generation (from 2003) in the state, TWh"
+mkt_gen_hhi,state market concentration,float64,89596,"HHI of owners by net generation (from 2003), affiliates grouped. Biased low: many project companies are not linked to a parent"
+mkt_gen_hhi_ungrouped,state market concentration,float64,89596,"Same, affiliates not grouped"
+mkt_gen_top1_pct,state market concentration,float64,89596,"Share of the largest owner, percent"
+mkt_gen_top1_name,state market concentration,str,89596,Largest owner
+mkt_gen_top3_pct,state market concentration,float64,89596,"Share of the top three owners, percent"
+mkt_gen_effective_owners,state market concentration,float64,89596,"10,000 / HHI"
+utility_shopping_pct,utility shopping,float64,59067,Percent of MWh delivered by this utility that customers bought from another seller. Blank where Texas data are missing and for short-form rows
+utility_res_shopping_pct,utility shopping,float64,56762,"Same, residential"
