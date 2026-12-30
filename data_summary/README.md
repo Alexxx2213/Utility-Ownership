@@ -18,9 +18,9 @@ Control of a whole company changed, 2001 or later.
 
 One row is one utility in one state in one year. Outage data start in 2013.
 
-| Variable | Rows | Mean | Std. dev. | 10th pct. | Median | 90th pct. |
+| Variable | Observations (utility-state-years) | Mean | Std. dev. | 10th pct. | Median | 90th pct. |
 |---|---|---|---|---|---|---|
-| Customers | 78,551 | 46,350 | 252,091 | 295 | 3,900 | 44,758 |
+| Customers per utility | 78,551 | 46,350 | 252,091 | 295 | 3,900 | 44,758 |
 | Residential price, cents per kWh | 58,605 | 10.97 | 5.72 | 6.77 | 10.26 | 14.55 |
 | Outage minutes per customer, without major events | 11,640 | 139.5 | 233.7 | 20.9 | 98.6 | 282.2 |
 | Outage minutes per customer, with major events | 12,914 | 333.3 | 862.7 | 27.3 | 150.8 | 653.0 |
@@ -30,9 +30,9 @@ One row is one utility in one state in one year. Outage data start in 2013.
 
 One row is one company in one state in one year.
 
-| Variable | Rows | Mean | Std. dev. | 10th pct. | Median | 90th pct. |
+| Variable | Observations (utility-state-years) | Mean | Std. dev. | 10th pct. | Median | 90th pct. |
 |---|---|---|---|---|---|---|
-| Customers | 44,615 | 46,494 | 244,974 | 5 | 800 | 50,998 |
+| Customers per utility | 44,615 | 46,494 | 244,974 | 5 | 800 | 50,998 |
 | Residential price, dollars per thousand cubic feet | 37,120 | 11.62 | 4.61 | 6.57 | 10.96 | 17.35 |
 
 ## Electric utilities by owner, 2025

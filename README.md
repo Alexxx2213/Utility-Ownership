@@ -64,23 +64,23 @@ Deals link to both panels through EIA utility IDs. Investment data are not merge
 
 **Panels.** One observation is one utility in one state in one year. Companies that only resell electricity, and rows with no customers, are left out.
 
-| | Observations | Mean | Std. dev. | 10th percentile | Median | 90th percentile |
+| | Observations (utility-state-years) | Mean | Std. dev. | 10th percentile | Median | 90th percentile |
 |---|---|---|---|---|---|---|
 | **Electric, 2001-2025** | | | | | | |
-| Customers | 78,551 | 46,350 | 252,091 | 295 | 3,900 | 44,758 |
+| Customers per utility | 78,551 | 46,350 | 252,091 | 295 | 3,900 | 44,758 |
 | Residential price, cents per kWh | 58,605 | 11.0 | 5.7 | 6.8 | 10.3 | 14.6 |
 | Outage minutes per customer, without major storms | 11,640 | 139 | 234 | 21 | 99 | 282 |
 | Outage minutes per customer, with major storms | 12,914 | 333 | 863 | 27 | 151 | 653 |
 | Outages per customer, without major storms | 10,660 | 1.2 | 1.0 | 0.3 | 1.0 | 2.4 |
 | **Gas, 1997-2025** | | | | | | |
-| Customers | 44,615 | 46,494 | 244,974 | 5 | 800 | 50,998 |
+| Customers per utility | 44,615 | 46,494 | 244,974 | 5 | 800 | 50,998 |
 | Residential price, dollars per thousand cubic feet | 37,120 | 11.6 | 4.6 | 6.6 | 11.0 | 17.4 |
 
 Most utilities are small: the mean number of customers is far above the median. Outage data start in 2013. Prices are not adjusted for inflation.
 
 **Who owns the utilities, 2025.** Prices and outage minutes are medians.
 
-| | Observations | Customers (millions) | Residential price | Outage minutes, without major storms |
+| | Observations (utility-state-years) | Customers (millions) | Residential price | Outage minutes, without major storms |
 |---|---|---|---|---|
 | **Electric** | | | cents per kWh | |
 | Foreign-controlled | 24 | 10.2 | 22.3 | 109 |
@@ -112,6 +112,7 @@ The 29 include ALLETE and AES, which went to US-led groups with foreign members.
 - Nationally, 6% of electric customers have a foreign-controlled utility.
 - The share is highest in Maine (96%), Vermont (71%), Massachusetts (42%) and New York (39%).
 - Outside the Northeast, Washington (33%), Arizona (16%) and Louisiana (12%) stand out. Most states have none.
+- Gray means no foreign-controlled electric utility in 2025. Minority stakes and gas utilities are not shown.
 
 ### 3. Who the foreign owners are
 

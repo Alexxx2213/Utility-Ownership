@@ -57,15 +57,15 @@ def spread(part, items):
     return body
 
 
-HEAD = ["Variable", "Rows", "Mean", "Std. dev.", "10th pct.", "Median", "90th pct."]
+HEAD = ["Variable", "Observations (utility-state-years)", "Mean", "Std. dev.", "10th pct.", "Median", "90th pct."]
 table(f"Electric panel, {e.year.min()}-{e.year.max()}", "One row is one utility in one state in one year. Outage data start in 2013.", HEAD, spread("electric panel", [
-    ("Customers", e.customers_distribution_clean, 0),
+    ("Customers per utility", e.customers_distribution_clean, 0),
     ("Residential price, cents per kWh", e.price, 2),
     ("Outage minutes per customer, without major events", e.saidi_wo_med, 1),
     ("Outage minutes per customer, with major events", e.saidi_w_med, 1),
     ("Outages per customer, without major events", e.saifi_wo_med, 2)]))
 table(f"Gas panel, {g.year.min()}-{g.year.max()}", "One row is one company in one state in one year.", HEAD, spread("gas panel", [
-    ("Customers", g.n, 0), ("Residential price, dollars per thousand cubic feet", g.price, 2)]))
+    ("Customers per utility", g.n, 0), ("Residential price, dollars per thousand cubic feet", g.price, 2)]))
 
 # ---------------------------------------------------------------- owners in the last year
 PUBLIC = ["Cooperative", "Municipal", "Political Subdivision", "State", "Federal"]

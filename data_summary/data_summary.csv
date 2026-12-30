@@ -9,14 +9,14 @@ deals,Transmission,foreign_involved,2.0
 deals,Transmission,us_only,9.0
 deals,Total,foreign_involved,48.0
 deals,Total,us_only,110.0
-electric panel,Customers,rows,78551.0
-electric panel,Customers,mean,46350.2659
-electric panel,Customers,sd,252091.3845
-electric panel,Customers,p10,295.0
-electric panel,Customers,median,3900.0
-electric panel,Customers,p90,44758.0
-electric panel,Customers,min,1.0
-electric panel,Customers,max,6013740.0
+electric panel,Customers per utility,rows,78551.0
+electric panel,Customers per utility,mean,46350.2659
+electric panel,Customers per utility,sd,252091.3845
+electric panel,Customers per utility,p10,295.0
+electric panel,Customers per utility,median,3900.0
+electric panel,Customers per utility,p90,44758.0
+electric panel,Customers per utility,min,1.0
+electric panel,Customers per utility,max,6013740.0
 electric panel,"Residential price, cents per kWh",rows,58605.0
 electric panel,"Residential price, cents per kWh",mean,10.9694
 electric panel,"Residential price, cents per kWh",sd,5.7155
@@ -49,14 +49,14 @@ electric panel,"Outages per customer, without major events",median,1.03
 electric panel,"Outages per customer, without major events",p90,2.355
 electric panel,"Outages per customer, without major events",min,0.0
 electric panel,"Outages per customer, without major events",max,28.9
-gas panel,Customers,rows,44615.0
-gas panel,Customers,mean,46493.7664
-gas panel,Customers,sd,244974.4787
-gas panel,Customers,p10,5.0
-gas panel,Customers,median,800.0
-gas panel,Customers,p90,50998.0
-gas panel,Customers,min,1.0
-gas panel,Customers,max,5986139.0
+gas panel,Customers per utility,rows,44615.0
+gas panel,Customers per utility,mean,46493.7664
+gas panel,Customers per utility,sd,244974.4787
+gas panel,Customers per utility,p10,5.0
+gas panel,Customers per utility,median,800.0
+gas panel,Customers per utility,p90,50998.0
+gas panel,Customers per utility,min,1.0
+gas panel,Customers per utility,max,5986139.0
 gas panel,"Residential price, dollars per thousand cubic feet",rows,37120.0
 gas panel,"Residential price, dollars per thousand cubic feet",mean,11.6215
 gas panel,"Residential price, dollars per thousand cubic feet",sd,4.6132
