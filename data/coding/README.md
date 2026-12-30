@@ -14,6 +14,9 @@ Every decision that is not in the raw data is in one of these tables. The script
 | `retail_seller_groups*.csv`, `generation_owner_*.csv` | 6 | Which sellers and plant owners belong to the same group, and from which year |
 | `customer_count_fixes.csv`, `customer_count_flags.csv` | 7 | Known errors in EIA customer counts |
 | `pjm_extra_utilities.csv`, `pjm_minority_stakes.csv` | 9 | PJM area and foreign minority stakes |
-| `gas_foreign_control.csv`, `gas_duplicate_rows.csv` | 9 | Foreign owners of gas utilities; rows counted twice by EIA |
+| `gas_foreign_control.csv`, `gas_duplicate_rows.csv` | 9, 11 | Foreign owners of gas utilities in the Northeast and PJM; rows counted twice by EIA |
+| `gas_owner_spells.csv` | 11 | Owner of each gas company at the end of each year |
+| `gas_deal_ids.csv` | 11 | EIA-176 company IDs for each deal |
+| `gas_id_links.csv`, `gas_duplicate_customer_rows.csv` | 11 | Old and new IDs of the same company; years in which both report the same customers |
 
 `first_year` and `last_year` are inclusive. An empty `last_year` means it still holds. Patterns are regular expressions.

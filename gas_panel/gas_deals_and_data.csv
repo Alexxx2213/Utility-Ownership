@@ -1,0 +1,114 @@
+deal_id,year,utility,direction,operator_ids_eia,price_years_before,price_years_after,price_usable
+N30,2001,Citizens Communications Colorado gas,D->D,17602435CO,4,0,N
+N29,2001,Louisiana Gas Service,D->D,17608629LA,4,0,N
+95,2001,MCN Energy (MichCon) -> DTE Energy,D->D,17602431MI; 17609432MI,4,24,Y
+98,2002,"Conectiv (Delmarva, ACE) -> Pepco Holdings",D->D,17603352DE,5,23,Y
+9,2002,LG&E / KU,F->F,17608632KY,5,23,Y
+99,2002,Mississippi Valley Gas -> Atmos Energy,D->D,17619687MS,5,23,Y
+N02,2002,Montana Power transmission and distribution business,D->D,17609755MT,5,23,Y
+8,2002,Niagara Mohawk,D->F,17610204NY,5,23,Y
+N31,2002,North Carolina Gas Service,D->D,17610273NC,5,0,N
+97,2002,RGS Energy (RG&E) -> Energy East,D->D,17611639NY,5,23,Y
+100,2003,CILCORP (CILCO) -> Ameren,D->D,17602170IL,6,6,Y
+102,2003,"Citizens Communications Arizona electric & gas -> UniSource (UNS Electric, UNS Gas)",D->D,17620212AZ; 17698926AZ,6,22,Y
+101,2003,North Carolina Natural Gas -> Piedmont Natural Gas,D->D,17610274NC,6,0,N
+N28,2003,Southern Union Gas Texas distribution (Texas Gas Service),D->D,17617462TX,6,22,Y
+N09,2003,The Gas Company (Hawaii Gas),D->F,17615001HI,6,22,Y
+103,2004,Illinois Power -> Ameren,D->D,17606308IL,7,5,Y
+105,2004,"NUI Corp (Elizabethtown Gas, Elkton, Florida City Gas) -> AGL Resources",D->D,17602458FL; 17603892NJ; 17603902MD; 17672173NJ; 17680320MD,7,21,Y
+104,2004,TXU Gas distribution -> Atmos Energy,D->D,17617436TX; 17671662TX,7,21,Y
+106,2005,"Cheyenne Light, Fuel & Power -> Black Hills",D->D,17602261WY,8,20,Y
+85,2005,Mountaineer Gas Co (and Allegheny WV gas ops),D->D (fund),17600343WV; 17616239WV; 17672110WV; 17673240WV,8,20,Y
+110,2006,"Aquila Minnesota and Michigan gas -> WPS Resources (MERC, MGU)",D->D,17606411MN; 17609429MI; 17611464MN; 17676012MN,9,19,Y
+N27,2006,Aquila Missouri gas (Empire District Gas),D->D,17609601MO; 17672421MO,9,19,Y
+108,2006,"Cinergy (CG&E, PSI, ULH&P) -> Duke Energy",D->D,17602369OH; 17614007KY,9,19,Y
+109,2006,PG Energy -> UGI,D->D,17610893PA,9,11,Y
+50,2006,Rhode Island gas ops of New England Gas (Providence Gas etc.),D->F,17611447RI; 17681346RI; 17698114RI,9,19,Y
+51,2006,The Gas Company / Hawaii Gas,F->F (ambiguous),17615001HI,9,19,Y
+N137,2007,"CNG Holdings (Colorado Natural Gas, Missouri Gas Utility; now part of Summit Utilities)",D->D (fund),17673230MO; 17695270CO,6,18,Y
+112,2007,Cascade Natural Gas -> MDU Resources,D->D,17601966OR; 17602004WA,10,18,Y
+14,2007,"KeySpan: Brooklyn Union, KeySpan LI, Boston Gas, Colonial Gas",D->F,17601248MA; 17601391MA; 17601565NY; 17604829NH; 17605593MA; 17617823NY; 17675803NH,10,18,Y
+66,2007,"Kinder Morgan retail gas (SourceGas: CO, NE, WY, AR)",D->D (fund),17606722CO; 17617235NE; 17617525WY,10,9,Y
+111,2007,"Peoples Energy (Peoples Gas, North Shore Gas) -> WPS Resources (Integrys)",D->D,17610289IL; 17610960IL,10,18,Y
+148,2007,"SEMCO Energy (SEMCO Gas MI, ENSTAR AK) -> Cap Rock Holding (Continental Energy Systems, Macquarie)",D->D (fund),17602017AK; 17680223MI,10,18,Y
+114,2008,Aquila Colorado electric + IA/KS/NE/CO gas -> Black Hills,D->D,17600821CO; 17621809IA; 17631004NE; 17681028KS,11,17,Y
+N26,2008,Arkansas Western Gas,D->D (fund),17600512AR; 17671155AR,11,17,Y
+16,2008,"Energy East: CMP, NYSEG, RG&E, CNG, Southern CT Gas, Berkshire Gas",D->F,17601093MA; 17610199NY; 17611639NY; 17619018CT; 17619865CT; 17698117ME,11,17,Y
+N04,2008,EnergySouth (Mobile Gas),D->D,17617853AL,11,17,Y
+N05,2008,Intermountain Gas,D->D,17606391ID,11,17,Y
+116,2008,Northern Utilities + Granite State Gas Transmission -> Unitil,D->D,17600223NH; 17617891ME,11,17,Y
+115,2008,PPL Gas Utilities -> UGI,D->D,17650212PA; 17671661PA,11,9,Y
+117,2009,Florida Public Utilities -> Chesapeake Utilities,D->D,17604384FL,12,16,Y
+149,2009,"PNM Gas Services -> New Mexico Gas Co (Continental Energy Systems, Macquarie)",D->D (fund),17617270NM; 17673850NM,12,16,Y
+18,2009,Puget Sound Energy,D->F,17614608WA,12,16,Y
+20,2010,"CNG, Southern CT Gas, Berkshire Gas",F->D,17601093MA; 17619018CT; 17619865CT,13,15,Y
+68,2010,Dominion Peoples (PA),D->D (fund),17696419PA,9,15,Y
+19,2010,LG&E / KU,F->D,17608632KY,13,15,Y
+N34,2010,"Orwell, Northeast Ohio and Brainard gas companies",D->D,17695242OH; 17695266OH,10,15,Y
+86,2011,Mountaineer Gas Co (Mountaintop Energy Holdings LLC),D->F,17616239WV; 17672110WV; 17673240WV,14,14,Y
+119,2011,Nicor Gas -> AGL Resources,D->D,17610322IL,14,14,Y
+N21,2011,T.W. Phillips Gas and Oil,D->D (fund),17611093PA,14,11,Y
+53,2012,"Atmos Energy Missouri, Iowa, Illinois gas ops (Liberty Midstates)",D->F,17604076MO; 17614073IA; 17614075IL; 17675800IL; 17675801IA; 17675802MO; 17692927MO,15,13,Y
+120,2012,Constellation Energy (BGE) -> Exelon,D->D,17600813MD,15,13,Y
+24,2012,Granite State Electric + EnergyNorth Gas,F->F,17604829NH; 17675803NH,15,13,Y
+121,2012,NSTAR -> Northeast Utilities (Eversource),D->D,17615111MA,15,13,Y
+25,2012,SEMCO Energy Gas,D->F,17602017AK; 17680223MI,15,13,Y
+54,2013,Atmos Energy Georgia gas ops (Liberty Peach State),D->F,17614074GA; 17676210GA,16,12,Y
+27,2013,Central Hudson,D->F,17602168NY,16,12,Y
+N37,2013,Eastern Shore Gas (Sandpiper Energy),D->D,17676361MD,0,12,N
+69,2013,"Equitable Gas (PA, WV, KY)",D->D (fund),17604002KY; 17617502WV; 17676572KY; 17676573WV; 17696419PA,12,12,Y
+123,2013,Missouri Gas Energy -> Laclede Group (Spire),D->D,17606730MO; 17640418MO,16,1,N
+124,2013,"NV Energy (Nevada Power, Sierra Pacific) -> MidAmerican (Berkshire)",D->D,17612364NV,16,12,Y
+26,2013,"New England Gas, Fall River",D->F,17604115MA; 17610268MA,16,12,Y
+125,2014,Alabama Gas (Alagasco) -> Laclede Group (Spire),D->D,17600139AL,17,11,Y
+150,2014,New Mexico Gas Co -> TECO Energy,fund->D,17617270NM; 17673850NM,17,11,Y
+N142,2014,"ONE Gas (Oklahoma Natural Gas, Kansas Gas Service, Texas Gas Service; spin-off to shareholders)",D->D,17606727KS; 17617342OK; 17617462TX,17,11,Y
+28,2014,UNS Energy / Tucson Electric,D->F,17620212AZ; 17698926AZ,17,11,Y
+N36,2015,Energy West Wyoming (Cody),D->D,17602627WY,18,0,N
+127,2015,"Integrys (WPS, Peoples Gas, MERC, MGU, UPPCO already sold) -> Wisconsin Energy (WEC)",D->D,17606411MN; 17609429MI; 17610289IL; 17610960IL; 17611464MN; 17616599WI; 17616600MI; 17676012MN; 17694615WI,18,10,Y
+29,2015,"UIL: United Illuminating, CNG, SCG, Berkshire Gas",D->F,17601093MA; 17619018CT; 17619865CT,18,10,Y
+129,2016,"AGL Resources (Nicor, Atlanta Gas Light, others) -> Southern Company",D->D,17600626GA; 17602364TN; 17602458FL; 17603892NJ; 17603902MD; 17610322IL; 17651010VA; 17672173NJ; 17680320MD,19,9,Y
+131,2016,EnergySouth (Mobile Gas + Willmut Gas) -> Laclede Group (Spire),D->D,17614934MS; 17617853AL,19,9,Y
+128,2016,"Pepco Holdings (Pepco, Delmarva, ACE) -> Exelon",D->D,17603352DE,19,9,Y
+132,2016,Piedmont Natural Gas -> Duke Energy,D->D,17610027TN; 17616578SC; 17616579NC; 17699051NC,19,9,Y
+N24,2016,Pike County Light & Power,D->D,17617373PA,19,9,Y
+130,2016,Questar Gas -> Dominion,D->D,17611024ID; 17616302UT; 17616303WY,19,9,Y
+70,2016,SourceGas,fund->D,17600512AR; 17606722CO; 17617235NE; 17617525WY; 17671155AR,19,9,Y
+31,2016,"TECO Energy: Tampa Electric, Peoples Gas, New Mexico Gas",D->F,17610928FL; 17617270NM; 17673850NM,19,9,Y
+N22,2017,Arkansas Oklahoma Gas (A.O.G. Corp),D->D (fund),17604438AR; 17617034OK,20,8,Y
+N20,2017,Delta Natural Gas,D->D (fund),17619858KY,20,6,Y
+33,2017,Empire District Electric,D->F,17609601MO; 17672421MO,20,8,Y
+N18,2017,"Gas Natural Inc. (Energy West, Frontier, Bangor Gas, Ohio companies)",D->D (fund),17605164MT; 17674356MT; 17695242OH; 17695252ME; 17695260NC; 17695266OH,17,8,Y
+N140,2018,Centric Gas Services (Universal Natural Gas / UniGas),D->D (fund),17695406TX,18,7,Y
+135,2018,Elizabethtown Gas + Elkton Gas -> South Jersey Industries,D->D,17603892NJ; 17603902MD; 17672173NJ; 17680320MD,21,7,Y
+136,2018,Florida City Gas (Pivotal Utility) -> NextEra (FPL),D->D,17602458FL,21,7,Y
+35,2018,WGL / Washington Gas,D->F,17614606DC; 17616172MD; 17616173VA; 17671254VA,21,7,Y
+134,2018,Westar Energy + Great Plains Energy -> Evergy,D->D,,0,0,N
+57,2019,Puget Sound Energy (Puget Holdings) - Macquarie exit,F->F,17614608WA,22,6,Y
+138,2019,"SCANA (SCE&G, PSNC) -> Dominion",D->D,17611460NC; 17612669SC,22,6,Y
+56,2019,St. Lawrence Gas,F->F,17611894NY,22,6,Y
+139,2019,Vectren -> CenterPoint,D->D,17603288OH; 17606363IN; 17612718IN; 17694131OH,22,6,Y
+N06,2020,Columbia Gas of Massachusetts (now Eversource Gas Company of MA),D->D,17616558MA; 17680531MA,23,5,Y
+N38,2020,Elkton Gas,D->D,17603902MD; 17680320MD,23,5,Y
+72,2020,Peoples Natural Gas (PNG Companies),fund->D,17604002KY; 17611093PA; 17617502WV; 17619858KY; 17676572KY; 17676573WV; 17696419PA,19,5,Y
+N141,2021,Centric Infrastructure Group (Universal Natural Gas / UniGas),D->D (fund),17695406TX,21,4,Y
+N19,2021,Hearthstone Utilities (former Gas Natural Inc.),D->D (fund),17605164MT; 17674356MT; 17695242OH; 17695252ME; 17695260NC,21,4,Y
+87,2021,Mountaineer Gas Co (Mountaintop Energy Holdings LLC),F->D,17616239WV; 17672110WV; 17673240WV,24,4,Y
+74,2022,CenterPoint Arkansas + Oklahoma gas,D->D,17630119AR; 17630125OK; 17630127TX,25,3,Y
+N23,2022,"Corning Natural Gas Holding (Corning, Pike County Light & Power, Leatherstocking)",D->D (fund),17602998NY; 17617373PA,25,3,Y
+59,2022,Hawaii Gas,F->D (ambiguous),17615001HI,25,3,Y
+N07,2022,Hope Gas,D->D (fund),17654003WV,25,3,Y
+37,2022,Narragansett Electric (now Rhode Island Energy),F->D,17611447RI; 17681346RI; 17698114RI,25,3,Y
+N143,2023,ENSTAR Natural Gas and Alaska Pipeline Company,F->F,17602017AK,26,2,N
+N08,2023,Florida City Gas,D->D,17602458FL,26,2,N
+76,2023,Peoples Gas WV,D->D (fund),17617502WV; 17676573WV,26,0,N
+75,2023,"South Jersey Industries (South Jersey Gas, Elizabethtown Gas)",D->D (fund),17603892NJ; 17612684NJ; 17672173NJ,26,2,N
+41,2024,"Dominion gas utilities: East Ohio Gas, Questar Gas, PSNC",D->F,17603751OH; 17611024ID; 17611460NC; 17616302UT; 17616303WY; 17670317OH,27,1,N
+N139,2024,West Texas Gas downstream business (West Texas Gas Utility),D->D (fund),17622900TX; 17673180TX,27,1,N
+140,2025,Bangor Natural Gas -> Unitil,fund->D,17695252ME,24,0,N
+77,2025,CenterPoint Louisiana + Mississippi gas,D->D (fund),17614090LA; 17616555MS; 17630123LA; 17683433LA; 17683434MS; 17683435LA,28,0,N
+N144,2025,"Energy West Montana (Great Falls, Cut Bank, West Yellowstone)",fund->D,17605164MT; 17674356MT,28,0,N
+78,2025,Entergy New Orleans + Entergy Louisiana gas distribution,D->D (fund),17605318LA; 17610186LA; 17683072LA; 17683330LA,28,0,N
+N12,2025,Hughes Gas Resources (EPCOR Gas Texas),F->D,17695364TX,25,0,N
+N13,2025,Maine Natural Gas,F->D,17698117ME,23,0,N
+N25,2025,SiEnergy,fund->D,17695396TX,25,0,N

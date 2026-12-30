@@ -3,7 +3,7 @@
   Electric: US, every state, New England, and PJM. PJM = utilities that report the PJM balancing authority in any year from 2013,
   used for all years, plus five utilities that left the data before 2013.
   PJM only: customers in areas where a foreign investor owns a minority stake, including stakes in transmission companies.
-  Gas: whole states, EIA-176 customers, for New England, New York and the PJM states (hand-coded owners). Data end in 2024.
+  Gas: whole states, EIA-176 customers, for New England, New York and the PJM states (hand-coded owners). Data end in 2025.
 
 In:  build/eia861_panel.parquet, data/raw/pudl/core_eia176__yearly_gas_disposition_by_consumer.parquet,
      data/coding/pjm_*.csv, gas_*.csv

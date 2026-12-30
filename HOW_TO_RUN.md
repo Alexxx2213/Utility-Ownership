@@ -1,6 +1,6 @@
 # How to run
 
-One notebook, [`notebooks/run_all.ipynb`](notebooks/run_all.ipynb), rebuilds the utility panel, the owner of each utility and the foreign shares from the raw data. The raw data are in this repository, so nothing else has to be downloaded.
+One notebook, [`notebooks/run_all.ipynb`](notebooks/run_all.ipynb), rebuilds the electric utility panel, the gas panel, the owner of each utility and the foreign shares from the raw data. The raw data are in this repository, so nothing else has to be downloaded.
 
 You need Python 3.12 or newer, about 500 MB of disk space, and about one minute for the run.
 
@@ -52,6 +52,8 @@ Everything new goes to the folder `build/`, which is not uploaded to GitHub. The
 | File in `build/` | What it is |
 |---|---|
 | `eia861_panel.parquet` | The panel: 96,399 rows, 129 columns |
+| `gas_panel.parquet` | The gas panel: 47,290 rows, 74 columns |
+| `gas_foreign_share_by_state_year.csv`, `gas_deals_and_data.csv`, `gas_never_sold.csv` | Gas tables described in `gas_panel/` |
 | `parents_by_eia_id.csv`, `parents_by_ferc_id.csv` | Owner of each electric utility by year |
 | `state_reform.csv`, `market_concentration.csv` | State tables behind the `state_*` and `mkt_*` columns |
 | `foreign_shares.csv`, `pjm_ownership_by_year.csv` | Foreign shares by area and year |
@@ -73,6 +75,9 @@ A different version of pandas may change the bytes of a file, but not the values
 | `07_finish_panel.py` | Clean customer counts, final columns |
 | `08_comparison_group.py` | Which deals can be studied, and what to compare them with |
 | `09_foreign_shares.py` | Share of customers with a foreign-controlled utility |
+| `10_gas_panel.py` | Customers, volumes, revenue and prices by gas company, state and year |
+| `11_gas_owners.py` | Owner of each gas company, foreign shares, and which gas deals can be studied |
+| `12_data_summary.py` | Descriptive statistics of the deal list and both panels |
 
 `common.py` holds the folder names. `optional_download_ferc1.py` is not needed for the run.
 

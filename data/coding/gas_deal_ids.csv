@@ -1,0 +1,352 @@
+deal_id,operator_id_eia,first_year_new_owner,old_owner,new_owner
+1,17618610VT,1997,,Energir (Gaz Metro)
+N111,17602261WY,1997,,New Century Energies
+N111,17611459CO,1997,,New Century Energies
+N112,17602171IL,1997,,Ameren
+N112,17602900MO,1997,,Ameren
+N112,17613997IL,1997,,Ameren
+N112,17671862IL,1997,,Ameren
+N129,17614090LA,1997,,"CenterPoint Energy (Houston Industries, Reliant)"
+N129,17616555MS,1997,,"CenterPoint Energy (Houston Industries, Reliant)"
+N129,17616556TX,1997,,"CenterPoint Energy (Houston Industries, Reliant)"
+N129,17622739MN,1997,,"CenterPoint Energy (Houston Industries, Reliant)"
+N129,17630119AR,1997,,"CenterPoint Energy (Houston Industries, Reliant)"
+N129,17630123LA,1997,,"CenterPoint Energy (Houston Industries, Reliant)"
+N129,17630125OK,1997,,"CenterPoint Energy (Houston Industries, Reliant)"
+N129,17630127TX,1997,,"CenterPoint Energy (Houston Industries, Reliant)"
+N129,17683433LA,1997,,"CenterPoint Energy (Houston Industries, Reliant)"
+N129,17683434MS,1997,,"CenterPoint Energy (Houston Industries, Reliant)"
+N129,17683435LA,1997,,"CenterPoint Energy (Houston Industries, Reliant)"
+N104,17603352DE,1998,Delmarva Power & Light,Conectiv
+N106,17606336IA,1998,Interstate Power,Alliant Energy
+N106,17606402IL,1998,Interstate Power,Alliant Energy
+N106,17615027WI,1998,Wisconsin Power & Light (WPL Holdings),Alliant Energy
+N106,17616539MN,1998,Interstate Power,Alliant Energy
+N106,17616543IA,1998,IES Industries,Alliant Energy
+N106,17696331IA,1998,IES Industries,Alliant Energy
+N109,17611927CA,1998,Enova,Sempra Energy
+N109,17621931CA,1998,Pacific Enterprises,Sempra Energy
+N130,17601565NY,1998,Brooklyn Union Gas,KeySpan
+N130,17617823NY,1998,Long Island Lighting,KeySpan
+N101,17615111MA,1999,Commonwealth Energy System,NSTAR
+N102,17602170IL,1999,CILCORP,AES
+N83,17606024PA,1999,Pennsylvania Enterprises,Southern Union
+N83,17610893PA,1999,Pennsylvania Enterprises,Southern Union
+N98,17650918IA,1999,MidAmerican Energy Holdings,CalEnergy (MidAmerican Energy Holdings)
+N98,17650922IL,1999,MidAmerican Energy Holdings,CalEnergy (MidAmerican Energy Holdings)
+N98,17650924SD,1999,MidAmerican Energy Holdings,CalEnergy (MidAmerican Energy Holdings)
+N99,17610536NY,1999,Orange & Rockland,Consolidated Edison
+N99,17617373PA,1999,Orange & Rockland,Consolidated Edison
+6,17608632KY,2000,LG&E Energy,PowerGen
+89,17600915MI,2000,Northern States Power,Xcel Energy
+89,17602261WY,2000,New Century Energies,Xcel Energy
+89,17604005AZ,2000,Northern States Power,Xcel Energy
+89,17610336MN,2000,Northern States Power,Xcel Energy
+89,17611459CO,2000,New Century Energies,Xcel Energy
+89,17616567WI,2000,Northern States Power,Xcel Energy
+89,17619015ND,2000,Northern States Power,Xcel Energy
+91,17602705KY,2000,Columbia Energy,NiSource
+91,17610991VA,2000,Columbia Energy,NiSource
+91,17616232MD,2000,Columbia Energy,NiSource
+91,17616235OH,2000,Columbia Energy,NiSource
+91,17616236PA,2000,Columbia Energy,NiSource
+92,17601248MA,2000,Eastern Enterprises,KeySpan
+92,17601391MA,2000,Eastern Enterprises,KeySpan
+92,17605593MA,2000,Eastern Enterprises,KeySpan
+93,17601093MA,2000,Berkshire Energy,Energy East
+93,17619018CT,2000,CTG Resources,Energy East
+94,17603751OH,2000,Consolidated Natural Gas,Dominion Energy
+94,17610931PA,2000,Consolidated Natural Gas,Dominion Energy
+94,17654003WV,2000,Consolidated Natural Gas,Dominion Energy
+94,17670317OH,2000,Consolidated Natural Gas,Dominion Energy
+N84,17610268MA,2000,Providence Energy,Southern Union
+N84,17611447RI,2000,Providence Energy,Southern Union
+N84,17681346RI,2000,Providence Energy,Southern Union
+N84,17698114RI,2000,Providence Energy,Southern Union
+N85,17601534RI,2000,Valley Resources,Southern Union
+N85,17614197RI,2000,Valley Resources,Southern Union
+N86,17604115MA,2000,Fall River Gas,Southern Union
+N87,17602792CT,2000,Yankee Energy System,Northeast Utilities (Eversource)
+N88,17616239WV,2000,Energy Corporation of America,Allegheny Energy
+N88,17672110WV,2000,Energy Corporation of America,Allegheny Energy
+N88,17673240WV,2000,Energy Corporation of America,Allegheny Energy
+N89,17606363IN,2000,Indiana Energy,Vectren
+N89,17612718IN,2000,SIGCORP,Vectren
+N90,17603288OH,2000,DPL Inc.,Vectren
+N90,17694131OH,2000,DPL Inc.,Vectren
+N91,17616597WI,2000,WICOR,WEC Energy Group (Wisconsin Energy)
+N92,17651010VA,2000,Consolidated Natural Gas,AGL Resources
+N93,17611460NC,2000,Public Service Co of North Carolina,SCANA
+N96,17650918IA,2000,CalEnergy (MidAmerican Energy Holdings),Berkshire Hathaway
+N96,17650922IL,2000,CalEnergy (MidAmerican Energy Holdings),Berkshire Hathaway
+N96,17650924SD,2000,CalEnergy (MidAmerican Energy Holdings),Berkshire Hathaway
+N97,17606308IL,2000,Illinova,Dynegy
+95,17602431MI,2001,MCN Energy,DTE Energy
+95,17609432MI,2001,MCN Energy,DTE Energy
+N29,17608629LA,2001,Citizens Communications,Atmos Energy
+N30,17602435CO,2001,Citizens Communications,Kinder Morgan
+8,17610204NY,2002,Niagara Mohawk,National Grid
+9,17608632KY,2002,PowerGen,E.ON
+97,17611639NY,2002,Rochester Gas & Electric (RGS Energy),Energy East
+98,17603352DE,2002,Conectiv,Pepco Holdings
+99,17619687MS,2002,Mississippi Valley Gas,Atmos Energy
+N02,17609755MT,2002,Montana Power,NorthWestern
+N31,17610273NC,2002,NUI,Piedmont Natural Gas
+100,17602170IL,2003,AES,Ameren
+101,17610274NC,2003,Progress Energy (CP&L),Piedmont Natural Gas
+102,17620212AZ,2003,Citizens Communications,UniSource Energy (UNS Energy)
+102,17698926AZ,2003,Citizens Communications,UniSource Energy (UNS Energy)
+N09,17615001HI,2003,Citizens Communications,K1 Ventures
+N28,17617462TX,2003,Southern Union,ONEOK
+103,17606308IL,2004,Dynegy,Ameren
+104,17617436TX,2004,TXU,Atmos Energy
+104,17671662TX,2004,TXU,Atmos Energy
+105,17602458FL,2004,NUI,AGL Resources
+105,17603892NJ,2004,NUI,AGL Resources
+105,17603902MD,2004,NUI,AGL Resources
+105,17672173NJ,2004,NUI,AGL Resources
+105,17680320MD,2004,NUI,AGL Resources
+106,17602261WY,2005,Xcel Energy,Black Hills
+85,17600343WV,2005,Allegheny Energy,IGS Utilities and ArcLight
+85,17616239WV,2005,Allegheny Energy,IGS Utilities and ArcLight
+85,17672110WV,2005,Allegheny Energy,IGS Utilities and ArcLight
+85,17673240WV,2005,Allegheny Energy,IGS Utilities and ArcLight
+N32,17620625CA,2005,Avista,Southwest Gas
+108,17602369OH,2006,Cinergy,Duke Energy
+108,17614007KY,2006,Cinergy,Duke Energy
+109,17610893PA,2006,Southern Union,UGI
+110,17606411MN,2006,Aquila (UtiliCorp),Integrys (WPS Resources)
+110,17609429MI,2006,Aquila (UtiliCorp),Integrys (WPS Resources)
+110,17611464MN,2006,Aquila (UtiliCorp),Integrys (WPS Resources)
+110,17676012MN,2006,Aquila (UtiliCorp),Integrys (WPS Resources)
+50,17611447RI,2006,Southern Union,National Grid
+50,17681346RI,2006,Southern Union,National Grid
+50,17698114RI,2006,Southern Union,National Grid
+51,17615001HI,2006,K1 Ventures,Macquarie Infrastructure
+N27,17609601MO,2006,Aquila (UtiliCorp),Empire District Electric
+N27,17672421MO,2006,Aquila (UtiliCorp),Empire District Electric
+111,17610289IL,2007,Peoples Energy,Integrys
+111,17610960IL,2007,Peoples Energy,Integrys
+112,17601966OR,2007,Cascade Natural Gas,MDU Resources
+112,17602004WA,2007,Cascade Natural Gas,MDU Resources
+14,17601248MA,2007,KeySpan,National Grid
+14,17601391MA,2007,KeySpan,National Grid
+14,17601565NY,2007,KeySpan,National Grid
+14,17604829NH,2007,KeySpan,National Grid
+14,17605593MA,2007,KeySpan,National Grid
+14,17617823NY,2007,KeySpan,National Grid
+14,17675803NH,2007,KeySpan,National Grid
+148,17602017AK,2007,SEMCO Energy,Continental Energy Systems
+148,17680223MI,2007,SEMCO Energy,Continental Energy Systems
+66,17606722CO,2007,Kinder Morgan,SourceGas
+66,17617235NE,2007,Kinder Morgan,SourceGas
+66,17617525WY,2007,Kinder Morgan,SourceGas
+N137,17673230MO,2007,,Summit Utilities (IIF)
+N137,17695270CO,2007,CNG Holdings,Summit Utilities (IIF)
+N33,17695252ME,2007,Sempra Energy,Gas Natural Inc. (Energy West)
+N33,17695260NC,2007,Sempra Energy,Gas Natural Inc. (Energy West)
+114,17600821CO,2008,Aquila (UtiliCorp),Black Hills
+114,17621809IA,2008,Aquila (UtiliCorp),Black Hills
+114,17631004NE,2008,Aquila (UtiliCorp),Black Hills
+114,17681028KS,2008,Aquila (UtiliCorp),Black Hills
+115,17650212PA,2008,PPL,UGI
+115,17671661PA,2008,PPL,UGI
+116,17600223NH,2008,NiSource,Unitil
+116,17617891ME,2008,NiSource,Unitil
+16,17601093MA,2008,Energy East,Iberdrola
+16,17610199NY,2008,Energy East (NYSEG),Iberdrola (Avangrid)
+16,17611639NY,2008,Energy East,Iberdrola (Avangrid)
+16,17619018CT,2008,Energy East,Iberdrola
+16,17619865CT,2008,Energy East,Iberdrola
+16,17698117ME,2008,Energy East,Iberdrola (Avangrid)
+N04,17617853AL,2008,EnergySouth,Sempra Energy
+N05,17606391ID,2008,Intermountain Industries,MDU Resources
+N26,17600512AR,2008,Southwestern Energy,SourceGas
+N26,17671155AR,2008,Southwestern Energy,SourceGas
+117,17604384FL,2009,Florida Public Utilities,Chesapeake Utilities
+149,17617270NM,2009,PNM Resources,Continental Energy Systems
+149,17673850NM,2009,PNM Resources,Continental Energy Systems
+18,17614608WA,2009,Puget Energy,Puget Holdings (Macquarie-led consortium)
+19,17608632KY,2010,E.ON,PPL
+20,17601093MA,2010,Iberdrola,UIL Holdings
+20,17619018CT,2010,Iberdrola,UIL Holdings
+20,17619865CT,2010,Iberdrola,UIL Holdings
+68,17696419PA,2010,"Dominion Energy (Peoples) and EQT (Equitable), reported together","SteelRiver (Peoples) and EQT (Equitable), reported together"
+N34,17695242OH,2010,Private owners (Northeast Ohio Natural Gas),Gas Natural Inc.
+N34,17695266OH,2010,Private owners (Orwell Natural Gas),Gas Natural Inc.
+119,17610322IL,2011,Nicor,AGL Resources
+86,17616239WV,2011,IGS Utilities and ArcLight,iCON Infrastructure
+86,17672110WV,2011,IGS Utilities and ArcLight,iCON Infrastructure
+86,17673240WV,2011,IGS Utilities and ArcLight,iCON Infrastructure
+N21,17611093PA,2011,T.W. Phillips,PNG Companies (SteelRiver)
+120,17600813MD,2012,Constellation Energy (BGE),Exelon
+121,17615111MA,2012,NSTAR,Northeast Utilities (Eversource)
+24,17604829NH,2012,National Grid,Algonquin (Liberty)
+24,17675803NH,2012,National Grid,Algonquin (Liberty)
+25,17602017AK,2012,Continental Energy Systems,AltaGas
+25,17680223MI,2012,Continental Energy Systems,AltaGas
+53,17604076MO,2012,Atmos Energy,Algonquin (Liberty)
+53,17614073IA,2012,Atmos Energy,Algonquin (Liberty)
+53,17614075IL,2012,Atmos Energy,Algonquin (Liberty)
+53,17675800IL,2012,Atmos Energy,Algonquin (Liberty)
+53,17675801IA,2012,Atmos Energy,Algonquin (Liberty)
+53,17675802MO,2012,Atmos Energy,Algonquin (Liberty)
+53,17692927MO,2012,Atmos Energy,Algonquin (Liberty)
+123,17606730MO,2013,Energy Transfer (Southern Union),Laclede Group (Spire)
+123,17640418MO,2013,Energy Transfer (Southern Union),Laclede Group (Spire)
+124,17612364NV,2013,Sierra Pacific Resources (NV Energy),Berkshire Hathaway
+26,17604115MA,2013,Southern Union,Algonquin (Liberty)
+26,17610268MA,2013,Southern Union,Algonquin (Liberty)
+27,17602168NY,2013,CH Energy Group,Fortis
+54,17614074GA,2013,Atmos Energy,Algonquin (Liberty)
+54,17676210GA,2013,Atmos Energy,Algonquin (Liberty)
+69,17604002KY,2013,EQT (Equitable Resources),PNG Companies (SteelRiver)
+69,17617502WV,2013,EQT (Equitable Resources),PNG Companies (SteelRiver)
+69,17676572KY,2013,EQT (Equitable Resources),PNG Companies (SteelRiver)
+69,17676573WV,2013,EQT (Equitable Resources),PNG Companies (SteelRiver)
+69,17696419PA,2013,"SteelRiver (Peoples) and EQT (Equitable), reported together",PNG Companies (SteelRiver)
+N37,17676361MD,2013,,Chesapeake Utilities
+125,17600139AL,2014,Energen,Laclede Group (Spire)
+150,17617270NM,2014,Continental Energy Systems,TECO Energy
+150,17673850NM,2014,Continental Energy Systems,TECO Energy
+28,17620212AZ,2014,UniSource Energy (UNS Energy),Fortis
+28,17698926AZ,2014,UniSource Energy (UNS Energy),Fortis
+N142,17606727KS,2014,ONEOK,ONE Gas
+N142,17617342OK,2014,ONEOK,ONE Gas
+N142,17617462TX,2014,ONEOK,ONE Gas
+127,17606411MN,2015,Integrys (WPS Resources),WEC Energy Group
+127,17609429MI,2015,Integrys (WPS Resources),WEC Energy Group
+127,17610289IL,2015,Integrys,WEC Energy Group
+127,17610960IL,2015,Integrys,WEC Energy Group
+127,17611464MN,2015,Integrys (WPS Resources),WEC Energy Group
+127,17616599WI,2015,WPS Resources (Integrys),WEC Energy Group
+127,17616600MI,2015,WPS Resources (Integrys),WEC Energy Group
+127,17676012MN,2015,Integrys (WPS Resources),WEC Energy Group
+127,17694615WI,2015,WPS Resources (Integrys),WEC Energy Group
+29,17601093MA,2015,UIL Holdings,Iberdrola (Avangrid)
+29,17619018CT,2015,UIL Holdings,Iberdrola (Avangrid)
+29,17619865CT,2015,UIL Holdings,Iberdrola (Avangrid)
+N36,17602627WY,2015,Gas Natural Inc. (Energy West),Black Hills
+N39,17616539MN,2015,Alliant Energy,WEC Energy Group
+128,17603352DE,2016,Pepco Holdings,Exelon
+129,17600626GA,2016,AGL Resources,Southern Company
+129,17602364TN,2016,AGL Resources,Southern Company
+129,17602458FL,2016,AGL Resources,Southern Company
+129,17603892NJ,2016,AGL Resources,Southern Company
+129,17603902MD,2016,AGL Resources,Southern Company
+129,17610322IL,2016,AGL Resources,Southern Company
+129,17651010VA,2016,AGL Resources,Southern Company
+129,17672173NJ,2016,AGL Resources,Southern Company
+129,17680320MD,2016,AGL Resources,Southern Company
+130,17611024ID,2016,Questar,Dominion Energy
+130,17616302UT,2016,Questar,Dominion Energy
+130,17616303WY,2016,Questar,Dominion Energy
+131,17614934MS,2016,Sempra Energy,Spire
+131,17617853AL,2016,Sempra Energy,Spire
+132,17610027TN,2016,Piedmont Natural Gas,Duke Energy
+132,17616578SC,2016,Piedmont Natural Gas,Duke Energy
+132,17616579NC,2016,Piedmont Natural Gas,Duke Energy
+132,17699051NC,2016,Piedmont Natural Gas,Duke Energy
+31,17610928FL,2016,TECO Energy,Emera
+31,17617270NM,2016,TECO Energy,Emera
+31,17673850NM,2016,TECO Energy,Emera
+70,17600512AR,2016,SourceGas,Black Hills
+70,17606722CO,2016,SourceGas,Black Hills
+70,17617235NE,2016,SourceGas,Black Hills
+70,17617525WY,2016,SourceGas,Black Hills
+70,17671155AR,2016,SourceGas,Black Hills
+N24,17617373PA,2016,Consolidated Edison,Corning Natural Gas
+33,17609601MO,2017,Empire District Electric,Algonquin (Liberty)
+33,17672421MO,2017,Empire District Electric,Algonquin (Liberty)
+N11,17695364TX,2017,Hughes family,EPCOR
+N18,17605164MT,2017,Gas Natural Inc. (Energy West),BlackRock Real Assets
+N18,17674356MT,2017,Gas Natural Inc. (Energy West),BlackRock Real Assets
+N18,17695242OH,2017,Gas Natural Inc.,BlackRock Real Assets
+N18,17695252ME,2017,Gas Natural Inc. (Energy West),BlackRock Real Assets
+N18,17695260NC,2017,Gas Natural Inc. (Energy West),BlackRock Real Assets
+N18,17695266OH,2017,Gas Natural Inc.,BlackRock Real Assets
+N20,17619858KY,2017,Delta Natural Gas,PNG Companies (SteelRiver)
+N22,17604438AR,2017,Stephens family (A.O.G. Corp),Summit Utilities (IIF)
+N22,17617034OK,2017,Stephens family (A.O.G. Corp),Summit Utilities (IIF)
+135,17603892NJ,2018,Southern Company,South Jersey Industries
+135,17603902MD,2018,Southern Company,South Jersey Industries
+135,17672173NJ,2018,Southern Company,South Jersey Industries
+135,17680320MD,2018,Southern Company,South Jersey Industries
+136,17602458FL,2018,Southern Company,NextEra Energy
+35,17614606DC,2018,WGL Holdings,AltaGas
+35,17616172MD,2018,WGL Holdings,AltaGas
+35,17616173VA,2018,WGL Holdings,AltaGas
+35,17671254VA,2018,WGL Holdings,AltaGas
+N140,17695406TX,2018,Barnwell family (Centric Gas),Ara Partners
+138,17611460NC,2019,SCANA,Dominion Energy
+138,17612669SC,2019,SCANA,Dominion Energy
+139,17603288OH,2019,Vectren,CenterPoint Energy
+139,17606363IN,2019,Vectren,CenterPoint Energy
+139,17612718IN,2019,Vectren,CenterPoint Energy
+139,17694131OH,2019,Vectren,CenterPoint Energy
+56,17611894NY,2019,Enbridge (Consumers Gas),Algonquin (Liberty)
+57,17614608WA,2019,Puget Holdings (Macquarie-led consortium),Puget Holdings (Canadian pension consortium)
+72,17604002KY,2020,PNG Companies (SteelRiver),Essential Utilities
+72,17611093PA,2020,PNG Companies (SteelRiver),Essential Utilities
+72,17617502WV,2020,PNG Companies (SteelRiver),Essential Utilities
+72,17619858KY,2020,PNG Companies (SteelRiver),Essential Utilities
+72,17676572KY,2020,PNG Companies (SteelRiver),Essential Utilities
+72,17676573WV,2020,PNG Companies (SteelRiver),Essential Utilities
+72,17696419PA,2020,PNG Companies (SteelRiver),Essential Utilities
+N06,17616558MA,2020,NiSource,Northeast Utilities (Eversource)
+N06,17680531MA,2020,NiSource,Northeast Utilities (Eversource)
+N15,17625015MA,2020,Private owners (Blackstone Gas),Algonquin (Liberty)
+N38,17603902MD,2020,South Jersey Industries,Chesapeake Utilities
+N38,17680320MD,2020,South Jersey Industries,Chesapeake Utilities
+87,17616239WV,2021,iCON Infrastructure,UGI
+87,17672110WV,2021,iCON Infrastructure,UGI
+87,17673240WV,2021,iCON Infrastructure,UGI
+N138,17622900TX,2021,Davis family (West Texas Gas),Stonepeak
+N138,17673180TX,2021,Davis family (West Texas Gas),Stonepeak
+N141,17695406TX,2021,Ara Partners,BlackRock Real Assets
+N19,17605164MT,2021,BlackRock Real Assets,Hearthstone (Ullico)
+N19,17674356MT,2021,BlackRock Real Assets,Hearthstone (Ullico)
+N19,17695242OH,2021,BlackRock Real Assets,Hearthstone (Ullico)
+N19,17695252ME,2021,BlackRock Real Assets,Hearthstone (Ullico)
+N19,17695260NC,2021,BlackRock Real Assets,Hearthstone (Ullico)
+37,17611447RI,2022,National Grid,PPL
+37,17681346RI,2022,National Grid,PPL
+37,17698114RI,2022,National Grid,PPL
+59,17615001HI,2022,Macquarie Infrastructure,Argo Infrastructure Partners
+74,17630119AR,2022,"CenterPoint Energy (Houston Industries, Reliant)",Summit Utilities (IIF)
+74,17630125OK,2022,"CenterPoint Energy (Houston Industries, Reliant)",Summit Utilities (IIF)
+74,17630127TX,2022,"CenterPoint Energy (Houston Industries, Reliant)",Summit Utilities (IIF)
+N07,17654003WV,2022,Dominion Energy,Hearthstone (Ullico)
+N23,17602998NY,2022,Corning Natural Gas,Argo Infrastructure Partners
+N23,17617373PA,2022,Corning Natural Gas,Argo Infrastructure Partners
+75,17603892NJ,2023,South Jersey Industries,South Jersey Industries (IIF)
+75,17612684NJ,2023,South Jersey Industries,South Jersey Industries (IIF)
+75,17672173NJ,2023,South Jersey Industries,South Jersey Industries (IIF)
+76,17617502WV,2023,Essential Utilities,Hearthstone (Ullico)
+76,17676573WV,2023,Essential Utilities,Hearthstone (Ullico)
+N08,17602458FL,2023,NextEra Energy,Chesapeake Utilities
+N143,17602017AK,2023,AltaGas,TriSummit Utilities
+41,17603751OH,2024,Dominion Energy,Enbridge
+41,17611024ID,2024,Dominion Energy,Enbridge
+41,17611460NC,2024,Dominion Energy,Enbridge
+41,17616302UT,2024,Dominion Energy,Enbridge
+41,17616303WY,2024,Dominion Energy,Enbridge
+41,17670317OH,2024,Dominion Energy,Enbridge
+N139,17622900TX,2024,Stonepeak,Tailwater Capital
+N139,17673180TX,2024,Stonepeak,Tailwater Capital
+140,17695252ME,2025,Hearthstone (Ullico),Unitil
+77,17614090LA,2025,"CenterPoint Energy (Houston Industries, Reliant)",Delta Utilities (Bernhard Capital Partners)
+77,17616555MS,2025,"CenterPoint Energy (Houston Industries, Reliant)",Delta Utilities (Bernhard Capital Partners)
+77,17630123LA,2025,"CenterPoint Energy (Houston Industries, Reliant)",Delta Utilities (Bernhard Capital Partners)
+77,17683433LA,2025,"CenterPoint Energy (Houston Industries, Reliant)",Delta Utilities (Bernhard Capital Partners)
+77,17683434MS,2025,"CenterPoint Energy (Houston Industries, Reliant)",Delta Utilities (Bernhard Capital Partners)
+77,17683435LA,2025,"CenterPoint Energy (Houston Industries, Reliant)",Delta Utilities (Bernhard Capital Partners)
+78,17605318LA,2025,Entergy,Delta Utilities (Bernhard Capital Partners)
+78,17610186LA,2025,Entergy,Delta Utilities (Bernhard Capital Partners)
+78,17683072LA,2025,Entergy,Delta Utilities (Bernhard Capital Partners)
+78,17683330LA,2025,Entergy,Delta Utilities (Bernhard Capital Partners)
+N12,17695364TX,2025,EPCOR,NW Natural
+N13,17698117ME,2025,Iberdrola (Avangrid),Unitil
+N144,17605164MT,2025,Hearthstone (Ullico),NorthWestern
+N144,17674356MT,2025,Hearthstone (Ullico),NorthWestern
+N25,17695396TX,2025,Ridgewood Infrastructure,NW Natural

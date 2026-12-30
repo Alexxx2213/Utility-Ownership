@@ -1,0 +1,88 @@
+table,row,statistic,value
+deals,Electric,foreign_involved,16.0
+deals,Electric,us_only,18.0
+deals,Electric and gas,foreign_involved,12.0
+deals,Electric and gas,us_only,20.0
+deals,Gas,foreign_involved,18.0
+deals,Gas,us_only,63.0
+deals,Transmission,foreign_involved,2.0
+deals,Transmission,us_only,9.0
+deals,Total,foreign_involved,48.0
+deals,Total,us_only,110.0
+electric panel,Customers,rows,78551.0
+electric panel,Customers,mean,46350.2659
+electric panel,Customers,sd,252091.3845
+electric panel,Customers,p10,295.0
+electric panel,Customers,median,3900.0
+electric panel,Customers,p90,44758.0
+electric panel,Customers,min,1.0
+electric panel,Customers,max,6013740.0
+electric panel,"Residential price, cents per kWh",rows,58605.0
+electric panel,"Residential price, cents per kWh",mean,10.9694
+electric panel,"Residential price, cents per kWh",sd,5.7155
+electric panel,"Residential price, cents per kWh",p10,6.7686
+electric panel,"Residential price, cents per kWh",median,10.256
+electric panel,"Residential price, cents per kWh",p90,14.5514
+electric panel,"Residential price, cents per kWh",min,1.0
+electric panel,"Residential price, cents per kWh",max,127.4503
+electric panel,"Outage minutes per customer, without major events",rows,11640.0
+electric panel,"Outage minutes per customer, without major events",mean,139.4574
+electric panel,"Outage minutes per customer, without major events",sd,233.658
+electric panel,"Outage minutes per customer, without major events",p10,20.8967
+electric panel,"Outage minutes per customer, without major events",median,98.63
+electric panel,"Outage minutes per customer, without major events",p90,282.1719
+electric panel,"Outage minutes per customer, without major events",min,0.0
+electric panel,"Outage minutes per customer, without major events",max,17059.0
+electric panel,"Outage minutes per customer, with major events",rows,12914.0
+electric panel,"Outage minutes per customer, with major events",mean,333.2584
+electric panel,"Outage minutes per customer, with major events",sd,862.7474
+electric panel,"Outage minutes per customer, with major events",p10,27.2944
+electric panel,"Outage minutes per customer, with major events",median,150.755
+electric panel,"Outage minutes per customer, with major events",p90,653.042
+electric panel,"Outage minutes per customer, with major events",min,0.0
+electric panel,"Outage minutes per customer, with major events",max,31626.0
+electric panel,"Outages per customer, without major events",rows,10660.0
+electric panel,"Outages per customer, without major events",mean,1.2392
+electric panel,"Outages per customer, without major events",sd,1.0364
+electric panel,"Outages per customer, without major events",p10,0.2829
+electric panel,"Outages per customer, without major events",median,1.03
+electric panel,"Outages per customer, without major events",p90,2.355
+electric panel,"Outages per customer, without major events",min,0.0
+electric panel,"Outages per customer, without major events",max,28.9
+gas panel,Customers,rows,44615.0
+gas panel,Customers,mean,46493.7664
+gas panel,Customers,sd,244974.4787
+gas panel,Customers,p10,5.0
+gas panel,Customers,median,800.0
+gas panel,Customers,p90,50998.0
+gas panel,Customers,min,1.0
+gas panel,Customers,max,5986139.0
+gas panel,"Residential price, dollars per thousand cubic feet",rows,37120.0
+gas panel,"Residential price, dollars per thousand cubic feet",mean,11.6215
+gas panel,"Residential price, dollars per thousand cubic feet",sd,4.6132
+gas panel,"Residential price, dollars per thousand cubic feet",p10,6.5739
+gas panel,"Residential price, dollars per thousand cubic feet",median,10.9641
+gas panel,"Residential price, dollars per thousand cubic feet",p90,17.3476
+gas panel,"Residential price, dollars per thousand cubic feet",min,2.0122
+gas panel,"Residential price, dollars per thousand cubic feet",max,57.4555
+electric owners,Foreign-controlled,rows,24.0
+electric owners,Foreign-controlled,customers_million,10.1664
+electric owners,Foreign-controlled,median_residential_price,22.2964
+electric owners,Foreign-controlled,median_outage_minutes,108.54
+electric owners,US investor-owned,rows,178.0
+electric owners,US investor-owned,customers_million,108.4868
+electric owners,US investor-owned,median_residential_price,15.5551
+electric owners,US investor-owned,median_outage_minutes,110.31
+electric owners,Public and cooperative,rows,2866.0
+electric owners,Public and cooperative,customers_million,47.0282
+electric owners,Public and cooperative,median_residential_price,13.664
+electric owners,Public and cooperative,median_outage_minutes,94.6035
+gas owners,Foreign-controlled,rows,33.0
+gas owners,Foreign-controlled,customers_million,12.022
+gas owners,Foreign-controlled,median_residential_price,13.6975
+gas owners,US-controlled,rows,147.0
+gas owners,US-controlled,customers_million,62.0898
+gas owners,US-controlled,median_residential_price,14.9794
+gas owners,"Public, or owner not known",rows,1328.0
+gas owners,"Public, or owner not known",customers_million,6.1975
+gas owners,"Public, or owner not known",median_residential_price,13.3681

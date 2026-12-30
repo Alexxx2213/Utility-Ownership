@@ -19,7 +19,7 @@ operator_id_eia,first_year,last_year,controlling_party,control_country,basis
 17619018CT,2015,,Iberdrola (via Avangrid),Spain,UIL (US) 2010-15 (deal 20); Avangrid Dec 2015 (deal 29)
 17619865CT,2008,2009,Iberdrola,Spain,Southern CT Gas: Energy East->Iberdrola 2008 (deal 16)
 17619865CT,2015,,Iberdrola (via Avangrid),Spain,UIL (US) 2010-15 (deal 20); Avangrid Dec 2015 (deal 29)
-17698117ME,2008,,Iberdrola (via Avangrid),Spain,"Maine Natural Gas: kept by Iberdrola, not sold to UIL (unverified)"
+17698117ME,2008,2024,Iberdrola (via Avangrid),Spain,"Maine Natural Gas: kept by Iberdrola, not sold to UIL (unverified); sold to a US owner in 2025 (deal N13)"
 17698114RI,2006,2021,National Grid,UK,RI gas: Southern Union (US) to National Grid 2006-08-24 (deal 50); PPL (US) from 2022 (deal 37)
 17618610VT,1986,,Energir (Gaz Metro),Canada,"Vermont Gas Systems, 1986-12-30 (deal 1)"
 17614606DC,2018,,AltaGas,Canada,"Washington Gas, deal 35, closed 2018-07-06"

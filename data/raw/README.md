@@ -9,7 +9,7 @@ About 114 MB in total; the largest file is 10.7 MB.
 | `pudl/out_eia__yearly_generators.parquet` | Power plants: capacity, fuel, output (EIA-860, EIA-923) | 2001-2025 | PUDL | 2026-12-25 |
 | `pudl/core_eia860__scd_ownership.parquet` | Owners of each power plant (EIA-860) | 2001-2025 | PUDL | 2026-12-25 |
 | `pudl/core_eia860__scd_utilities.parquet` | Addresses of plant owners (EIA-860) | 2001-2025 | PUDL | 2026-12-25 |
-| `pudl/core_eia176__yearly_gas_disposition_by_consumer.parquet` | Gas customers by company and state (EIA-176) | 1997-2024 | PUDL | not recorded |
+| `pudl/core_eia176__yearly_gas_disposition_by_consumer.parquet` | Gas customers, volumes and revenue by company and state (EIA-176) | 1997-2025 | PUDL | 2026-12-29 |
 | `eia176/eia176_company_names_2003_2024.csv` | Company names for the gas IDs | 2003-2024 | [EIA-176](https://www.eia.gov/naturalgas/ngqs/) company lists | not recorded |
 | `ferc1/page102_text_1994_2025.csv` | Text of FERC Form 1 page 102, "Control Over Respondent" | 1994-2025 | FERC Form 1, through PUDL | 2026-11 |
 | `ferc1/form1_filers_by_year.csv` | Which companies filed Form 1 in each year | 1994-2025 | FERC Form 1, through PUDL | 2026-11 |

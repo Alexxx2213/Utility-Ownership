@@ -1,12 +1,12 @@
 # National deal list
 
-292 US electric and gas ownership deals, one row each. The `.xlsx` and `.csv` hold the same table.
+294 US electric and gas ownership deals, one row each. The `.xlsx` and `.csv` hold the same table.
 
-**For analysis, keep `scope = core`:** 156 changes of control of a whole company, completed in 2001 or later.
+**For analysis, keep `scope = core`:** 158 changes of control of a whole company, completed in 2001 or later.
 
 | `scope` | Deals | Meaning |
 |---|---|---|
-| `core` | 156 | Main sample |
+| `core` | 158 | Main sample |
 | `pre2001` | 50 | Completed before 2001 |
 | `blocked` | 32 | Failed or withdrawn |
 | `partial` | 20 | Minority stake or part of a service area |
