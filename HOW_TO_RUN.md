@@ -53,6 +53,7 @@ Everything new goes to the folder `build/`, which is not uploaded to GitHub. The
 |---|---|
 | `eia861_panel.parquet` | The panel: 96,399 rows, 129 columns |
 | `gas_panel.parquet` | The gas panel: 47,290 rows, 74 columns |
+| `electric_panel_*.csv`, `gas_panel_*.csv` | CSV copies of both panels: main columns, and all columns |
 | `gas_foreign_share_by_state_year.csv`, `gas_deals_and_data.csv`, `gas_never_sold.csv` | Gas tables described in `gas_panel/` |
 | `parents_by_eia_id.csv`, `parents_by_ferc_id.csv` | Owner of each electric utility by year |
 | `state_reform.csv`, `market_concentration.csv` | State tables behind the `state_*` and `mkt_*` columns |
@@ -78,6 +79,7 @@ A different version of pandas may change the bytes of a file, but not the values
 | `10_gas_panel.py` | Customers, volumes, revenue and prices by gas company, state and year |
 | `11_gas_owners.py` | Owner of each gas company, foreign shares, and which gas deals can be studied |
 | `12_data_summary.py` | Descriptive statistics of the deal list and both panels |
+| `13_csv_files.py` | CSV copies of both panels |
 
 `common.py` holds the folder names. `optional_download_ferc1.py` is not needed for the run.
 

@@ -222,8 +222,8 @@ To rebuild the panels from the raw data, follow [HOW_TO_RUN.md](HOW_TO_RUN.md). 
 | Folder | Open this first |
 |---|---|
 | [`national_deal_list/`](national_deal_list) | `national_deal_list.xlsx`: all 294 deals |
-| [`utility_panel/`](utility_panel) | `eia861_panel.parquet`: the electric panel. `column_dictionary.csv` explains the columns |
-| [`gas_panel/`](gas_panel) | `gas_panel.parquet`: the gas panel. `gas_deals_and_data.csv`: which gas deals have enough data |
+| [`utility_panel/`](utility_panel) | `electric_panel_main_columns.csv`: the electric panel, 21 main columns, opens in Excel. Filter `in_pjm` = `Y` for PJM |
+| [`gas_panel/`](gas_panel) | `gas_panel_main_columns.csv`: the gas panel, 20 main columns, opens in Excel. `gas_deals_and_data.csv`: which gas deals have enough data |
 | [`comparison_group/`](comparison_group) | `deals_and_data.csv`: which deals can be compared, and with how many utilities |
 | [`data_summary/`](data_summary) | `README.md`: the descriptive statistics on this page |
 | [`parent_companies/`](parent_companies) | `eia_utility_year_parents.csv`: the owner of each utility by year |

@@ -2,7 +2,9 @@
 
 | File | What it is |
 |---|---|
-| `eia861_panel.parquet` | One row per electric utility, state and year: 96,399 rows, 129 columns |
+| `electric_panel_main_columns.csv` | **Start here.** The 21 columns used most, opens in Excel. One row per electric utility, state and year, only rows with customers: 78,551 rows |
+| `electric_panel_all_columns.csv` | Every row and column: 96,399 rows, 129 columns (65 MB, slow in Excel) |
+| `eia861_panel.parquet` | The same data as `electric_panel_all_columns.csv`, in the format the scripts read |
 | `column_dictionary.csv` | What each column means |
 | `deal_eia_crosswalk.csv` | Links `deal_id` in the national deal list to EIA utility IDs |
 | `pjm_ownership_by_year.csv` | PJM customers under foreign control and under foreign minority stakes, percent, including stakes in transmission affiliates |
@@ -10,7 +12,8 @@
 The panel holds customers, sales, prices and reliability (EIA-861), the parent company (`parent_*`), state electricity reform (`state_*`, `utility_choice_*`) and market concentration (`mkt_*`).
 
 ## How to use it
-- Open it with `pandas.read_parquet("eia861_panel.parquet")`.
+- In Excel, open `electric_panel_main_columns.csv`. In Stata or R, use either CSV. In Python, `pandas.read_parquet("eia861_panel.parquet")` is fastest.
+- **PJM only:** in the main-columns file, keep rows with `in_pjm` = `Y`. This marks the utilities inside PJM's present area, for all years, so the group stays the same over time. Some of them joined PJM after 2001. For Illinois, Indiana, Kentucky, Michigan, North Carolina and Tennessee, only the utilities inside PJM are marked.
 - For customer totals and shares, use `customers_distribution_clean`.
 - A utility is foreign-controlled if `parent_foreign_control` is `Y`. Blank means no parent record, mostly municipals and co-ops.
 - Use `mkt_retail_hhi` only where `mkt_retail_market_flag` is `ok`.

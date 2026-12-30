@@ -2,7 +2,9 @@
 
 | File | What it is |
 |---|---|
-| `gas_panel.parquet` | One row per gas company, state and year: 47,290 rows, 74 columns |
+| `gas_panel_main_columns.csv` | **Start here.** The 20 columns used most, opens in Excel. One row per gas company, state and year, only rows with customers: 44,615 rows |
+| `gas_panel_all_columns.csv` | Every row and column: 47,290 rows, 74 columns |
+| `gas_panel.parquet` | The same data as `gas_panel_all_columns.csv`, in the format the scripts read |
 | `column_dictionary.csv` | What each column means |
 | `gas_foreign_share_by_state_year.csv` | Percent of gas customers with a foreign-controlled company, by state and for the US |
 | `gas_deals_and_data.csv` | Each gas deal from 2001 to 2025, with years of residential price before and after. `price_usable = Y` means at least three on each side |
@@ -11,11 +13,11 @@
 The panel holds customers, gas delivered, revenue and average prices from EIA-176, by type of customer, and the owner of each company at the end of each year.
 
 ## How to use it
-- Open it with `pandas.read_parquet("gas_panel.parquet")`.
+- In Excel, open `gas_panel_main_columns.csv`. In Stata or R, use either CSV. In Python, `pandas.read_parquet("gas_panel.parquet")` is fastest.
 - **Sales and transport:** `sales` columns cover gas sold by the company. `transport` columns cover gas the customer bought from someone else and the company only delivered. Customers are the sum of both.
 - **Prices:** `price_*` is sales revenue divided by sales volume. Transport is left out because its revenue does not include the gas. Where many customers buy elsewhere, the price covers only those who stayed.
 - **Flags:** unusual prices and jumps in customers are marked, not deleted. Use the prices where `price_*_flag` is `ok`, and look at `customers_flag` before comparing years.
-- **Totals:** leave out rows with `duplicate_customers = Y`.
+- **Totals:** leave out rows with `duplicate_customers = Y`. The main-columns file already leaves them out.
 - **One company over time:** use `system_id`, which joins old and new IDs.
 
 ## Limits
