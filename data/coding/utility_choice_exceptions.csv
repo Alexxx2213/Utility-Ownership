@@ -1,0 +1,12 @@
+state,utility_id_eia,type,note,source,source_url
+TX,5701,exempt,"El Paso Electric, outside ERCOT",Texas PUC Self-Evaluation Report 2009 (areas outside ERCOT)*,https://www.sunset.texas.gov/public/uploads/files/reports/Public%20Utility%20Commission%20SER%202009%2082nd%20Leg.pdf
+TX,17698,exempt,"SWEPCO, outside ERCOT",16 Tex. Admin. Code 25.422 (SWEPCO),https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-422
+TX,17718,exempt,"Southwestern Public Service, outside ERCOT",Texas PUC Self-Evaluation Report 2009 (areas outside ERCOT)*,https://www.sunset.texas.gov/public/uploads/files/reports/Public%20Utility%20Commission%20SER%202009%2082nd%20Leg.pdf
+TX,7806,exempt,"Entergy Gulf States, outside ERCOT",Texas PUC Self-Evaluation Report 2009 (areas outside ERCOT)*,https://www.sunset.texas.gov/public/uploads/files/reports/Public%20Utility%20Commission%20SER%202009%2082nd%20Leg.pdf
+TX,55937,exempt,"Entergy Texas, outside ERCOT",Texas PUC Self-Evaluation Report 2009 (areas outside ERCOT)*,https://www.sunset.texas.gov/public/uploads/files/reports/Public%20Utility%20Commission%20SER%202009%2082nd%20Leg.pdf
+MT,12199,exempt,Montana-Dakota: multistate exemption in 69-8-201(4); no delivery-only sales in any year,"Montana Code 69-8-201 (2007, after HB 25)",https://mca.legmt.gov/bills/2007/mca/69/8/69-8-201.htm
+VA,10171,exempt,"Kentucky Utilities / Old Dominion Power, Act suspended","Virginia SCC 2005 report, part 2 (Act suspended for Kentucky Utilities)*",https://appspre.scc.virginia.gov/comm/reports/2005_part_2.pdf
+OR,9191,unclear,Idaho Power: no delivery-only sales; exemption not confirmed,,
+TX,3109,unclear,Cap Rock Energy: former cooperative; not confirmed,,
+TX,17008,unclear,Sharyland: not confirmed,,
+RI,1857,unclear,Block Island Power: no delivery-only sales; not confirmed,,

@@ -1,0 +1,297 @@
+deal_id,deal_year,deal_utility,states,id_system,utility_id,id_name_latest,id_states,first_year,last_year,match_confidence,in_data,note
+1,1986,Vermont Gas Systems,VT,eia176,17618610VT,VERMONT GAS SYSTEMS INC,VT,1997,2024,exact,True,
+2,1999,PacifiCorp,"OR, UT, WY, WA, ID, CA",eia861,14354,PacifiCorp,"CA,ID,OR,UT,WA,WY",2001,2025,exact,True,
+3,2000,"NEES: Mass Electric, Narragansett Electric, Granite State, New England Power","MA, RI, NH",eia861,11804,Massachusetts Electric Co,"MA,NY",2001,2025,exact,True,Massachusetts Electric
+3,2000,"NEES: Mass Electric, Narragansett Electric, Granite State, New England Power","MA, RI, NH",eia861,13206,Nantucket Electric Co,"MA,NY",2001,2025,inferred,True,"Nantucket Electric, NEES subsidiary since 1996; not named in the deal description"
+3,2000,"NEES: Mass Electric, Narragansett Electric, Granite State, New England Power","MA, RI, NH",eia861,13214,The Narragansett Electric Co,RI,2001,2025,exact,True,Narragansett Electric
+3,2000,"NEES: Mass Electric, Narragansett Electric, Granite State, New England Power","MA, RI, NH",eia861,13433,New England Power Company,"MA,NH,NY,VT",2001,2025,exact,True,"New England Power: wholesale/transmission; ~1 retail customer, sales rows only 2001-05"
+3,2000,"NEES: Mass Electric, Narragansett Electric, Granite State, New England Power","MA, RI, NH",eia861,26510,Liberty Utilities (Granite State Electri,"NH,NY",2001,2025,exact,True,Granite State Electric
+4,2000,"Eastern Utilities Assoc.: Eastern Edison, Blackstone Valley, Newport Electric","MA, RI",eia861,11804,Massachusetts Electric Co,"MA,NY",2001,2025,inferred,True,Eastern Edison merged into Massachusetts Electric in 2000; no separate ID in 2001+ data
+4,2000,"Eastern Utilities Assoc.: Eastern Edison, Blackstone Valley, Newport Electric","MA, RI",eia861,13214,The Narragansett Electric Co,RI,2001,2025,inferred,True,Blackstone Valley and Newport Electric merged into Narragansett in 2000; no separate ID in 2001+ data
+5,2000,Aquarion Water,CT,none,,,,,,no_eia861_id,False,water utility; EIA-861 covers electric only
+6,2000,"LG&E Energy: LG&E, Kentucky Utilities",KY,eia176,17608632KY,LOUISVILLE GAS AND ELECTRIC CO,KY,1997,2024,exact,True,LG&E gas side
+6,2000,"LG&E Energy: LG&E, Kentucky Utilities",KY,eia861,10171,Kentucky Utilities Co,"KY,TN,VA",2001,2025,exact,True,"KU, incl. VA rows (Old Dominion Power) and TN"
+6,2000,"LG&E Energy: LG&E, Kentucky Utilities",KY,eia861,11249,Louisville Gas & Electric Co,KY,2001,2025,exact,True,LG&E
+7,2001,Bangor Hydro,ME,eia861,1179,Versant Power,ME,2001,2025,exact,True,"Bangor Hydro; same ID later Emera Maine, Versant Power"
+8,2002,Niagara Mohawk,NY,eia176,17610204NY,NIAGARA MOHAWK DBA NATIONAL GRID,NY,1997,2024,exact,True,Niagara Mohawk gas side
+8,2002,Niagara Mohawk,NY,eia861,13573,Niagara Mohawk Power Corp.,NY,2001,2025,exact,True,
+9,2002,LG&E / KU,KY,eia176,17608632KY,LOUISVILLE GAS AND ELECTRIC CO,KY,1997,2024,exact,True,
+9,2002,LG&E / KU,KY,eia861,10171,Kentucky Utilities Co,"KY,TN,VA",2001,2025,exact,True,
+9,2002,LG&E / KU,KY,eia861,11249,Louisville Gas & Electric Co,KY,2001,2025,exact,True,
+10,2003,American Water,multi-state,none,,,,,,no_eia861_id,False,water utility; EIA-861 covers electric only
+11,2006,PacifiCorp,"OR, UT, WY, WA, ID, CA",eia861,14354,PacifiCorp,"CA,ID,OR,UT,WA,WY",2001,2025,exact,True,
+12,2007,Aquarion Water,CT,none,,,,,,no_eia861_id,False,water utility; EIA-861 covers electric only
+13,2007,Duquesne Light,PA,eia861,5487,Duquesne Light Co,PA,2001,2025,exact,True,
+14,2007,"KeySpan: Brooklyn Union, KeySpan LI, Boston Gas, Colonial Gas","NY, MA",eia176,17601248MA,COLONIAL GAS CO CO KEYSPAN,MA,1997,2022,exact,True,Colonial Gas; ID ends 2022 (into Boston Gas)
+14,2007,"KeySpan: Brooklyn Union, KeySpan LI, Boston Gas, Colonial Gas","NY, MA",eia176,17601391MA,BOSTON GAS CO D B A  KEY SPAN ENERGY | BOSTON GAS CO DBA NATIONAL GRID,MA,1997,2024,exact,True,Boston Gas
+14,2007,"KeySpan: Brooklyn Union, KeySpan LI, Boston Gas, Colonial Gas","NY, MA",eia176,17601565NY,BROOKLYN UNION GAS DBA NATIONAL GRID | THE BROOKLYN UNION GAS CO,NY,1997,2024,exact,True,Brooklyn Union
+14,2007,"KeySpan: Brooklyn Union, KeySpan LI, Boston Gas, Colonial Gas","NY, MA",eia176,17604829NH,ENERGYNORTH NAT GAS INC,NH,1997,2011,inferred,True,"EnergyNorth Natural Gas, KeySpan subsidiary; ID 1997-2011"
+14,2007,"KeySpan: Brooklyn Union, KeySpan LI, Boston Gas, Colonial Gas","NY, MA",eia176,17605593MA,ESSEX GAS CO,MA,1997,2010,inferred,True,"Essex Gas, KeySpan subsidiary; ID ends 2010"
+14,2007,"KeySpan: Brooklyn Union, KeySpan LI, Boston Gas, Colonial Gas","NY, MA",eia176,17617823NY,KEYSPAN ENERGY DBA NATIOAL GRID NY | KEYSPAN ENERGY DBA NATIONAL GRID NY,NY,1997,2024,exact,True,KeySpan Gas East (Long Island)
+14,2007,"KeySpan: Brooklyn Union, KeySpan LI, Boston Gas, Colonial Gas","NY, MA",eia861,10304,KeySpan Energy Services Inc,"NJ,NY",2001,2008,related,True,"KeySpan Energy Services, retail marketer NY/NJ 2001-08. KeySpan ran LIPA's grid under contract; LIPA (11171) is state-owned and NOT part of the deal"
+15,2007,Green Mountain Power,VT,eia861,7601,Green Mountain Power Corp,VT,2001,2025,exact,True,
+16,2008,"Energy East: CMP, NYSEG, RG&E, CNG, Southern CT Gas, Berkshire Gas","ME, NY, CT, MA",eia176,17601093MA,BERKSHIRE GAS COMPANY THE,MA,1997,2024,exact,True,Berkshire Gas
+16,2008,"Energy East: CMP, NYSEG, RG&E, CNG, Southern CT Gas, Berkshire Gas","ME, NY, CT, MA",eia176,17610199NY,NEW YORK STATE ELEC AND GAS CORP,NY,1997,2024,exact,True,NYSEG gas
+16,2008,"Energy East: CMP, NYSEG, RG&E, CNG, Southern CT Gas, Berkshire Gas","ME, NY, CT, MA",eia176,17611639NY,ROCHESTER GAS AND ELEC CORP,NY,1997,2024,exact,True,RG&E gas
+16,2008,"Energy East: CMP, NYSEG, RG&E, CNG, Southern CT Gas, Berkshire Gas","ME, NY, CT, MA",eia176,17619018CT,CONNECTICUT NAT GAS CORP,CT,1997,2024,exact,True,Connecticut Natural Gas
+16,2008,"Energy East: CMP, NYSEG, RG&E, CNG, Southern CT Gas, Berkshire Gas","ME, NY, CT, MA",eia176,17619865CT,SOUTHERN CONNECTICUT GAS COMPANY,CT,1997,2024,exact,True,Southern Connecticut Gas
+16,2008,"Energy East: CMP, NYSEG, RG&E, CNG, Southern CT Gas, Berkshire Gas","ME, NY, CT, MA",eia176,17698117ME,MAINE NATURAL GAS | MAINE NATURAL GAS CORP,ME,2002,2024,inferred,True,"Maine Natural Gas, Energy East subsidiary (small)"
+16,2008,"Energy East: CMP, NYSEG, RG&E, CNG, Southern CT Gas, Berkshire Gas","ME, NY, CT, MA",eia861,13511,New York State Elec & Gas Corp,NY,2001,2025,exact,True,NYSEG
+16,2008,"Energy East: CMP, NYSEG, RG&E, CNG, Southern CT Gas, Berkshire Gas","ME, NY, CT, MA",eia861,16183,Rochester Gas & Electric Corp,NY,2001,2025,exact,True,RG&E
+16,2008,"Energy East: CMP, NYSEG, RG&E, CNG, Southern CT Gas, Berkshire Gas","ME, NY, CT, MA",eia861,3266,Central Maine Power Co,ME,2001,2025,exact,True,CMP
+17,2009,American Water,multi-state,none,,,,,,no_eia861_id,False,water utility; EIA-861 covers electric only
+18,2009,Puget Sound Energy,WA,eia176,17614608WA,PUGET SOUND ENERGY,WA,1997,2024,exact,True,Puget gas side
+18,2009,Puget Sound Energy,WA,eia861,15500,Puget Sound Energy Inc,WA,2001,2025,exact,True,
+19,2010,LG&E / KU,KY,eia176,17608632KY,LOUISVILLE GAS AND ELECTRIC CO,KY,1997,2024,exact,True,
+19,2010,LG&E / KU,KY,eia861,10171,Kentucky Utilities Co,"KY,TN,VA",2001,2025,exact,True,
+19,2010,LG&E / KU,KY,eia861,11249,Louisville Gas & Electric Co,KY,2001,2025,exact,True,
+20,2010,"CNG, Southern CT Gas, Berkshire Gas","CT, MA",eia176,17601093MA,BERKSHIRE GAS COMPANY THE,MA,1997,2024,exact,True,Berkshire Gas
+20,2010,"CNG, Southern CT Gas, Berkshire Gas","CT, MA",eia176,17619018CT,CONNECTICUT NAT GAS CORP,CT,1997,2024,exact,True,Connecticut Natural Gas
+20,2010,"CNG, Southern CT Gas, Berkshire Gas","CT, MA",eia176,17619865CT,SOUTHERN CONNECTICUT GAS COMPANY,CT,1997,2024,exact,True,Southern Connecticut Gas
+21,2010,Maine Public Service,ME,eia861,11522,Maine Public Service Co,ME,2001,2013,exact,True,"Maine Public Service; ID ends 2013, folded into 1179 (Emera Maine) from 2014"
+22,2011,Duquesne Light,PA,eia861,5487,Duquesne Light Co,PA,2001,2025,exact,True,
+23,2012,Central Vermont Public Service,VT,eia861,3292,Central Vermont Pub Serv Corp,VT,2001,2012,exact,True,"CVPS; ID ends 2012 (split year), customers move to GMP 7601 from 2013"
+23,2012,Central Vermont Public Service,VT,eia861,7601,Green Mountain Power Corp,VT,2001,2025,inferred,True,successor ID after the Oct 2012 CVPS-GMP merger
+24,2012,Granite State Electric + EnergyNorth Gas,NH,eia176,17604829NH,ENERGYNORTH NAT GAS INC,NH,1997,2011,exact,True,"EnergyNorth, ID 1997-2011"
+24,2012,Granite State Electric + EnergyNorth Gas,NH,eia176,17675803NH,LIBERTY UTILITIES DBA ENERGY NORTH | LIBERTY UTILITIES DBA ENERGY NORTH N,NH,2012,2024,exact,True,"Liberty (EnergyNorth), new ID from 2012"
+24,2012,Granite State Electric + EnergyNorth Gas,NH,eia861,26510,Liberty Utilities (Granite State Electri,"NH,NY",2001,2025,exact,True,Granite State Electric (electric side only; EnergyNorth is gas)
+25,2012,SEMCO Energy Gas,"MI, AK",eia176,17602017AK,ENSTAR NAT GAS,AK,1997,2024,exact,True,ENSTAR Natural Gas (SEMCO subsidiary)
+25,2012,SEMCO Energy Gas,"MI, AK",eia176,17680223MI,SEMCO ENERGY GAS COMPANY,MI,1997,2024,exact,True,SEMCO Energy Gas
+26,2013,"New England Gas, Fall River",MA,eia176,17604115MA,LIBERTY UTILITIES NENGC CORP | SOUTHERN UNION GAS CO,MA,1997,2024,exact,True,"New England Gas (Fall River), later Liberty Utilities (New England Natural Gas)"
+26,2013,"New England Gas, Fall River",MA,eia176,17610268MA,NORTH ATTLEBORO GAS | NORTH ATTLEBORO GAS DBA LIBERTY UTIL,MA,1997,2013,inferred,True,"North Attleboro Gas, later dba Liberty; ID ends 2013"
+27,2013,Central Hudson,NY,eia176,17602168NY,CENTRAL HUDSON GAS & ELECTRIC,NY,1997,2024,exact,True,Central Hudson gas side
+27,2013,Central Hudson,NY,eia861,3249,Central Hudson Gas & Elec Corp,NY,2001,2025,exact,True,
+28,2014,UNS Energy / Tucson Electric,AZ,eia176,17698926AZ,UNS GAS INC,AZ,2003,2024,inferred,True,"UNS Gas, UNS Energy subsidiary"
+28,2014,UNS Energy / Tucson Electric,AZ,eia861,19728,"UNS Electric, Inc",AZ,2003,2025,inferred,True,"UNS Electric, UNS Energy subsidiary; not named in the deal description"
+28,2014,UNS Energy / Tucson Electric,AZ,eia861,24211,Tucson Electric Power Co,AZ,2001,2025,exact,True,Tucson Electric Power
+29,2015,"UIL: United Illuminating, CNG, SCG, Berkshire Gas","CT, MA",eia176,17601093MA,BERKSHIRE GAS COMPANY THE,MA,1997,2024,exact,True,Berkshire Gas
+29,2015,"UIL: United Illuminating, CNG, SCG, Berkshire Gas","CT, MA",eia176,17619018CT,CONNECTICUT NAT GAS CORP,CT,1997,2024,exact,True,Connecticut Natural Gas
+29,2015,"UIL: United Illuminating, CNG, SCG, Berkshire Gas","CT, MA",eia176,17619865CT,SOUTHERN CONNECTICUT GAS COMPANY,CT,1997,2024,exact,True,Southern Connecticut Gas
+29,2015,"UIL: United Illuminating, CNG, SCG, Berkshire Gas","CT, MA",eia861,19497,United Illuminating Co,CT,2001,2025,exact,True,"United Illuminating (CNG, SCG, Berkshire Gas are gas)"
+30,2016,Cleco,LA,eia861,3265,Cleco Power LLC,LA,2001,2025,exact,True,
+31,2016,"TECO Energy: Tampa Electric, Peoples Gas, New Mexico Gas","FL, NM",eia176,17610928FL,PEOPLES GAS SYS,FL,1997,2024,exact,True,Peoples Gas System
+31,2016,"TECO Energy: Tampa Electric, Peoples Gas, New Mexico Gas","FL, NM",eia176,17673850NM,NEW MEXICO GAS COMPANY,NM,2009,2024,exact,True,"New Mexico Gas, ID from 2009"
+31,2016,"TECO Energy: Tampa Electric, Peoples Gas, New Mexico Gas","FL, NM",eia861,18454,Tampa Electric Co,FL,2001,2025,exact,True,"Tampa Electric (Peoples Gas, New Mexico Gas are gas)"
+32,2016,ITC Holdings (transmission),"MI, IA, MN, others",eia861,56068,International Transmission Company,MI,2009,2025,inferred,False,"ITCTransmission; transmission-only, appears only in EIA-861 utility data, no retail sales"
+32,2016,ITC Holdings (transmission),"MI, IA, MN, others",eia861,56161,ITC Midwest LLC,MI,2008,2025,inferred,False,ITC Midwest; transmission-only
+32,2016,ITC Holdings (transmission),"MI, IA, MN, others",eia861,56163,"Michigan Electric Transmission Company,",MI,2008,2025,inferred,False,Michigan Electric Transmission Co; transmission-only
+32,2016,ITC Holdings (transmission),"MI, IA, MN, others",eia861,56526,"ITC Great Plains, LLC","KS,MI",2009,2025,inferred,False,ITC Great Plains; transmission-only
+32,2016,ITC Holdings (transmission),"MI, IA, MN, others",eia861,60744,ITC Interconnection LLC,MI,2016,2023,inferred,False,ITC Interconnection; transmission-only
+33,2017,Empire District Electric,"MO, KS, OK, AR",eia176,17672421MO,EMPIRE DISTRICT GAS,MO,2006,2024,inferred,True,Empire District Gas (from 2006)
+33,2017,Empire District Electric,"MO, KS, OK, AR",eia861,5860,Empire District Electric Co,"AR,KS,MO,OK",2001,2025,exact,True,
+34,2017,Aquarion Water,"CT, MA, NH",none,,,,,,no_eia861_id,False,water utility; EIA-861 covers electric only
+35,2018,WGL / Washington Gas,"DC, MD, VA",eia176,17614606DC,WASHINGTON GAS LIGHT COMPANY,DC,1997,2024,exact,True,
+35,2018,WGL / Washington Gas,"DC, MD, VA",eia176,17616172MD,WASHINGTON GAS LIGHT COMPANY,MD,1997,2024,exact,True,
+35,2018,WGL / Washington Gas,"DC, MD, VA",eia176,17616173VA,WASHINGTON GAS AND LIGHT COMPANY,VA,1997,2003,exact,True,VA ID 1997-2003
+35,2018,WGL / Washington Gas,"DC, MD, VA",eia176,17671254VA,WASHINGTON GAS LIGHT COMPANY,VA,2004,2024,exact,True,VA ID from 2004
+35,2018,WGL / Washington Gas,"DC, MD, VA",eia861,20659,"WGL Energy Services, Inc.","DC,DE,MD,OH,PA,VA",2002,2025,related,True,"WGL Energy Services, retail marketer (energy-only); Washington Gas itself is gas"
+36,2020,Emera Maine (renamed Versant Power),ME,eia861,1179,Versant Power,ME,2001,2025,exact,True,
+37,2022,Narragansett Electric (now Rhode Island Energy),RI,eia176,17681346RI,THE NARRAGANSETT ELECCO DBA RIENERGY,RI,2022,2024,exact,True,"Rhode Island Energy, ID from 2022"
+37,2022,Narragansett Electric (now Rhode Island Energy),RI,eia176,17698114RI,NARRAGANSETT ELECTRIC CO GAS DIV RI,RI,2002,2021,exact,True,"Narragansett gas division, ID 2002-2021"
+37,2022,Narragansett Electric (now Rhode Island Energy),RI,eia861,13214,The Narragansett Electric Co,RI,2001,2025,exact,True,"Narragansett Electric, now Rhode Island Energy; EIA name not yet changed in data"
+38,2022,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,12390,Metropolitan Edison Co,"OH,PA",2001,2023,related,True,"Met-Ed, MAIT zone"
+38,2022,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,13998,Ohio Edison Co,OH,2001,2025,related,True,"Ohio Edison, distribution utility in ATSI zone (PJM exposure)"
+38,2022,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,14711,Pennsylvania Electric Co,"NY,OH,PA",2001,2023,related,True,"Penelec, MAIT zone"
+38,2022,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,14716,Pennsylvania Power Co,"OH,PA",2001,2023,related,True,"Penn Power, ATSI zone"
+38,2022,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,18997,The Toledo Edison Co,OH,2001,2025,related,True,"Toledo Edison, ATSI zone"
+38,2022,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,3755,Cleveland Electric Illum Co,OH,2001,2025,related,True,"Cleveland Electric, ATSI zone"
+38,2022,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,56162,American Transmission Systems Inc,OH,2008,2025,exact,False,ATSI; transmission-only
+38,2022,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,64777,"Mid-Atlantic Interstate Transmission, LLC",OH,2021,2025,exact,False,"MAIT; transmission-only, in EIA-861 from 2021"
+38,2022,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,65604,Trans-Allegheny Interstate Line Co,OH,2022,2025,exact,False,"TrAILCo; transmission-only, in EIA-861 from 2022"
+38,2022,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,66101,FirstEnergy Pennsylvania Electric Co,"NY,OH,PA",2024,2025,related,True,"FirstEnergy Pennsylvania Electric (2024+ merger of Met-Ed, Penelec, Penn Power, West Penn); ~65% in FET zones"
+39,2024,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,12390,Metropolitan Edison Co,"OH,PA",2001,2023,related,True,"Met-Ed, MAIT zone"
+39,2024,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,13998,Ohio Edison Co,OH,2001,2025,related,True,"Ohio Edison, distribution utility in ATSI zone (PJM exposure)"
+39,2024,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,14711,Pennsylvania Electric Co,"NY,OH,PA",2001,2023,related,True,"Penelec, MAIT zone"
+39,2024,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,14716,Pennsylvania Power Co,"OH,PA",2001,2023,related,True,"Penn Power, ATSI zone"
+39,2024,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,18997,The Toledo Edison Co,OH,2001,2025,related,True,"Toledo Edison, ATSI zone"
+39,2024,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,3755,Cleveland Electric Illum Co,OH,2001,2025,related,True,"Cleveland Electric, ATSI zone"
+39,2024,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,56162,American Transmission Systems Inc,OH,2008,2025,exact,False,
+39,2024,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,64777,"Mid-Atlantic Interstate Transmission, LLC",OH,2021,2025,exact,False,
+39,2024,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,65604,Trans-Allegheny Interstate Line Co,OH,2022,2025,exact,False,
+39,2024,FirstEnergy Transmission (ATSI MAIT TrAILCo),"OH, PA, NJ, WV, MD, VA",eia861,66101,FirstEnergy Pennsylvania Electric Co,"NY,OH,PA",2024,2025,related,True,"FirstEnergy Pennsylvania Electric (2024+ merger of Met-Ed, Penelec, Penn Power, West Penn); ~65% in FET zones"
+40,2024,Avangrid minority buyout,"CT, ME, NY, MA",eia176,17601093MA,BERKSHIRE GAS COMPANY THE,MA,1997,2024,exact,True,Berkshire Gas
+40,2024,Avangrid minority buyout,"CT, ME, NY, MA",eia176,17610199NY,NEW YORK STATE ELEC AND GAS CORP,NY,1997,2024,exact,True,
+40,2024,Avangrid minority buyout,"CT, ME, NY, MA",eia176,17611639NY,ROCHESTER GAS AND ELEC CORP,NY,1997,2024,exact,True,
+40,2024,Avangrid minority buyout,"CT, ME, NY, MA",eia176,17619018CT,CONNECTICUT NAT GAS CORP,CT,1997,2024,exact,True,Connecticut Natural Gas
+40,2024,Avangrid minority buyout,"CT, ME, NY, MA",eia176,17619865CT,SOUTHERN CONNECTICUT GAS COMPANY,CT,1997,2024,exact,True,Southern Connecticut Gas
+40,2024,Avangrid minority buyout,"CT, ME, NY, MA",eia861,13511,New York State Elec & Gas Corp,NY,2001,2025,exact,True,NYSEG
+40,2024,Avangrid minority buyout,"CT, ME, NY, MA",eia861,16183,Rochester Gas & Electric Corp,NY,2001,2025,exact,True,RG&E
+40,2024,Avangrid minority buyout,"CT, ME, NY, MA",eia861,19497,United Illuminating Co,CT,2001,2025,exact,True,United Illuminating
+40,2024,Avangrid minority buyout,"CT, ME, NY, MA",eia861,3266,Central Maine Power Co,ME,2001,2025,exact,True,CMP
+41,2024,"Dominion gas utilities: East Ohio Gas, Questar Gas, PSNC","OH, UT, WY, ID, NC",eia176,17603751OH,EAST OHIO GAS CO,OH,1997,1999,inferred,True,"East Ohio Gas, ID 1997-1999"
+41,2024,"Dominion gas utilities: East Ohio Gas, Questar Gas, PSNC","OH, UT, WY, ID, NC",eia176,17611024ID,QUESTAR GAS COMPANY,ID,1997,2024,exact,True,Questar Gas ID
+41,2024,"Dominion gas utilities: East Ohio Gas, Questar Gas, PSNC","OH, UT, WY, ID, NC",eia176,17611460NC,PUBLIC SVC CO OF NORTH CAROLINA,NC,1997,2024,exact,True,PSNC
+41,2024,"Dominion gas utilities: East Ohio Gas, Questar Gas, PSNC","OH, UT, WY, ID, NC",eia176,17616302UT,QUESTAR GAS COMPANY,UT,1997,2024,exact,True,Questar Gas UT
+41,2024,"Dominion gas utilities: East Ohio Gas, Questar Gas, PSNC","OH, UT, WY, ID, NC",eia176,17616303WY,QUESTAR GAS COMPANY,WY,1997,2024,exact,True,Questar Gas WY
+41,2024,"Dominion gas utilities: East Ohio Gas, Questar Gas, PSNC","OH, UT, WY, ID, NC",eia176,17670317OH,EAST OHIO GAS COMP DOMINION EAST OH | EAST OHIO GAS COMPANY  DOMINION EAST,OH,2000,2024,exact,True,"East Ohio Gas, ID from 2000"
+42,2025,AEP Ohio + Indiana Michigan transmission companies,"OH, IN, MI",eia861,14006,Ohio Power Co,OH,2001,2025,related,True,"Ohio Power (AEP Ohio), zone of AEP Ohio Transmission Co"
+42,2025,AEP Ohio + Indiana Michigan transmission companies,"OH, IN, MI",eia861,66909,"AEP Ohio Transmission Company, Inc.",OH,2024,2025,exact,False,AEP Ohio Transmission Co; in EIA-861 from 2024. AEP Indiana Michigan Transmission Co not found in EIA-861
+42,2025,AEP Ohio + Indiana Michigan transmission companies,"OH, IN, MI",eia861,9324,Indiana Michigan Power Co,"IN,MI,OH",2001,2025,related,True,"Indiana Michigan Power, zone of I&M Transmission Co"
+43,2025,ALLETE / Minnesota Power,"MN, WI",eia176,17613293WI,SUPERIOR WATER LIGHT AND POWER CO,WI,1997,2024,inferred,True,"Superior Water, Light & Power gas side"
+43,2025,ALLETE / Minnesota Power,"MN, WI",eia861,12647,"ALLETE, Inc.",MN,2001,2025,exact,True,Minnesota Power / ALLETE
+43,2025,ALLETE / Minnesota Power,"MN, WI",eia861,18336,Superior Water and Light Co,WI,2001,2025,inferred,True,"Superior Water, Light & Power (WI), ALLETE subsidiary"
+44,2026,New Mexico Gas,NM,eia176,17673850NM,NEW MEXICO GAS COMPANY,NM,2009,2024,exact,True,
+45,2026,"AES (AES Indiana, AES Ohio)","IN, OH",eia861,4922,Dayton Power & Light Co,OH,2001,2025,exact,True,AES Ohio (Dayton Power & Light; EIA name not updated)
+45,2026,"AES (AES Indiana, AES Ohio)","IN, OH",eia861,9273,AES Indiana,IN,2001,2025,exact,True,AES Indiana (Indianapolis Power & Light)
+46,2018,Avista,"WA, ID",eia176,17611125OR,AVISTA CORPORATION | AVISTA UTILITIES,OR,1997,2024,exact,True,Avista OR
+46,2018,Avista,"WA, ID",eia176,17614616ID,AVISTA CORPORATION | AVISTA UTILITIES,ID,1997,2024,exact,True,Avista ID
+46,2018,Avista,"WA, ID",eia176,17616595WA,AVISTA CORPORATION | AVISTA UTILITIES,WA,1997,2024,exact,True,Avista WA
+46,2018,Avista,"WA, ID",eia861,20169,Avista Corp,"ID,MT,WA",2001,2025,exact,True,
+47,2021,PNM,NM,eia861,15473,Public Service Co of NM,NM,2001,2025,exact,True,PNM
+47,2021,PNM,NM,eia861,40051,Texas-New Mexico Power Co,"NM,TX",2001,2025,inferred,True,"Texas-New Mexico Power, PNM Resources subsidiary (TX); part of the proposed merger"
+48,2023,Kentucky Power,KY,eia861,22053,Kentucky Power Co,"KY,OH",2001,2025,exact,True,
+49,2023,CMP + Versant Power (Pine Tree Power),ME,eia861,1179,Versant Power,ME,2001,2025,exact,True,Versant Power
+49,2023,CMP + Versant Power (Pine Tree Power),ME,eia861,3266,Central Maine Power Co,ME,2001,2025,exact,True,CMP
+50,2006,Rhode Island gas ops of New England Gas (Providence Gas etc.),RI,eia176,17611447RI,NEW ENGLAND GAS CO,RI,1997,2001,exact,True,"New England Gas Co RI, ID 1997-2001"
+50,2006,Rhode Island gas ops of New England Gas (Providence Gas etc.),RI,eia176,17681346RI,THE NARRAGANSETT ELECCO DBA RIENERGY,RI,2022,2024,inferred,True,"Rhode Island Energy, ID from 2022"
+50,2006,Rhode Island gas ops of New England Gas (Providence Gas etc.),RI,eia176,17698114RI,NARRAGANSETT ELECTRIC CO GAS DIV RI,RI,2002,2021,inferred,True,"Narragansett gas division, ID 2002-2021; already the same company before the 2006 deal (re-registered ID)"
+51,2006,The Gas Company / Hawaii Gas,HI,eia176,17615001HI,THE GAS COMPANY LLC,HI,1997,2024,exact,True,
+52,2011,"California Pacific Electric (CalPeco), Lake Tahoe",CA,eia861,17166,Sierra Pacific Power Co,"CA,NV",2001,2025,inferred,True,"PRE-PERIOD ONLY: Sierra Pacific Power, CA rows (~44-46k customers 2001-10); use state=='CA' and year<2011"
+52,2011,"California Pacific Electric (CalPeco), Lake Tahoe",CA,eia861,57483,Liberty Utilities,CA,2011,2025,exact,True,"Liberty Utilities (CalPeco), new ID from 2011 (carve-out)"
+53,2012,"Atmos Energy Missouri, Iowa, Illinois gas ops (Liberty Midstates)","MO, IA, IL",eia176,17614073IA,ATMOS ENERGY CORPORATION,IA,1997,2012,exact,True,"Atmos IA, to 2012"
+53,2012,"Atmos Energy Missouri, Iowa, Illinois gas ops (Liberty Midstates)","MO, IA, IL",eia176,17614075IL,ATMOS ENERGY CORPORATION,IL,1997,2012,exact,True,"Atmos IL, to 2012"
+53,2012,"Atmos Energy Missouri, Iowa, Illinois gas ops (Liberty Midstates)","MO, IA, IL",eia176,17675800IL,LIBERTY ENERGY DBA LIBERTY UTILITIES | LIBERTY UTILITY MIDSTATES CO,IL,2012,2024,exact,True,"Liberty IL, from 2012"
+53,2012,"Atmos Energy Missouri, Iowa, Illinois gas ops (Liberty Midstates)","MO, IA, IL",eia176,17675801IA,LIBERTY ENERGY DBA LIBERTY UTILITIES,IA,2012,2024,exact,True,"Liberty IA, from 2012"
+53,2012,"Atmos Energy Missouri, Iowa, Illinois gas ops (Liberty Midstates)","MO, IA, IL",eia176,17675802MO,LIBERTY ENERGY DBA LIBERTY UTILITIES,MO,2012,2024,exact,True,"Liberty MO, ID from 2012"
+53,2012,"Atmos Energy Missouri, Iowa, Illinois gas ops (Liberty Midstates)","MO, IA, IL",eia176,17692927MO,ATMOS ENERGY CORPORATION,MO,2004,2012,exact,True,"Atmos MO, ID 2004-2012"
+54,2013,Atmos Energy Georgia gas ops (Liberty Peach State),GA,eia176,17614074GA,ATMOS ENERGY CORPORATION,GA,1997,2013,exact,True,"Atmos GA, to 2013"
+54,2013,Atmos Energy Georgia gas ops (Liberty Peach State),GA,eia176,17676210GA,LIBERTY ENERGY DBA LIBERTY UTILITES,GA,2013,2024,exact,True,"Liberty GA, from 2013"
+55,2014,Upper Peninsula Power Co (UPPCO),MI,eia861,19578,Upper Peninsula Power Company,MI,2001,2025,exact,True,
+56,2019,St. Lawrence Gas,NY,eia176,17611894NY,LIBERTY UTILITIES-ST LAWRENCE GAS | ST LAWRENCE GAS COMPANY INC,NY,1997,2024,exact,True,
+57,2019,Puget Sound Energy (Puget Holdings) - Macquarie exit,WA,eia176,17614608WA,PUGET SOUND ENERGY,WA,1997,2024,exact,True,
+57,2019,Puget Sound Energy (Puget Holdings) - Macquarie exit,WA,eia861,15500,Puget Sound Energy Inc,WA,2001,2025,exact,True,
+58,2021,Upper Peninsula Power Co (UPPCO),MI,eia861,19578,Upper Peninsula Power Company,MI,2001,2025,exact,True,
+59,2022,Hawaii Gas,HI,eia176,17615001HI,THE GAS COMPANY LLC,HI,1997,2024,exact,True,
+60,2008,Oncor Electric Delivery,TX,eia861,44372,Oncor Electric Delivery Company LLC,TX,2001,2025,exact,True,"Oncor: Texas wires company, no sales rows after 2003 (Texas reporting); utility_data_misc only"
+61,2021,Duke Energy Indiana,IN,eia861,15470,"Duke Energy Indiana, LLC",IN,2001,2025,exact,True,
+62,2026,Duke Energy Florida,FL,eia861,6455,"Duke Energy Florida, LLC","FL,NC",2001,2025,exact,True,
+63,2022,Puget Sound Energy - new minority owners,WA,eia176,17614608WA,PUGET SOUND ENERGY,WA,1997,2024,exact,True,
+63,2022,Puget Sound Energy - new minority owners,WA,eia861,15500,Puget Sound Energy Inc,WA,2001,2025,exact,True,
+64,2007,NorthWestern Energy,"MT, SD, NE",eia176,17609755MT,NORTHWESTERN ENERGY,MT,1997,2024,exact,True,
+64,2007,NorthWestern Energy,"MT, SD, NE",eia176,17610354NE,NORTHWESTERN ENERGY,NE,1997,2024,exact,True,
+64,2007,NorthWestern Energy,"MT, SD, NE",eia176,17617833SD,NORTHWESTERN ENERGY,SD,1997,2024,exact,True,
+64,2007,NorthWestern Energy,"MT, SD, NE",eia861,12825,NorthWestern Energy LLC - (MT),"MT,WY",2001,2025,exact,True,NorthWestern MT (incl. a few WY rows)
+64,2007,NorthWestern Energy,"MT, SD, NE",eia861,13809,NorthWestern Energy - (SD),SD,2001,2025,exact,True,NorthWestern SD
+65,2000,TNP Enterprises / Texas-New Mexico Power,"TX, NM",eia861,40051,Texas-New Mexico Power Co,"NM,TX",2001,2025,exact,True,"TNMP; TX rows have no delivery customers after 2002 (Texas reporting), NM rows sold 2007"
+66,2007,"Kinder Morgan retail gas (SourceGas: CO, NE, WY, AR)","CO, NE, WY, AR",eia176,17606722CO,BLACK HILLS GAS DISTRIBUTION LLC | SOURCE GAS DISTRIBUTION LLC,CO,1997,2016,exact,True,"SourceGas CO, ID ends 2016"
+66,2007,"Kinder Morgan retail gas (SourceGas: CO, NE, WY, AR)","CO, NE, WY, AR",eia176,17617235NE,BLACK HILLS GAS DISTRIBUTION LLC | SOURCE GAS DISTRIBUTION LLC,NE,1997,2016,exact,True,"SourceGas NE, ends 2016"
+66,2007,"Kinder Morgan retail gas (SourceGas: CO, NE, WY, AR)","CO, NE, WY, AR",eia176,17617525WY,BLACK HILLS GAS DISTRIBUTION LLC | SOURCE GAS DISTRIBUTION LLC,WY,1997,2016,exact,True,"SourceGas WY, ends 2016"
+66,2007,"Kinder Morgan retail gas (SourceGas: CO, NE, WY, AR)","CO, NE, WY, AR",eia176,17671155AR,BLACK HILLS ENERGY | BLACK HILLS GAS DISTRIBUTION LLC | SOURCEGAS ARKANSAS | SOURCEGAS DISTRIBUTION LLC,AR,2004,2024,related,True,"SourceGas Arkansas (ex-Arkansas Western Gas), bought by SourceGas in 2008, NOT part of the 2007 Kinder Morgan deal"
+67,2007,TXU (incl. Oncor) -> Energy Future Holdings LBO,TX,eia861,19327,"TXU Energy Retail Co, LLC",TX,2002,2025,related,True,"TXU Energy Retail (retail provider, part of the EFH LBO, not a wires company)"
+67,2007,TXU (incl. Oncor) -> Energy Future Holdings LBO,TX,eia861,44372,Oncor Electric Delivery Company LLC,TX,2001,2025,exact,True,Oncor (ring-fenced); no sales rows after 2003
+68,2010,Dominion Peoples (PA),PA,eia176,17610931PA,PEOPLES NATURAL GAS COMPANY,PA,1997,2014,related,True,'Peoples Natural Gas' ID with ~5 customers after 2000; not usable
+68,2010,Dominion Peoples (PA),PA,eia176,17696419PA,EQUITABLE GAS COMPANY | PEOPLES NATURAL GAS COMPANY,PA,2001,2024,inferred,True,PUDL/EIA-176 reports Peoples (~350k) and Equitable PA (~250k) under ONE ID from 2001 (~611k); the two cannot be separated in this source
+69,2013,"Equitable Gas (PA, WV, KY)","PA, WV, KY",eia176,17604002KY,EQUITABLE GAS COMPANY,KY,1997,2012,exact,True,"Equitable KY, to 2012"
+69,2013,"Equitable Gas (PA, WV, KY)","PA, WV, KY",eia176,17617365PA,EQUITABLE GAS CO,PA,1997,2000,exact,True,"Equitable PA, ID 1997-2000 only"
+69,2013,"Equitable Gas (PA, WV, KY)","PA, WV, KY",eia176,17617502WV,EQUITABLE GAS COMPANY,WV,1997,2012,exact,True,"Equitable WV, to 2012"
+69,2013,"Equitable Gas (PA, WV, KY)","PA, WV, KY",eia176,17676572KY,DELTA NATURAL GAS CO INC | EQUITABLE GAS DBA PEOPLE NATURAL GAS | PEOPLES GAS KENTUCKY,KY,2013,2024,exact,True,"Peoples Gas KY, from 2013 (Delta Natural Gas merged in 2024)"
+69,2013,"Equitable Gas (PA, WV, KY)","PA, WV, KY",eia176,17676573WV,EQUITABLE GAS DBA PEOPLE NATURAL GAS | PEOPLES GAS,WV,2013,2023,exact,True,"Peoples Gas WV, ID 2013-2023"
+69,2013,"Equitable Gas (PA, WV, KY)","PA, WV, KY",eia176,17696419PA,EQUITABLE GAS COMPANY | PEOPLES NATURAL GAS COMPANY,PA,2001,2024,inferred,True,PUDL/EIA-176 reports Peoples (~350k) and Equitable PA (~250k) under ONE ID from 2001 (~611k); the two cannot be separated in this source
+70,2016,SourceGas,"CO, NE, WY, AR",eia176,17600821CO,BLACK HILLS ENERGY,CO,1997,2024,inferred,True,"Black Hills CO gas, successor after 2016 consolidation (also holds pre-deal Black Hills customers)"
+70,2016,SourceGas,"CO, NE, WY, AR",eia176,17602261WY,BLACK HILLS ENERGY | CHEYENNE LIGHT FUEL AND POWER,WY,1997,2024,inferred,True,"Black Hills/Cheyenne WY, successor (mixed)"
+70,2016,SourceGas,"CO, NE, WY, AR",eia176,17606722CO,BLACK HILLS GAS DISTRIBUTION LLC | SOURCE GAS DISTRIBUTION LLC,CO,1997,2016,exact,True,ends 2016
+70,2016,SourceGas,"CO, NE, WY, AR",eia176,17617235NE,BLACK HILLS GAS DISTRIBUTION LLC | SOURCE GAS DISTRIBUTION LLC,NE,1997,2016,exact,True,ends 2016
+70,2016,SourceGas,"CO, NE, WY, AR",eia176,17617525WY,BLACK HILLS GAS DISTRIBUTION LLC | SOURCE GAS DISTRIBUTION LLC,WY,1997,2016,exact,True,ends 2016
+70,2016,SourceGas,"CO, NE, WY, AR",eia176,17631004NE,BLACK HILLS ENERGY,NE,1997,2024,inferred,True,"Black Hills NE gas, successor (mixed with pre-deal Black Hills)"
+70,2016,SourceGas,"CO, NE, WY, AR",eia176,17671155AR,BLACK HILLS ENERGY | BLACK HILLS GAS DISTRIBUTION LLC | SOURCEGAS ARKANSAS | SOURCEGAS DISTRIBUTION LLC,AR,2004,2024,exact,True,"SourceGas Arkansas, same ID under Black Hills"
+71,2018,Oncor (80%),TX,eia861,44372,Oncor Electric Delivery Company LLC,TX,2001,2025,exact,True,no sales rows after 2003
+72,2020,Peoples Natural Gas (PNG Companies),"PA, WV, KY",eia176,17676572KY,DELTA NATURAL GAS CO INC | EQUITABLE GAS DBA PEOPLE NATURAL GAS | PEOPLES GAS KENTUCKY,KY,2013,2024,exact,True,
+72,2020,Peoples Natural Gas (PNG Companies),"PA, WV, KY",eia176,17676573WV,EQUITABLE GAS DBA PEOPLE NATURAL GAS | PEOPLES GAS,WV,2013,2023,exact,True,
+72,2020,Peoples Natural Gas (PNG Companies),"PA, WV, KY",eia176,17696419PA,EQUITABLE GAS COMPANY | PEOPLES NATURAL GAS COMPANY,PA,2001,2024,exact,True,PUDL/EIA-176 reports Peoples (~350k) and Equitable PA (~250k) under ONE ID from 2001 (~611k); the two cannot be separated in this source
+73,2020,El Paso Electric,"TX, NM",eia861,5701,El Paso Electric Co,"NM,TX",2001,2025,exact,True,
+74,2022,CenterPoint Arkansas + Oklahoma gas,"AR, OK",eia176,17630119AR,CENTERPOINT ENERGY ARKLA | SUMMIT UTILITIES ARKANSAS INC,AR,1997,2024,exact,True,CenterPoint Arkla -> Summit AR
+74,2022,CenterPoint Arkansas + Oklahoma gas,"AR, OK",eia176,17630125OK,CENTERPOINT ENERGY ARKLA | SUMMIT UTILITIES OKLAHOMA INC,OK,1997,2024,exact,True,Summit OK
+75,2023,"South Jersey Industries (South Jersey Gas, Elizabethtown Gas)",NJ,eia176,17603892NJ,PIVOTAL UTILITY DBA ELIZABETHTOWN,NJ,1997,2004,inferred,True,"Elizabethtown, ID 1997-2004"
+75,2023,"South Jersey Industries (South Jersey Gas, Elizabethtown Gas)",NJ,eia176,17612684NJ,SOUTH JERSEY GAS COMPANY,NJ,1997,2024,exact,True,South Jersey Gas
+75,2023,"South Jersey Industries (South Jersey Gas, Elizabethtown Gas)",NJ,eia176,17672173NJ,PIVOTAL UTIL HOLDINGS INC DBA ELIZAB | PIVOTAL UTILITY HOLDINGS INC DBA ELI,NJ,2005,2024,exact,True,"Elizabethtown, ID from 2005"
+76,2023,Peoples Gas WV,WV,eia176,17654003WV,HOPE GAS INC,WV,1997,2024,inferred,True,Hope Gas WV: Peoples WV merged into it in 2024 (+19k customers); Hope itself not part of the deal
+76,2023,Peoples Gas WV,WV,eia176,17676573WV,EQUITABLE GAS DBA PEOPLE NATURAL GAS | PEOPLES GAS,WV,2013,2023,exact,True,"Peoples Gas WV, ID ends 2023"
+77,2025,CenterPoint Louisiana + Mississippi gas,"LA, MS",eia176,17614090LA,CENTERPOINT ENERGY ENTEX,LA,1997,2024,exact,True,CenterPoint Entex LA
+77,2025,CenterPoint Louisiana + Mississippi gas,"LA, MS",eia176,17616555MS,CENTERPOINT ENERGY ENTEX,MS,1997,2024,exact,True,CenterPoint Entex MS
+77,2025,CenterPoint Louisiana + Mississippi gas,"LA, MS",eia176,17630123LA,CENTERPOINT ENERGY ARKLA,LA,1997,2021,inferred,True,"CenterPoint Arkla LA, ID ends 2021 (into Entex LA)"
+78,2025,Entergy New Orleans + Entergy Louisiana gas distribution,LA,eia176,17605318LA,ENTERGY GULF STATES LOUISIANA INC | ENTERGY GULF STATES LOUISIANA LLC | ENTERGY LOUISIANA LLC,LA,1997,2024,exact,True,Entergy Louisiana gas (Baton Rouge)
+78,2025,Entergy New Orleans + Entergy Louisiana gas distribution,LA,eia176,17610186LA,ENTERGY NEW ORLEANS INC,LA,1997,2024,exact,True,Entergy New Orleans gas
+79,2024,NIPSCO,IN,eia176,17610323IN,NORTHERN INDIANA FUEL & LIGHT CO,IN,1997,2011,inferred,True,"Northern Indiana Fuel & Light, ID ends 2011"
+79,2024,NIPSCO,IN,eia176,17610324IN,NORTHERN INDIANA PUBLIC SERVICE CO,IN,1997,2024,exact,True,NIPSCO gas
+79,2024,NIPSCO,IN,eia861,13756,Northern Indiana Pub Serv Co,IN,2001,2025,exact,True,
+80,2004,UniSource Energy / Tucson Electric,AZ,eia176,17698926AZ,UNS GAS INC,AZ,2003,2024,inferred,True,UNS Gas (from 2003)
+80,2004,UniSource Energy / Tucson Electric,AZ,eia861,19728,"UNS Electric, Inc",AZ,2003,2025,inferred,True,UNS Electric (UniSource subsidiary from 2003)
+80,2004,UniSource Energy / Tucson Electric,AZ,eia861,24211,Tucson Electric Power Co,AZ,2001,2025,exact,True,Tucson Electric Power
+81,2005,Portland General Electric,OR,eia861,15248,Portland General Electric Co,OR,2001,2025,exact,True,
+82,2016,Hawaiian Electric Companies,HI,eia861,11843,Maui Electric Co Ltd,HI,2001,2025,inferred,True,"Maui Electric, HECO subsidiary"
+82,2016,Hawaiian Electric Companies,HI,eia861,19547,Hawaiian Electric Co Inc,HI,2001,2025,exact,True,Hawaiian Electric (Oahu)
+82,2016,Hawaiian Electric Companies,HI,eia861,8287,Hawaii Electric Light Co Inc,HI,2001,2025,inferred,True,"Hawaii Electric Light, HECO subsidiary"
+83,2017,Oncor,TX,eia861,44372,Oncor Electric Delivery Company LLC,TX,2001,2025,exact,True,no sales rows after 2003
+84,2026,"TXNM Energy (PNM, TNMP)","NM, TX",eia861,15473,Public Service Co of NM,NM,2001,2025,exact,True,PNM
+84,2026,"TXNM Energy (PNM, TNMP)","NM, TX",eia861,40051,Texas-New Mexico Power Co,"NM,TX",2001,2025,exact,True,TNMP; no TX sales rows after 2002
+85,2005,Mountaineer Gas Co (and Allegheny WV gas ops),WV,eia176,17600343WV,MOUNTAINEER GAS COMPANY,WV,1997,2005,related,True,"'Mountaineer Gas Company' 1997-2005, ~23k customers; probably the pre-2000 ECA entity; unverified"
+85,2005,Mountaineer Gas Co (and Allegheny WV gas ops),WV,eia176,17616239WV,MOUNTAINEER GAS DBA ALLEGHENY POWER,WV,1997,2004,exact,True,Mountaineer Gas (dba Allegheny Power) 1997-2004
+85,2005,Mountaineer Gas Co (and Allegheny WV gas ops),WV,eia176,17672110WV,MOUNTAINEER GAS CO,WV,2005,2007,exact,True,"Mountaineer Gas, ID 2005-2007"
+85,2005,Mountaineer Gas Co (and Allegheny WV gas ops),WV,eia176,17673240WV,MOUNTAINEER GAS CO,WV,2008,2024,exact,True,"Mountaineer Gas, ID 2008-2024"
+86,2011,Mountaineer Gas Co (Mountaintop Energy Holdings LLC),WV,eia176,17600343WV,MOUNTAINEER GAS COMPANY,WV,1997,2005,related,True,"'Mountaineer Gas Company' 1997-2005, ~23k customers; probably the pre-2000 ECA entity; unverified"
+86,2011,Mountaineer Gas Co (Mountaintop Energy Holdings LLC),WV,eia176,17616239WV,MOUNTAINEER GAS DBA ALLEGHENY POWER,WV,1997,2004,exact,True,Mountaineer Gas (dba Allegheny Power) 1997-2004
+86,2011,Mountaineer Gas Co (Mountaintop Energy Holdings LLC),WV,eia176,17672110WV,MOUNTAINEER GAS CO,WV,2005,2007,exact,True,"Mountaineer Gas, ID 2005-2007"
+86,2011,Mountaineer Gas Co (Mountaintop Energy Holdings LLC),WV,eia176,17673240WV,MOUNTAINEER GAS CO,WV,2008,2024,exact,True,"Mountaineer Gas, ID 2008-2024"
+87,2021,Mountaineer Gas Co (Mountaintop Energy Holdings LLC),WV,eia176,17600343WV,MOUNTAINEER GAS COMPANY,WV,1997,2005,related,True,"'Mountaineer Gas Company' 1997-2005, ~23k customers; probably the pre-2000 ECA entity; unverified"
+87,2021,Mountaineer Gas Co (Mountaintop Energy Holdings LLC),WV,eia176,17616239WV,MOUNTAINEER GAS DBA ALLEGHENY POWER,WV,1997,2004,exact,True,Mountaineer Gas (dba Allegheny Power) 1997-2004
+87,2021,Mountaineer Gas Co (Mountaintop Energy Holdings LLC),WV,eia176,17672110WV,MOUNTAINEER GAS CO,WV,2005,2007,exact,True,"Mountaineer Gas, ID 2005-2007"
+87,2021,Mountaineer Gas Co (Mountaintop Energy Holdings LLC),WV,eia176,17673240WV,MOUNTAINEER GAS CO,WV,2008,2024,exact,True,"Mountaineer Gas, ID 2008-2024"
+96,2001,"GPU (JCP&L, Met-Ed, Penelec) -> FirstEnergy","NJ, PA",eia861,9726,Jersey Central Power & Lt Co,NJ,2001,2025,exact,True,
+96,2001,"GPU (JCP&L, Met-Ed, Penelec) -> FirstEnergy","NJ, PA",eia861,12390,Metropolitan Edison Co,PA,2001,2023,exact,True,
+96,2001,"GPU (JCP&L, Met-Ed, Penelec) -> FirstEnergy","NJ, PA",eia861,14711,Pennsylvania Electric Co,"NY,PA",2001,2023,exact,True,
+N01,2001,"IPALCO Enterprises (Indianapolis Power & Light, now AES Indiana)",IN,eia861,9273,AES Indiana,IN,2001,2025,exact,True,
+98,2002,"Conectiv (Delmarva, ACE) -> Pepco Holdings","DE, MD, NJ, VA",eia861,5027,Delmarva Power & Light Company,"DE,MD,VA",2001,2025,exact,True,
+98,2002,"Conectiv (Delmarva, ACE) -> Pepco Holdings","DE, MD, NJ, VA",eia861,963,Atlantic City Electric Co,NJ,2001,2025,exact,True,
+N02,2002,Montana Power transmission and distribution business,MT,eia861,12825,NorthWestern Energy LLC - (MT),"MT,WY",2001,2025,exact,True,
+97,2002,RGS Energy (RG&E) -> Energy East,NY,eia861,16183,Rochester Gas & Electric Corp,NY,2001,2025,exact,True,
+100,2003,CILCORP (CILCO) -> Ameren,IL,eia861,3252,Central Illinois Light Co,IL,2001,2009,exact,True,
+102,2003,"Citizens Communications Arizona electric & gas -> UniSource (UNS Electric, UNS Gas)",AZ,eia861,3611,Citizens Communications Co,"AZ,HI,VT",2001,2002,exact,True,use state=='AZ' only
+102,2003,"Citizens Communications Arizona electric & gas -> UniSource (UNS Electric, UNS Gas)",AZ,eia861,19728,"UNS Electric, Inc",AZ,2003,2025,exact,True,
+N48,2004,Connecticut Valley Electric,NH,eia861,4184,Connecticut Valley Elec Co Inc,NH,2001,2003,exact,True,
+103,2004,Illinois Power -> Ameren,IL,eia861,9208,Illinois Power Co,IL,2001,2009,exact,True,
+106,2005,"Cheyenne Light, Fuel & Power -> Black Hills",WY,eia861,3461,Cheyenne Light Fuel & Power,WY,2001,2025,exact,True,
+107,2005,TNP Enterprises (Texas-New Mexico Power) -> PNM Resources,"TX, NM",eia861,40051,Texas-New Mexico Power Co,"NM,TX",2001,2025,exact,True,
+N49,2006,Cap Rock Energy,TX,eia861,3109,Cap Rock Energy Corporation,TX,2001,2009,exact,True,
+108,2006,"Cinergy (CG&E, PSI, ULH&P) -> Duke Energy","OH, IN, KY",eia861,3542,Duke Energy Ohio Inc,OH,2001,2025,exact,True,
+108,2006,"Cinergy (CG&E, PSI, ULH&P) -> Duke Energy","OH, IN, KY",eia861,15470,"Duke Energy Indiana, LLC",IN,2001,2025,exact,True,
+108,2006,"Cinergy (CG&E, PSI, ULH&P) -> Duke Energy","OH, IN, KY",eia861,19446,Duke Energy Kentucky,KY,2001,2025,exact,True,
+N64,2006,"Portland General Electric (spin-off to creditors, listed again)",OR,eia861,15248,Portland General Electric Co,OR,2001,2025,exact,True,
+114,2008,Aquila Colorado electric + IA/KS/NE/CO gas -> Black Hills,"CO, IA, KS, NE",eia861,12698,Evergy Missouri West,"CO,KS,MO",2001,2025,exact,True,use state=='CO' only
+114,2008,Aquila Colorado electric + IA/KS/NE/CO gas -> Black Hills,"CO, IA, KS, NE",eia861,56146,"Black Hills Colorado Electric, LLC",CO,2008,2025,exact,True,
+113,2008,Aquila Missouri electric -> Great Plains Energy (KCP&L GMO),MO,eia861,12698,Evergy Missouri West,"CO,KS,MO",2001,2025,exact,True,use state=='MO' only
+117,2009,Florida Public Utilities -> Chesapeake Utilities,FL,eia861,6457,Florida Public Utilities Co,FL,2001,2025,exact,True,
+N50,2010,Cap Rock Energy,TX,eia861,3109,Cap Rock Energy Corporation,TX,2001,2009,exact,True,
+N50,2010,Cap Rock Energy,TX,eia861,17008,Sharyland Utilities LP,TX,2001,2014,exact,True,
+118,2011,"Allegheny Energy (West Penn, Mon Power, Potomac Edison) -> FirstEnergy","PA, WV, MD, VA",eia861,20387,West Penn Power Company,PA,2001,2023,exact,True,
+118,2011,"Allegheny Energy (West Penn, Mon Power, Potomac Edison) -> FirstEnergy","PA, WV, MD, VA",eia861,12796,Monongahela Power Co,"OH,WV",2001,2025,exact,True,
+118,2011,"Allegheny Energy (West Penn, Mon Power, Potomac Edison) -> FirstEnergy","PA, WV, MD, VA",eia861,15263,The Potomac Edison Company,"MD,VA,WV",2001,2025,exact,True,
+N03,2011,"DPL Inc. (Dayton Power & Light, now AES Ohio)",OH,eia861,4922,Dayton Power & Light Co,OH,2001,2025,exact,True,
+120,2012,Constellation Energy (BGE) -> Exelon,MD,eia861,1167,Baltimore Gas & Electric Co,MD,2001,2025,exact,True,
+121,2012,NSTAR -> Northeast Utilities (Eversource),MA,eia861,1998,Boston Edison Co,MA,2001,2006,exact,True,
+121,2012,NSTAR -> Northeast Utilities (Eversource),MA,eia861,2886,Cambridge Electric Light Co,MA,2001,2006,exact,True,
+121,2012,NSTAR -> Northeast Utilities (Eversource),MA,eia861,4089,Commonwealth Electric Co,MA,2001,2006,exact,True,
+121,2012,NSTAR -> Northeast Utilities (Eversource),MA,eia861,54913,NSTAR Electric Company,MA,2007,2025,exact,True,
+122,2012,"Progress Energy (PEC, PEF) -> Duke Energy","NC, SC, FL",eia861,3046,Duke Energy Progress - (NC),"NC,SC",2001,2025,exact,True,
+122,2012,"Progress Energy (PEC, PEF) -> Duke Energy","NC, SC, FL",eia861,6455,"Duke Energy Florida, LLC",FL,2001,2025,exact,True,
+124,2013,"NV Energy (Nevada Power, Sierra Pacific) -> MidAmerican (Berkshire)",NV,eia861,13407,Nevada Power Co,NV,2001,2025,exact,True,
+124,2013,"NV Energy (Nevada Power, Sierra Pacific) -> MidAmerican (Berkshire)",NV,eia861,17166,Sierra Pacific Power Co,"CA,NV",2001,2025,exact,True,use state=='NV' only
+126,2014,Alaska Electric Light & Power -> Avista,AK,eia861,213,Alaska Electric Light & Power Co.,AK,2001,2025,exact,True,
+127,2015,"Integrys (WPS, Peoples Gas, MERC, MGU, UPPCO already sold) -> Wisconsin Energy (WEC)","WI, IL, MN, MI",eia861,20860,Wisconsin Public Service Corp,"MI,WI",2001,2025,exact,True,
+128,2016,"Pepco Holdings (Pepco, Delmarva, ACE) -> Exelon","DC, MD, DE, NJ",eia861,15270,Potomac Electric Power Co,"DC,MD",2001,2025,exact,True,
+128,2016,"Pepco Holdings (Pepco, Delmarva, ACE) -> Exelon","DC, MD, DE, NJ",eia861,5027,Delmarva Power & Light Company,"DE,MD,VA",2001,2025,exact,True,
+128,2016,"Pepco Holdings (Pepco, Delmarva, ACE) -> Exelon","DC, MD, DE, NJ",eia861,963,Atlantic City Electric Co,NJ,2001,2025,exact,True,
+N24,2016,Pike County Light & Power,PA,eia861,15045,Pike County Light & Power Co,PA,2001,2025,exact,True,
+134,2018,Westar Energy + Great Plains Energy -> Evergy,"KS, MO",eia861,22500,"Evergy Kansas Central, Inc",KS,2001,2025,exact,True,
+134,2018,Westar Energy + Great Plains Energy -> Evergy,"KS, MO",eia861,10005,"Evergy Kansas South, Inc",KS,2001,2025,exact,True,
+134,2018,Westar Energy + Great Plains Energy -> Evergy,"KS, MO",eia861,10000,Evergy Metro,"KS,MO",2001,2025,exact,True,
+134,2018,Westar Energy + Great Plains Energy -> Evergy,"KS, MO",eia861,12698,Evergy Missouri West,"CO,KS,MO",2001,2025,exact,True,
+137,2019,Gulf Power -> NextEra,FL,eia861,7801,Gulf Power Co,FL,2001,2021,exact,True,
+138,2019,"SCANA (SCE&G, PSNC) -> Dominion","SC, NC",eia861,17539,"Dominion Energy South Carolina, Inc",SC,2001,2025,exact,True,
+139,2019,Vectren -> CenterPoint,"IN, OH",eia861,17633,Southern Indiana Gas & Elec Co,IN,2001,2025,exact,True,
+N23,2022,"Corning Natural Gas Holding (Corning, Pike County Light & Power, Leatherstocking)","NY, PA",eia861,15045,Pike County Light & Power Co,PA,2001,2025,exact,True,
+N10,2026,Cleco,LA,eia861,3265,Cleco Power LLC,LA,2001,2025,exact,True,
+145,2026,NorthWestern + Black Hills merger,"MT, SD, NE, CO, WY, AR, IA, KS",eia861,12825,NorthWestern Energy LLC - (MT),"MT,WY",2001,2025,exact,True,
+145,2026,NorthWestern + Black Hills merger,"MT, SD, NE, CO, WY, AR, IA, KS",eia861,13809,NorthWestern Energy - (SD),SD,2001,2025,exact,True,
+145,2026,NorthWestern + Black Hills merger,"MT, SD, NE, CO, WY, AR, IA, KS",eia861,19545,"Black Hills Power, Inc.","MT,SD,WY",2001,2025,exact,True,
+145,2026,NorthWestern + Black Hills merger,"MT, SD, NE, CO, WY, AR, IA, KS",eia861,3461,Cheyenne Light Fuel & Power,WY,2001,2025,exact,True,
+145,2026,NorthWestern + Black Hills merger,"MT, SD, NE, CO, WY, AR, IA, KS",eia861,56146,"Black Hills Colorado Electric, LLC",CO,2008,2025,exact,True,

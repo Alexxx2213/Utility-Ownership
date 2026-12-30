@@ -1,0 +1,230 @@
+rule,utility_ids_eia,pattern,first_year,group
+1,19323 44372 55983 57096 57097 57098 56884 56881 56882 61044,TXU |Luminant|Oak Grove Man|Sandow Power|Big Brown Power|Comanche Peak P|DeCordova,2001,TXU / EFH
+1,19323 44372 55983 57096 57097 57098 56884 56881 56882 61044,TXU |Luminant|Oak Grove Man|Sandow Power|Big Brown Power|Comanche Peak P|DeCordova,2016,Vistra
+2,6763,Freestone Power,2001,Calpine
+3,60477,LaFrontera,2016,Vistra
+4,6844 10755,,2001,NextEra Energy
+4,6844 10755,,2016,Vistra
+5,8901,,2001,CenterPoint Energy
+6,50023,,2004,"Texas Genco LLC (KKR, TPG, H&F, Blackstone)"
+6,50023,,2006,NRG
+7,54888,,2006,NRG
+8,829 3278 20404,,2001,American Electric Power
+9,49979,Topaz Power,2004,Riverstone/Carlyle (Topaz)
+9,49979,Topaz Power,2015,Talen
+10,12501 51389 1074 21668 54865,Midlothian Energy|Hays Energy|Wise County Power|ANP-Coleto|Coleto Creek,2001,International Power
+10,12501 51389 1074 21668 54865,Midlothian Energy|Hays Energy|Wise County Power|ANP-Coleto|Coleto Creek,2011,Engie (Suez)
+10,12501 51389 1074 21668 54865,Midlothian Energy|Hays Energy|Wise County Power|ANP-Coleto|Coleto Creek,2017,Dynegy
+10,12501 51389 1074 21668 54865,Midlothian Energy|Hays Energy|Wise County Power|ANP-Coleto|Coleto Creek,2018,Vistra
+11,56328,International Power Am,2001,International Power
+11,56328,International Power Am,2011,Engie (Suez)
+12,656 641,^ANP (Bell|Black),2001,International Power
+12,656 641,^ANP (Bell|Black),2011,Engie (Suez)
+12,656 641,^ANP (Bell|Black),2017,Dynegy
+12,656 641,^ANP (Bell|Black),2018,Vistra
+13,56201 57155,GDF Suez|IPR-GDF|ENGIE|Engie|Tractebel|Suez Energy,2001,Engie (Suez)
+14,7698 57045 14298,Guadalupe Power|Odessa-Ector,2001,Texas Independent Energy (PSEG/Panda)
+14,7698 57045 14298,Guadalupe Power|Odessa-Ector,2004,PSEG
+14,7698 57045 14298,Guadalupe Power|Odessa-Ector,2010,Texas plants sold by PSEG 2011
+15,57377 57379 61923 61924,Panda (Temple|Sherman)|Temple Generation,2014,Panda Power Funds
+16,34677 15988,,2001,Reliant / RRI
+17,66085,,2021,J-Power / other
+18,15908 15836 15844 15830 14165 17235 54885 15864 29945 15885,Reliant Energy|RRI Energy|NRG (California South|Power Midwest|REMA|Wholesale Gen|Florida),2001,Reliant / RRI
+18,15908 15836 15844 15830 14165 17235 54885 15864 29945 15885,Reliant Energy|RRI Energy|NRG (California South|Power Midwest|REMA|Wholesale Gen|Florida),2010,GenOn
+18,15908 15836 15844 15830 14165 17235 54885 15864 29945 15885,Reliant Energy|RRI Energy|NRG (California South|Power Midwest|REMA|Wholesale Gen|Florida),2012,NRG
+18,15908 15836 15844 15830 14165 17235 54885 15864 29945 15885,Reliant Energy|RRI Energy|NRG (California South|Power Midwest|REMA|Wholesale Gen|Florida),2018,GenOn
+19,14207 14185 14181,^Orion Power,2001,Orion Power
+19,14207 14185 14181,^Orion Power,2002,Reliant / RRI
+19,14207 14185 14181,^Orion Power,2010,GenOn
+20,22983 54863,Astoria Generating|U ?S Power Gen,2001,Orion Power
+20,22983 54863,Astoria Generating|U ?S Power Gen,2002,Reliant / RRI
+20,22983 54863,Astoria Generating|U ?S Power Gen,2004,US Power Generating / Eastern Generation
+20,22983 54863,Astoria Generating|U ?S Power Gen,2015,US Power Generating / Eastern Generation
+21,12631 12653 12628 21461 21463 12672 12668 56635,^Mirant|NRG (Delta|Chalk|Potomac|Canal|Bowline|Potrero|Marsh)|Marsh Landing,2001,Mirant
+21,12631 12653 12628 21461 21463 12672 12668 56635,^Mirant|NRG (Delta|Chalk|Potomac|Canal|Bowline|Potrero|Marsh)|Marsh Landing,2010,GenOn
+21,12631 12653 12628 21461 21463 12672 12668 56635,^Mirant|NRG (Delta|Chalk|Potomac|Canal|Bowline|Potrero|Marsh)|Marsh Landing,2012,NRG
+21,12631 12653 12628 21461 21463 12672 12668 56635,^Mirant|NRG (Delta|Chalk|Potomac|Canal|Bowline|Potrero|Marsh)|Marsh Landing,2018,GenOn
+22,64576 61208,^Chalk Point Power|Lanyard Power,2020,Morgantown/Chalk Point (Lanyard)
+23,61708 64283 64284,Canal .*Generating LLC,2018,Stonepeak (Canal)
+24,64082 63843,,2020,GenOn
+25,13377 12792 13923 13584 13960 12490 22379 13192 22846 13168 54763 13582 27332 22380 13579 22350 34574 11252 63227 61918 59627 22366 58615 13581,^NRG |Middletown Power|Connecticut Jet|Devon Power|Norwalk Power|Montville|Arthur Kill|Huntley Power|Dunkirk Power|Louisiana Generating|El Segundo Energy|Carlsbad Energy|Cabrillo Power,2001,NRG
+26,12384 34505,Midwest Generation|Edison Mission|^EME ,2001,Edison International
+26,12384 34505,Midwest Generation|Edison Mission|^EME ,2014,NRG
+27,4405 66973,Cottonwood Energy,2001,Cottonwood (InterGen/Kelson)
+27,4405 66973,Cottonwood Energy,2010,NRG
+27,4405 66973,Cottonwood Energy,2019,Cleco Partners (Macquarie-led consortium)
+28,56352 56354,GenConn,2010,GenConn (NRG/UIL)
+29,61939,Clearway,2018,Clearway (GIP)
+30,6035 55951 6083 34515 17254,Exelon Gen|Exelon Power|Exelon Nuclear|Constellation Nuclear|^AmerGen,2001,Exelon
+30,6035 55951 6083 34515 17254,Exelon Gen|Exelon Power|Exelon Nuclear|Constellation Nuclear|^AmerGen,2022,Constellation Energy Corp. (post-2022)
+31,459 18344,,2001,Exelon
+31,459 18344,,2022,Constellation Energy Corp. (post-2022)
+32,17256 49965,Mystic|Exelon New Eng|Sithe New Eng,2001,Sithe
+32,17256 49965,Mystic|Exelon New Eng|Sithe New Eng,2002,Exelon
+32,17256 49965,Mystic|Exelon New Eng|Sithe New Eng,2004,Boston Generating
+32,17256 49965,Mystic|Exelon New Eng|Sithe New Eng,2011,Constellation Energy
+32,17256 49965,Mystic|Exelon New Eng|Sithe New Eng,2012,Exelon
+32,17256 49965,Mystic|Exelon New Eng|Sithe New Eng,2022,Constellation Energy Corp. (post-2022)
+33,4161 13606 50100 2876,Constellation Power Source Gen|Nine Mile Point|Ginna|Calvert Cliffs|Constellation (Power|Energy),2001,Constellation Energy
+33,4161 13606 50100 2876,Constellation Power Source Gen|Nine Mile Point|Ginna|Calvert Cliffs|Constellation (Power|Energy),2012,Exelon
+33,4161 13606 50100 2876,Constellation Power Source Gen|Nine Mile Point|Ginna|Calvert Cliffs|Constellation (Power|Energy),2022,Constellation Energy Corp. (post-2022)
+34,58177 60421 60422,Raven Power|Brandon Shores|H\.?A\.? Wagner,2012,Riverstone (Raven)
+34,58177 60421 60422,Raven Power|Brandon Shores|H\.?A\.? Wagner,2015,Talen
+35,2796 2863 2816 2820 2799 2877 2867 2901 2893 2897 7160 5030 2843 2838 4994 2171 88 59368 56609 56608 56607 14274 54890 2891 3370 4383 2860 34595 16387 55899 3775,Calpine|Geysers Power|Delta Energy Center|Los Medanos|Los Esteros|Baytown Energy C|Deer Park Energy C|Brazos Valley Energy|Channel Energy C|Corpus Christi Cogen|Pasadena Cogen|Pasadena Stat|Clear Lake Cogen|Magic Valley|Hidalgo Energy|Texas City Cogen|Otay Mesa|Russell City|Metcalf|Westbrook Energy|Oneta Power,2001,Calpine
+36,88,,2002,Granite Ridge
+36,88,,2016,Calpine
+37,59368,,2014,Calpine
+38,4252 4175,Conectiv,2001,Conectiv
+38,4252 4175,Conectiv,2002,Pepco Holdings
+38,4252 4175,Conectiv,2010,Calpine
+39,5504 5269 5517 34502 34499 54802 55843 57141 55233,^Dynegy (Inc|Midwest|Rosteon|Roseton|Danskammer|-?Moss|Morro|Kendall|Northeast|Oakland|Energy Serv|Services|Power|South Bay)|^Dynegy$,2001,Dynegy
+39,5504 5269 5517 34502 34499 54802 55843 57141 55233,^Dynegy (Inc|Midwest|Rosteon|Roseton|Danskammer|-?Moss|Morro|Kendall|Northeast|Oakland|Energy Serv|Services|Power|South Bay)|^Dynegy$,2018,Vistra
+40,17254,,2001,Sithe
+40,17254,,2005,Dynegy
+40,17254,,2018,Vistra
+41,34614 50009,Sithe,2001,Sithe
+41,34614 50009,Sithe,2005,Dynegy
+42,62723,^Vistra,2016,Vistra
+43,520 49756,Illinois Power (Gen|Res)|Ameren ?Energy (Gen|Res)|Electric Energy Inc,2001,Ameren
+43,520 49756,Illinois Power (Gen|Res)|Ameren ?Energy (Gen|Res)|Electric Energy Inc,2013,Dynegy
+43,520 49756,Illinois Power (Gen|Res)|Ameren ?Energy (Gen|Res)|Electric Energy Inc,2018,Vistra
+44,58676,,2001,Ameren
+45,59924 59920 59919,Dynegy (Hanging|W H Z|Miami|Conesville|Dicks|Fayette|Washington|Stuart|Killen)|Luminant Miami,2015,Dynegy
+45,59924 59920 59919,Dynegy (Hanging|W H Z|Miami|Conesville|Dicks|Fayette|Washington|Stuart|Killen)|Luminant Miami,2018,Vistra
+46,59918 10576 11741 4966,Dynegy Kincaid|Lake Road Gen|Masspower|Casco Bay|Dighton Power|Milford Power Co|Liberty Electric|Richland-Stryker,2001,own/ECP (EquiPower)
+46,59918 10576 11741 4966,Dynegy Kincaid|Lake Road Gen|Masspower|Casco Bay|Dighton Power|Milford Power Co|Liberty Electric|Richland-Stryker,2015,Dynegy
+46,59918 10576 11741 4966,Dynegy Kincaid|Lake Road Gen|Masspower|Casco Bay|Dighton Power|Milford Power Co|Liberty Electric|Richland-Stryker,2018,Vistra
+47,12568,,2004,Milford Power CT
+47,12568,,2012,own/ECP (EquiPower)
+47,12568,,2015,Dynegy
+47,12568,,2018,Vistra
+48,21335 21333 5428 57393,Duke Energy (Moss|Morro|South Bay|Oakland|Hanging|Washington|Fayette|Vermillion|Bridgeport|Commercial|Lee|Maine|North Am),2001,Duke Energy
+48,21335 21333 5428 57393,Duke Energy (Moss|Morro|South Bay|Oakland|Hanging|Washington|Fayette|Vermillion|Bridgeport|Commercial|Lee|Maine|North Am),2015,Dynegy
+49,54801 11289,^LS ?P(ower)?[ -],2001,LS Power
+50,61130,Helix Ravenswood,2017,LS Power
+51,10023,,2001,KeySpan
+51,10023,,2007,National Grid plc
+51,10023,,2008,TransCanada (TC Energy)
+51,10023,,2017,LS Power
+52,26751 56505,KeySpan Gen|National Grid Gen,2001,KeySpan
+52,26751 56505,KeySpan Gen|National Grid Gen,2007,National Grid plc
+53,64225 64226 6526 54776 6389 6458 50161,FirstEnergy (Gen|Nuc)|Energy Harbor,2001,FirstEnergy
+53,64225 64226 6526 54776 6389 6458 50161,FirstEnergy (Gen|Nuc)|Energy Harbor,2018,Energy Harbor
+53,64225 64226 6526 54776 6389 6458 50161,FirstEnergy (Gen|Nuc)|Energy Harbor,2024,Vistra
+54,13998 3755 18997 14716,,2001,FirstEnergy
+55,23279 550 499 12796 15263 20521,Allegheny (Energy|Power),2001,Allegheny Energy
+55,23279 550 499 12796 15263 20521,Allegheny (Energy|Power),2011,FirstEnergy
+56,58620 4062 14006 343 3277 9324 733 22053,^AEP |Columbus Southern,2001,American Electric Power
+57,61212 61135 61136 61137 67586,Lightstone|Gavin Power|Waterford Power|Lawrenceburg Power|Cornerstone Gen,2017,"Lightstone (Blackstone/ArcLight, then ECP)"
+58,14307 15577,,2001,PSEG
+58,14307 15577,,2005,American Electric Power
+59,50016 50015,Brayton Point Energy|Dominion Energy (Brayton|Salem),2005,Dominion Energy
+59,50016 50015,Brayton Point Energy|Dominion Energy (Brayton|Salem),2013,own/ECP (EquiPower)
+59,50016 50015,Brayton Point Energy|Dominion Energy (Brayton|Salem),2015,Dynegy
+60,58534,,2013,own/ECP (EquiPower)
+60,58534,,2015,Dynegy
+61,50017,,2005,Dominion Energy
+61,50017,,2018,Starwood
+62,63350 61786,^Edgewater Gen|Manchester Street,2018,Starwood
+62,63350 61786,^Edgewater Gen|Manchester Street,2022,Lotus
+62,63350 61786,^Edgewater Gen|Manchester Street,2025,Vistra
+63,5259,Elwood Energy,2001,Dominion Energy
+63,5259,Elwood Energy,2013,own/ECP (EquiPower)
+63,5259,Elwood Energy,2015,J-Power
+64,56370,^J.?Power,2008,J-Power
+65,5221 5248 5255 6123 58468 19876,^Dominion|Virginia Electric,2001,Dominion Energy
+66,15147 15478 15452 14294 15477,^PSEG|Public Service Elec & Gas,2001,PSEG
+66,15147 15478 15452 14294 15477,^PSEG|Public Service Elec & Gas,2022,PSEG
+67,67826 65385,Parkway Gen|Generation Bridge|^GB II|Bergen Generating,2021,ArcLight
+68,14266 15276 15534 15537 15476,^PPL|Talen,2001,PPL
+68,14266 15276 15534 15537 15476,^PPL|Talen,2015,Talen
+69,59675 62806,Moxie Freedom|Guernsey Power,2017,Caithness
+69,59675 62806,Moxie Freedom|Guernsey Power,2025,Talen
+70,49950,Caithness Long,2009,Caithness
+71,4922 5302,DPL Energy|AES Ohio Gen,2001,DPL Inc.
+71,4922 5302,DPL Energy|AES Ohio Gen,2011,AES Corp.
+72,23106,U ?S Gen,2001,PG&E NEG (USGen New England)
+73,12713,Millennium Power,2001,PG&E NEG (USGen New England)
+73,12713,Millennium Power,2005,MACH Gen
+74,32173,Athens Gen,2003,PG&E NEG (USGen New England)
+74,32173,Athens Gen,2005,MACH Gen
+74,32173,Athens Gen,2015,Talen
+74,32173,Athens Gen,2018,Kelson/other
+75,27972 13556 1024,Northeast Generation Co|^Northeast Utilities,2001,Eversource (Northeast Utilities)
+75,27972 13556 1024,Northeast Generation Co|^Northeast Utilities,2006,FirstLight (ECP)
+75,27972 13556 1024,Northeast Generation Co|^Northeast Utilities,2008,Engie (Suez)
+75,27972 13556 1024,Northeast Generation Co|^Northeast Utilities,2016,PSP (FirstLight)
+76,54897 58185,FirstLight,2006,FirstLight (ECP)
+76,54897 58185,FirstLight,2008,Engie (Suez)
+76,54897 58185,FirstLight,2016,PSP (FirstLight)
+77,19128 50048 19119,TransCanada,2001,TransCanada (TC Energy)
+78,61122,Great River Hydro,2017,ArcLight
+78,61122,Great River Hydro,2022,Hydro-Quebec
+79,27769,Ocean State Power,2001,TransCanada (TC Energy)
+79,27769,Ocean State Power,2017,LS Power
+80,34497 2232,Bridgeport Energy,2001,Duke Energy
+80,34497 2232,Bridgeport Energy,2005,LS Power
+80,34497 2232,Bridgeport Energy,2008,CapitalSource/Capital Power
+80,34497 2232,Bridgeport Energy,2013,own/Cogentrix
+81,6854 31719 6832,,2001,NextEra Energy
+82,20884,,2001,WEC Energy Group
+83,5956 29926 6027 6028 5943,^Entergy,2001,Entergy
+84,134 22129 22125,AES (Eastern|Somerset|Cayuga),2001,AES Corp.
+84,134 22129 22125,AES (Eastern|Somerset|Cayuga),2012,Upstate New York Power Producers
+84,134 22129 22125,AES (Eastern|Somerset|Cayuga),2016,Beowulf / Riesling
+85,5511 58971,,2012,Castleton (Roseton)
+86,5914 7595 39006,Brookfield|Erie Boulevard|Great Lakes Hydro|Brascan|Safe Harbor,2001,Brookfield
+87,39006,,2001,NextEra Energy
+87,39006,,2013,Brookfield
+88,49890,ArcLight,2004,ArcLight
+89,22979 56991,Astoria Energy,2006,Astoria Energy
+90,3890,EFS Cogen|Cogen Tech.*Linden|Linden,2001,Linden Cogen (East Coast Power/GE)
+91,67000 65389,,2001,Linden Cogen (East Coast Power/GE)
+92,56204 19002,^CPV ,2001,Competitive Power Ventures
+93,62032,Granite Shore,2018,Granite Shore (Atlas/Castleton)
+94,22148 22484 23693 61669 61670 64904 61012,^AES ,2001,AES Corp.
+95,5695 55701 16885 34164 14402,^Sempra|Desert Star Energy|Copper Mountain|Palomar Energy|Elk Hills Power,2001,Sempra
+95,5695 55701 16885 34164 14402,^Sempra|Desert Star Energy|Copper Mountain|Palomar Energy|Elk Hills Power,2011,Sempra
+96,13069,,2004,Edison International
+97,54801,,2006,LS Power
+98,10530 54698 61173,La Paloma,2001,La Paloma
+99,8654 56559,High Desert Power,2003,Constellation Energy
+99,8654 56559,High Desert Power,2006,Tenaska Power Fund/MRP
+100,60431 7724,^MRP ,2008,MRP (Middle River Power)
+101,58288 59874 58377 59359,Topaz Solar|MidAmerican (Solar|Wind|Geo)|BHE Ren|Solar Star,2011,Berkshire Hathaway
+102,21970 58451 55958 50063,NextEra|^FPLE?[ -]|Northeast Energy Assoc|Horse Hollow|Capricorn Ridge|McCoy Solar|Desert Sunlight|^ESI ,2001,NextEra Energy
+103,49893,^Invenergy,2003,Invenergy
+104,56215 67192,E ?\.?ON Climate|^RWE,2008,E.ON AG
+104,56215 67192,E ?\.?ON Climate|^RWE,2019,RWE
+105,56769,Consolidated Edison Dev,2001,Consolidated Edison
+105,56769,Consolidated Edison Dev,2023,RWE
+106,5906 57170 60043,EDF Renew|enXco|Electricit.y? de France,2001,EDF
+107,49880,Horizon Wind|EDP Ren,2005,EDP Renewables
+108,15399,P P M Energy|Iberdrola Ren|Avangrid Ren,2001,ScottishPower plc
+108,15399,P P M Energy|Iberdrola Ren|Avangrid Ren,2007,Iberdrola S.A.
+109,17650,^Southern Power Co,2001,Southern Company
+110,2770 64366 65552,Terra-Gen|Caithness Energy,2001,Terra-Gen/Caithness
+111,50132 18611 60028 34428 34620 34431 34434 60249 18569 18518,^T[ae]naska,2001,Tenaska
+112,59155,First Wind,2006,First Wind
+112,59155,First Wind,2015,SunEdison/TerraForm
+112,59155,First Wind,2017,Brookfield
+113,54765 54766,Bear Swamp|^Emera Inc,2005,Emera/Brookfield (Bear Swamp)
+114,60453,,2014,Onward Energy
+115,65411,,2001,Duke Energy
+115,65411,,2023,Brookfield
+116,56545,^Pattern ,2010,Pattern
+117,16124 23801,,2001,Dynegy
+117,16124 23801,,2009,LS Power
+118,60503,Aurora Generation|Rockford (Gen|Power)|University Park (Gen|Energy)|Buchanan Gen,2016,LS Power
+119,5310,,2001,Doswell
+119,5310,,2018,LS Power
+120,61121,,2016,TransCanada (TC Energy)
+120,61121,,2017,LS Power
+121,61267 56412,,2017,LS Power
+122,56236,,2014,LS Power
+123,56927,,2011,LS Power
+124,56818 61932,,2011,ArcLight
+125,62643 62088 61933,,2018,Talen
+126,,^USCE|^US ?A?CE|Corps of Eng,2001,US Army Corps of Engineers
+127,,Bureau of Rec|U ?S ?B ?R|USBR,2001,US Bureau of Reclamation
+128,18642,Tennessee Valley Auth,2001,Tennessee Valley Authority

@@ -1,0 +1,788 @@
+utility_id_ferc1,year,sec_name,co_registrants,n_filings
+21,1993,interstate power co,,1
+21,1994,interstate power co,,1
+21,1995,interstate power co,,2
+21,1996,interstate power co;interstate power co /wi/,,3
+21,1997,interstate power co,,1
+27,1993,montana power co /mt/,,1
+27,1994,montana power co /mt/,,1
+27,1995,montana power co /mt/,,1
+27,1996,montana power co /mt/,,1
+27,1997,montana power co /mt/,,1
+27,1998,montana power co /mt/,,1
+27,1999,montana power co /mt/,,1
+27,2000,montana power co /mt/,,1
+27,2001,montana power llc,,1
+159,1993,consolidated edison co of new york inc,,1
+159,1995,consolidated edison co of new york inc,,1
+159,1996,consolidated edison co of new york inc,,1
+159,1997,consolidated edison co of new york inc,,1
+159,1998,consolidated edison co of new york inc,consolidated edison inc,2
+159,1999,consolidated edison co of new york inc,consolidated edison inc; orange & rockland utilities inc,3
+159,2000,consolidated edison co of new york inc,consolidated edison inc; orange & rockland utilities inc,3
+159,2001,consolidated edison co of new york inc,consolidated edison inc; orange & rockland utilities inc,3
+159,2002,consolidated edison co of new york inc,consolidated edison inc; orange & rockland utilities inc,3
+159,2003,consolidated edison co of new york inc,orange & rockland utilities inc,2
+159,2004,consolidated edison co of new york inc,consolidated edison inc; orange & rockland utilities inc,3
+159,2005,consolidated edison co of new york inc,consolidated edison inc,2
+159,2006,consolidated edison co of new york inc,consolidated edison inc,2
+159,2007,consolidated edison co of new york inc,consolidated edison inc,2
+159,2008,consolidated edison co of new york inc,consolidated edison inc,2
+159,2009,consolidated edison co of new york inc,consolidated edison inc,2
+159,2010,consolidated edison co of new york inc,consolidated edison inc,2
+159,2011,consolidated edison co of new york inc,consolidated edison inc,2
+159,2012,consolidated edison co of new york inc,consolidated edison inc,2
+159,2013,consolidated edison co of new york inc,consolidated edison inc,2
+159,2014,consolidated edison co of new york inc,consolidated edison inc,2
+159,2015,consolidated edison co of new york inc,consolidated edison inc,2
+159,2016,consolidated edison co of new york inc,consolidated edison inc,2
+159,2017,consolidated edison co of new york inc,consolidated edison inc,2
+159,2018,consolidated edison co of new york inc,consolidated edison inc,2
+159,2019,consolidated edison co of new york inc,consolidated edison inc,2
+159,2020,consolidated edison co of new york inc,consolidated edison inc,2
+159,2021,consolidated edison co of new york inc,consolidated edison inc,2
+159,2022,consolidated edison co of new york inc,consolidated edison inc,2
+162,1993,puget sound power & light co /wa/,,1
+162,1994,puget sound power & light co /wa/,,1
+162,1995,puget sound power & light co /wa/,,1
+162,1996,puget sound energy inc,,1
+162,1997,puget sound energy inc,,1
+162,1998,puget sound energy inc,,2
+162,1999,puget sound energy inc,,1
+162,2000,puget sound energy inc,,1
+162,2001,puget sound energy inc,puget energy inc /wa,2
+162,2002,puget sound energy inc,puget energy inc /wa,2
+162,2003,puget sound energy inc,puget energy inc /wa,2
+162,2004,puget sound energy inc,puget energy inc /wa,2
+162,2005,puget sound energy inc,puget energy inc /wa,2
+162,2006,puget sound energy inc,puget energy inc /wa,2
+162,2007,puget sound energy inc,puget energy inc /wa,2
+162,2008,puget sound energy inc,puget energy inc /wa,2
+162,2009,puget sound energy inc,puget energy inc /wa,2
+162,2010,puget sound energy inc,puget energy inc /wa,2
+162,2011,puget sound energy inc,puget energy inc /wa,2
+162,2012,puget sound energy inc,puget energy inc /wa,2
+162,2013,puget sound energy inc,puget energy inc /wa,2
+162,2014,puget sound energy inc,puget energy inc /wa,2
+162,2015,puget sound energy inc,puget energy inc /wa,2
+162,2016,puget sound energy inc,puget energy inc /wa,2
+162,2017,puget sound energy inc,puget energy inc /wa,2
+162,2018,puget sound energy inc,puget energy inc /wa,2
+162,2019,puget sound energy inc,puget energy inc /wa,2
+162,2020,puget sound energy inc,puget energy inc /wa,2
+162,2021,puget sound energy inc,puget energy inc /wa,2
+162,2022,puget sound energy inc,puget energy inc /wa,2
+167,1993,peco energy co,,1
+167,1995,peco energy co,,1
+167,1996,peco energy co,,1
+167,1997,peco energy co,,1
+167,1998,peco energy co,,1
+167,1999,peco energy co,,2
+167,2000,peco energy co;peco energy transition trust,commonwealth edison co; exelon corp,5
+167,2001,peco energy co;peco energy transition trust,commonwealth edison co; exelon corp,4
+167,2002,peco energy co,commonwealth edison co; exelon corp; exelon generation co llc,8
+167,2003,peco energy co,commonwealth edison co; exelon corp; exelon generation co llc,4
+167,2004,peco energy co,commonwealth edison co; exelon corp; exelon generation co llc,4
+167,2005,peco energy co,commonwealth edison co; exelon corp; exelon generation co llc,4
+167,2006,peco energy co,commonwealth edison co; exelon corp; exelon generation co llc,4
+167,2007,peco energy co,commonwealth edison co; exelon corp; exelon generation co llc,4
+167,2008,peco energy co,commonwealth edison co; exelon corp; exelon generation co llc,8
+167,2009,peco energy co,commonwealth edison co; exelon corp; exelon generation co llc,4
+167,2010,peco energy co,commonwealth edison co; exelon corp; exelon generation co llc,4
+167,2011,peco energy co,commonwealth edison co; exelon corp; exelon generation co llc,4
+167,2012,peco energy co,baltimore gas & electric co; commonwealth edison co; exelon corp; exelon generation co llc,6
+167,2013,peco energy co,baltimore gas & electric co; commonwealth edison co; exelon corp; exelon generation co llc,5
+167,2014,peco energy co,baltimore gas & electric co; commonwealth edison co; exelon corp; exelon generation co llc,5
+167,2015,peco energy co,baltimore gas & electric co; commonwealth edison co; exelon corp; exelon generation co llc,5
+167,2016,peco energy co,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; exelon generation co llc; pepco holdings llc; potomac electric power co,9
+167,2017,peco energy co,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; exelon generation co llc; pepco holdings llc; potomac electric power co,9
+167,2018,peco energy co,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; exelon generation co llc; pepco holdings llc; potomac electric power co,9
+167,2019,peco energy co,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; exelon generation co llc; pepco holdings llc; potomac electric power co,9
+167,2020,peco energy co,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; exelon generation co llc; pepco holdings llc; potomac electric power co,9
+167,2021,peco energy co,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; pepco holdings llc; potomac electric power co,8
+167,2022,peco energy co,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; pepco holdings llc; potomac electric power co,8
+174,1993,ohio edison co,,1
+174,1994,ohio edison co,,2
+174,1995,ohio edison co,,1
+174,1996,ohio edison co,,1
+174,1997,ohio edison co,cleveland electric illuminating co; firstenergy corp; pennsylvania power co; toledo edison co,5
+174,1998,ohio edison co,cleveland electric illuminating co; firstenergy corp; pennsylvania power co; toledo edison co,5
+174,1999,ohio edison co,cleveland electric illuminating co; firstenergy corp; pennsylvania power co; toledo edison co,10
+174,2000,ohio edison co,cleveland electric illuminating co; firstenergy corp; pennsylvania power co; toledo edison co,5
+174,2001,ohio edison co,cleveland electric illuminating co; firstenergy corp; jersey central power & light co; metropolitan edison co; pennsylvania electric co; pennsylvania power co; toledo edison co,8
+174,2002,ohio edison co,cleveland electric illuminating co; firstenergy corp; jersey central power & light co; metropolitan edison co; pennsylvania electric co; pennsylvania power co; toledo edison co,14
+174,2003,ohio edison co,cleveland electric illuminating co; firstenergy corp; jersey central power & light co; metropolitan edison co; pennsylvania electric co; pennsylvania power co; toledo edison co,16
+174,2004,ohio edison co,cleveland electric illuminating co; firstenergy corp; jersey central power & light co; metropolitan edison co; pennsylvania electric co; pennsylvania power co; toledo edison co,8
+174,2005,ohio edison co,cleveland electric illuminating co; firstenergy corp; jersey central power & light co; metropolitan edison co; pennsylvania electric co; pennsylvania power co; toledo edison co,8
+174,2006,ohio edison co,cleveland electric illuminating co; firstenergy corp; jersey central power & light co; metropolitan edison co; pennsylvania electric co; toledo edison co,9
+174,2007,ohio edison co,cleveland electric illuminating co; firstenergy corp; firstenergy solutions corp.; jersey central power & light co; metropolitan edison co; pennsylvania electric co; toledo edison co,12
+174,2008,ohio edison co,cleveland electric illuminating co; firstenergy corp; firstenergy solutions corp.; jersey central power & light co; metropolitan edison co; pennsylvania electric co; toledo edison co,8
+174,2009,ohio edison co,cleveland electric illuminating co; firstenergy corp; firstenergy solutions corp.; jersey central power & light co; metropolitan edison co; pennsylvania electric co; toledo edison co,8
+174,2010,ohio edison co,cleveland electric illuminating co; firstenergy corp; firstenergy solutions corp.; jersey central power & light co; metropolitan edison co; pennsylvania electric co; toledo edison co,8
+174,2011,ohio edison co,cleveland electric illuminating co; firstenergy corp; firstenergy solutions corp.; jersey central power & light co; metropolitan edison co; pennsylvania electric co; toledo edison co,8
+174,2012,ohio edison co,firstenergy corp; firstenergy solutions corp.; jersey central power & light co,4
+174,2013,ohio edison co,cei funding llc; cleveland electric illuminating co; firstenergy ohio pirb special purpose trust 2013; oe funding llc; te funding llc; toledo edison co,14
+174,2014,ohio edison co,cei funding llc; cleveland electric illuminating co; firstenergy ohio pirb special purpose trust 2013; oe funding llc; te funding llc; toledo edison co,7
+174,2015,ohio edison co,cei funding llc; cleveland electric illuminating co; firstenergy ohio pirb special purpose trust 2013; oe funding llc; te funding llc; toledo edison co,7
+174,2016,ohio edison co,cei funding llc; cleveland electric illuminating co; firstenergy ohio pirb special purpose trust 2013; oe funding llc; te funding llc; toledo edison co,7
+174,2017,ohio edison co,cei funding llc; cleveland electric illuminating co; firstenergy ohio pirb special purpose trust 2013; oe funding llc; te funding llc; toledo edison co,7
+174,2018,ohio edison co,cei funding llc; cleveland electric illuminating co; firstenergy ohio pirb special purpose trust 2013; oe funding llc; te funding llc; toledo edison co,7
+174,2019,ohio edison co,cei funding llc; cleveland electric illuminating co; firstenergy ohio pirb special purpose trust 2013; oe funding llc; te funding llc; toledo edison co,7
+174,2020,ohio edison co,cei funding llc; cleveland electric illuminating co; firstenergy ohio pirb special purpose trust 2013; oe funding llc; te funding llc; toledo edison co,7
+174,2021,ohio edison co,cei funding llc; cleveland electric illuminating co; firstenergy ohio pirb special purpose trust 2013; oe funding llc; te funding llc; toledo edison co,7
+174,2022,ohio edison co,cei funding llc; cleveland electric illuminating co; firstenergy ohio pirb special purpose trust 2013; oe funding llc; te funding llc; toledo edison co,7
+182,1993,washington water power co,,1
+182,1994,washington water power co,,1
+182,1995,washington water power co,,1
+182,1996,washington water power co,,1
+182,1997,washington water power co,,1
+182,1998,avista corp,,1
+182,1999,avista corp,,1
+182,2000,avista corp;avistar communications corp,,3
+182,2001,avista corp;avistar communications corp,,2
+182,2002,avista corp;avistar communications corp,,2
+182,2003,avista corp;avistar communications corp,,3
+182,2004,avista corp;avistar communications corp,,2
+182,2005,avista corp;avistar communications corp,,2
+182,2006,avista corp;avistar communications corp,,2
+182,2007,avista corp;avistar communications corp,,2
+182,2008,avista corp;avistar communications corp,,2
+182,2009,avista corp;avistar communications corp,,2
+182,2010,avista corp;avistar communications corp,,3
+182,2011,avista corp;avistar communications corp,,2
+182,2012,avista corp,,1
+182,2013,avista corp,,1
+182,2014,avista corp,,1
+182,2015,avista corp,,1
+182,2016,avista corp;avista healthcare public acquisition corp.,,2
+182,2017,avista corp;avista healthcare public acquisition corp.,,3
+182,2018,avista corp,,1
+182,2019,avista corp,,1
+182,2020,avista corp,,1
+182,2021,avista corp;avista public acquisition corp. ii,,2
+182,2022,avista corp,,1
+184,1995,detroit edison co,dte energy co,2
+184,1996,detroit edison co,dte energy co,2
+184,1997,detroit edison co,dte energy co,2
+184,1998,detroit edison co,dte energy co,2
+184,1999,detroit edison co,dte energy co,2
+184,2000,detroit edison co,dte energy co,2
+184,2001,detroit edison co;detroit edison securitization funding llc,,2
+184,2002,detroit edison co;detroit edison securitization funding llc,,2
+184,2003,detroit edison co;detroit edison securitization funding llc,,2
+184,2004,detroit edison co;detroit edison securitization funding llc,,3
+184,2005,detroit edison co,,1
+184,2006,detroit edison co,,1
+184,2007,detroit edison co,,1
+184,2008,detroit edison co,,1
+184,2009,detroit edison co,,1
+184,2010,detroit edison co,,1
+184,2011,detroit edison co,,1
+184,2012,dte electric co,,1
+184,2013,dte electric co,,1
+184,2014,dte electric co,,1
+184,2015,dte electric co,dte energy co,2
+184,2016,dte electric co,dte energy co,2
+184,2017,dte electric co,dte energy co,2
+184,2018,dte electric co,dte energy co,2
+184,2019,dte electric co,dte energy co,2
+184,2020,dte electric co,dte energy co,2
+184,2021,dte electric co,dte energy co,2
+184,2022,dte electric co;dte electric securitization funding i llc,dte energy co,3
+186,1996,el paso electric co /tx/,,1
+186,1997,el paso electric co /tx/,,1
+186,1998,el paso electric co /tx/,,1
+186,1999,el paso electric co /tx/,,1
+186,2000,el paso electric co /tx/,,1
+186,2001,el paso electric co /tx/,,1
+186,2002,el paso electric co /tx/,,1
+186,2003,el paso electric co /tx/,,2
+186,2004,el paso electric co /tx/,,1
+186,2005,el paso electric co /tx/,,1
+186,2006,el paso electric co /tx/,,1
+186,2007,el paso electric co /tx/,,1
+186,2008,el paso electric co /tx/,,1
+186,2009,el paso electric co /tx/,,1
+186,2010,el paso electric co /tx/,,1
+186,2011,el paso electric co /tx/,,1
+186,2012,el paso electric co /tx/,,1
+186,2013,el paso electric co /tx/,,1
+186,2014,el paso electric co /tx/,,1
+186,2015,el paso electric co /tx/,,1
+186,2016,el paso electric co /tx/,,1
+186,2017,el paso electric co /tx/,,1
+186,2018,el paso electric co /tx/,,1
+186,2019,el paso electric co /tx/,,2
+216,1993,idaho power co,,1
+216,1994,idaho power co,,1
+216,1995,idaho power co,,3
+216,1996,idaho power co,,1
+216,1997,idaho power co,,1
+216,1999,idaho power co,idacorp inc,3
+216,2000,idaho power co,idacorp inc,2
+216,2001,idaho power co,,1
+216,2002,idaho power co,idacorp inc,2
+216,2003,idaho power co,idacorp inc,2
+216,2004,idaho power co,idacorp inc,2
+216,2005,idaho power co,idacorp inc,2
+216,2006,idaho power co,idacorp inc,6
+216,2007,idaho power co,idacorp inc,2
+216,2008,idaho power co,idacorp inc,2
+216,2009,idaho power co,idacorp inc,2
+216,2010,idaho power co,idacorp inc,2
+216,2011,idaho power co,idacorp inc,2
+216,2012,idaho power co,idacorp inc,2
+216,2013,idaho power co,idacorp inc,2
+216,2014,idaho power co,idacorp inc,2
+216,2015,idaho power co,idacorp inc,2
+216,2016,idaho power co,idacorp inc,2
+216,2017,idaho power co,idacorp inc,2
+216,2018,idaho power co,idacorp inc,2
+216,2019,idaho power co,idacorp inc,2
+216,2020,idaho power co,idacorp inc,2
+216,2021,idaho power co,idacorp inc,2
+216,2022,idaho power co,idacorp inc,2
+221,1993,union electric co,,1
+221,1994,union electric co,,1
+221,1995,union electric co,,1
+221,1996,union electric co,,1
+221,1997,union electric co,,1
+221,1998,union electric co,,1
+221,1999,union electric co,,1
+221,2000,union electric co,,1
+221,2001,union electric co,,1
+221,2002,union electric co,,2
+221,2003,union electric co,ameren corp; amerenenergy generating co; central illinois light co; central illinois public service co; cilcorp inc,6
+221,2004,union electric co,ameren corp; amerenenergy generating co; central illinois light co; central illinois public service co; cilcorp inc; illinois power co,7
+221,2005,union electric co,ameren corp; amerenenergy generating co; central illinois light co; central illinois public service co; cilcorp inc; illinois power co,7
+221,2006,union electric co,ameren corp; amerenenergy generating co; central illinois light co; central illinois public service co; cilcorp inc; illinois power co,7
+221,2007,union electric co,ameren corp; amerenenergy generating co; central illinois light co; central illinois public service co; cilcorp inc; illinois power co,7
+221,2008,union electric co,ameren corp; ameren energy generating co; central illinois light co; central illinois public service co; cilcorp inc; illinois power co,7
+221,2009,union electric co,ameren corp; ameren energy generating co; central illinois light co; central illinois public service co; illinois power co,6
+221,2010,union electric co,ameren corp; ameren energy generating co; ameren illinois co,4
+221,2011,union electric co,ameren corp; ameren energy generating co; ameren illinois co,4
+221,2012,union electric co,ameren corp; ameren illinois co,3
+221,2013,union electric co,ameren corp; ameren illinois co,3
+221,2014,union electric co,ameren corp; ameren illinois co,3
+221,2015,union electric co,ameren corp; ameren illinois co,3
+221,2016,union electric co,ameren corp; ameren illinois co,3
+221,2017,union electric co,ameren corp; ameren illinois co,3
+221,2018,union electric co,ameren corp; ameren illinois co,3
+221,2019,union electric co,ameren corp; ameren illinois co,3
+221,2020,union electric co,ameren corp; ameren illinois co,3
+221,2021,union electric co,ameren corp; ameren illinois co,3
+221,2022,union electric co,ameren corp; ameren illinois co,3
+225,1993,western resources inc /ks,,1
+225,1995,western resources inc /ks,,1
+225,1996,western resources inc /ks,,1
+225,1997,western resources inc /ks,,2
+225,1998,western resources inc /ks,,1
+225,1999,western resources inc /ks,,2
+225,2000,western resources inc /ks,,3
+225,2001,western resources inc /ks,,3
+225,2002,westar energy inc /ks,,1
+225,2003,westar energy inc /ks,,2
+225,2004,westar energy inc /ks,,1
+225,2005,westar energy inc /ks,,1
+225,2006,westar energy inc /ks,,1
+225,2007,westar energy inc /ks,,1
+225,2008,westar energy inc /ks,,1
+225,2009,westar energy inc /ks,,1
+225,2010,westar energy inc /ks,,1
+225,2011,westar energy inc /ks,,1
+225,2012,westar energy inc /ks,,1
+225,2013,westar energy inc /ks,,1
+225,2014,westar energy inc /ks,,1
+225,2015,westar energy inc /ks,,1
+225,2016,westar energy inc /ks,,2
+225,2017,westar energy inc /ks,,2
+225,2018,westar energy inc /ks,"evergy, inc.; kansas city power & light co",3
+227,1994,public service co of colorado,,1
+227,1995,public service co of colorado,,1
+227,1996,public service co of colorado,,2
+227,1999,public service co of colorado,new century energies inc; southwestern public service co,3
+227,2000,public service co of colorado,northern states power co; northern states power co /wi/; southwestern public service co,8
+227,2001,public service co of colorado,northern states power co; northern states power co /wi/; southwestern public service co,4
+227,2002,public service co of colorado,northern states power co; northern states power co /wi/; southwestern public service co,4
+227,2003,public service co of colorado,northern states power co; northern states power co /wi/; southwestern public service co,4
+227,2004,public service co of colorado,,1
+227,2005,public service co of colorado,,1
+227,2006,public service co of colorado,,1
+227,2007,public service co of colorado,,1
+227,2008,public service co of colorado,,1
+227,2009,public service co of colorado,,1
+227,2010,public service co of colorado,,1
+227,2011,public service co of colorado,,1
+227,2012,public service co of colorado,,1
+227,2013,public service co of colorado,,1
+227,2014,public service co of colorado,,1
+227,2015,public service co of colorado,,1
+227,2016,public service co of colorado,,1
+227,2017,public service co of colorado,,1
+227,2018,public service co of colorado,,1
+227,2019,public service co of colorado,,1
+227,2020,public service co of colorado,,1
+227,2021,public service co of colorado,,1
+227,2022,public service co of colorado,,1
+229,2000,northern states power co,northern states power co /wi/; public service co of colorado; southwestern public service co,8
+229,2001,northern states power co,northern states power co /wi/; public service co of colorado; southwestern public service co,4
+229,2002,northern states power co,northern states power co /wi/; public service co of colorado; southwestern public service co,4
+229,2003,northern states power co,northern states power co /wi/; public service co of colorado; southwestern public service co,4
+229,2004,northern states power co,,1
+229,2005,northern states power co,,1
+229,2006,northern states power co,,1
+229,2007,northern states power co,,1
+229,2008,northern states power co,,1
+229,2009,northern states power co,,1
+229,2010,northern states power co,,1
+229,2011,northern states power co,,1
+229,2012,northern states power co,,1
+229,2013,northern states power co,,1
+229,2014,northern states power co,,1
+229,2015,northern states power co,,1
+229,2016,northern states power co,,1
+229,2017,northern states power co,,1
+229,2018,northern states power co,,1
+229,2019,northern states power co,,1
+229,2020,northern states power co,,1
+229,2021,northern states power co,,1
+229,2022,northern states power co,,1
+230,1994,southwestern public service co,,1
+230,1995,southwestern public service co,,1
+230,1996,southwestern public service co,,1
+230,1999,southwestern public service co,new century energies inc; public service co of colorado,3
+230,2000,southwestern public service co,northern states power co; northern states power co /wi/; public service co of colorado,8
+230,2001,southwestern public service co,northern states power co; northern states power co /wi/; public service co of colorado,4
+230,2002,southwestern public service co,northern states power co; northern states power co /wi/; public service co of colorado,4
+230,2003,southwestern public service co,northern states power co; northern states power co /wi/; public service co of colorado,4
+230,2004,southwestern public service co,,1
+230,2005,southwestern public service co,,1
+230,2006,southwestern public service co,,1
+230,2007,southwestern public service co,,1
+230,2008,southwestern public service co,,1
+230,2009,southwestern public service co,,1
+230,2010,southwestern public service co,,1
+230,2011,southwestern public service co,,1
+230,2012,southwestern public service co,,1
+230,2013,southwestern public service co,,1
+230,2014,southwestern public service co,,1
+230,2015,southwestern public service co,,1
+230,2016,southwestern public service co,,1
+230,2017,southwestern public service co,,1
+230,2018,southwestern public service co,,1
+230,2019,southwestern public service co,,1
+230,2020,southwestern public service co,,1
+230,2021,southwestern public service co,,1
+230,2022,southwestern public service co,,1
+246,1993,central hudson gas & electric corp,,1
+246,1994,central hudson gas & electric corp,,2
+246,1995,central hudson gas & electric corp,,1
+246,1996,central hudson gas & electric corp,,2
+246,1997,central hudson gas & electric corp,,2
+246,1998,central hudson gas & electric corp,,1
+246,1999,central hudson gas & electric corp,,2
+246,2000,central hudson gas & electric corp,,1
+246,2001,central hudson gas & electric corp,ch energy group inc,3
+246,2002,central hudson gas & electric corp,ch energy group inc,2
+246,2003,central hudson gas & electric corp,ch energy group inc,4
+246,2004,central hudson gas & electric corp,ch energy group inc,2
+246,2005,central hudson gas & electric corp,ch energy group inc,2
+246,2006,central hudson gas & electric corp,,1
+246,2007,central hudson gas & electric corp,ch energy group inc,2
+246,2008,central hudson gas & electric corp,ch energy group inc,2
+246,2009,central hudson gas & electric corp,ch energy group inc,2
+246,2010,central hudson gas & electric corp,ch energy group inc,2
+246,2011,central hudson gas & electric corp,ch energy group inc,4
+246,2012,central hudson gas & electric corp,ch energy group inc,2
+248,1993,baltimore gas & electric co,,1
+248,1995,baltimore gas & electric co,,1
+248,1996,baltimore gas & electric co,,1
+248,1997,baltimore gas & electric co,,1
+248,1998,baltimore gas & electric co,,1
+248,1999,baltimore gas & electric co,constellation energy group inc,2
+248,2000,baltimore gas & electric co,constellation energy group inc,2
+248,2001,baltimore gas & electric co,constellation energy group inc,2
+248,2002,baltimore gas & electric co,constellation energy group inc,2
+248,2003,baltimore gas & electric co,constellation energy group inc,2
+248,2004,baltimore gas & electric co,constellation energy group inc,2
+248,2005,baltimore gas & electric co,constellation energy group inc,2
+248,2006,baltimore gas & electric co,constellation energy group inc,2
+248,2007,baltimore gas & electric co,constellation energy group inc,2
+248,2008,baltimore gas & electric co,constellation energy group inc,2
+248,2009,baltimore gas & electric co,constellation energy group inc,2
+248,2010,baltimore gas & electric co,constellation energy group inc,2
+248,2011,baltimore gas & electric co,constellation energy group inc,2
+248,2012,baltimore gas & electric co,commonwealth edison co; exelon corp; exelon generation co llc; peco energy co,5
+248,2013,baltimore gas & electric co,commonwealth edison co; exelon corp; exelon generation co llc; peco energy co,5
+248,2014,baltimore gas & electric co,commonwealth edison co; exelon corp; exelon generation co llc; peco energy co,5
+248,2015,baltimore gas & electric co,commonwealth edison co; exelon corp; exelon generation co llc; peco energy co,5
+248,2016,baltimore gas & electric co,atlantic city electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; exelon generation co llc; peco energy co; pepco holdings llc; potomac electric power co,9
+248,2017,baltimore gas & electric co,atlantic city electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; exelon generation co llc; peco energy co; pepco holdings llc; potomac electric power co,9
+248,2018,baltimore gas & electric co,atlantic city electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; exelon generation co llc; peco energy co; pepco holdings llc; potomac electric power co,9
+248,2019,baltimore gas & electric co,atlantic city electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; exelon generation co llc; peco energy co; pepco holdings llc; potomac electric power co,9
+248,2020,baltimore gas & electric co,atlantic city electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; exelon generation co llc; peco energy co; pepco holdings llc; potomac electric power co,9
+248,2021,baltimore gas & electric co,atlantic city electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; peco energy co; pepco holdings llc; potomac electric power co,8
+248,2022,baltimore gas & electric co,atlantic city electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; peco energy co; pepco holdings llc; potomac electric power co,8
+249,1994,empire district electric co,,1
+249,1995,empire district electric co,,1
+249,1996,empire district electric co,,1
+249,1997,empire district electric co,,1
+249,1998,empire district electric co,,1
+249,1999,empire district electric co,,1
+249,2000,empire district electric co,,1
+249,2001,empire district electric co,,1
+249,2002,empire district electric co,,1
+249,2003,empire district electric co,,1
+249,2004,empire district electric co,,1
+249,2005,empire district electric co,,1
+249,2006,empire district electric co,,2
+249,2007,empire district electric co,,1
+249,2008,empire district electric co,,1
+249,2009,empire district electric co,,1
+249,2010,empire district electric co,,1
+249,2011,empire district electric co,,1
+249,2012,empire district electric co,,1
+249,2013,empire district electric co,,1
+249,2014,empire district electric co,,1
+249,2015,empire district electric co,,1
+254,1993,kansas city power & light co,,1
+254,1995,kansas city power & light co,,1
+254,1996,kansas city power & light co,,1
+254,1997,kansas city power & light co,,1
+254,1998,kansas city power & light co,,1
+254,1999,kansas city power & light co,,1
+254,2000,kansas city power & light co,,1
+254,2001,kansas city power & light co,great plains energy inc,3
+254,2002,kansas city power & light co,great plains energy inc,2
+254,2003,kansas city power & light co,great plains energy inc,4
+254,2004,kansas city power & light co,great plains energy inc,2
+254,2005,kansas city power & light co,great plains energy inc,2
+254,2006,kansas city power & light co,great plains energy inc,2
+254,2007,kansas city power & light co,great plains energy inc,2
+254,2008,kansas city power & light co,great plains energy inc,2
+254,2009,kansas city power & light co,great plains energy inc,2
+254,2010,kansas city power & light co,great plains energy inc,2
+254,2011,kansas city power & light co,great plains energy inc,2
+254,2012,kansas city power & light co,great plains energy inc,2
+254,2013,kansas city power & light co,great plains energy inc,2
+254,2014,kansas city power & light co,great plains energy inc,2
+254,2015,kansas city power & light co,great plains energy inc,2
+254,2016,kansas city power & light co,great plains energy inc,2
+254,2017,kansas city power & light co,great plains energy inc,2
+254,2018,kansas city power & light co,"evergy, inc.; westar energy inc /ks",3
+272,1993,otter tail power co,,1
+272,1994,otter tail power co,,1
+272,1995,otter tail power co,,1
+272,1996,otter tail power co,,1
+272,1997,otter tail power co,,1
+272,1998,otter tail power co,,1
+272,1999,otter tail power co,,1
+272,2000,otter tail power co,,1
+272,2001,otter tail corp,,1
+272,2002,otter tail corp,,1
+272,2003,otter tail corp,,1
+272,2004,otter tail corp,,1
+272,2005,otter tail corp,,1
+272,2006,otter tail corp,,1
+272,2007,otter tail corp,,1
+272,2008,"otter tail ag enterprises, llc;otter tail corp",,3
+272,2009,otter tail corp,,1
+272,2010,otter tail corp,,1
+272,2011,otter tail corp,,1
+272,2012,otter tail corp,,1
+272,2013,otter tail corp,,1
+272,2014,otter tail corp,,1
+272,2015,otter tail corp,,1
+272,2016,otter tail corp,,2
+272,2017,otter tail corp,,2
+272,2018,otter tail corp,,1
+272,2019,otter tail corp,,1
+272,2020,otter tail corp,,1
+272,2021,otter tail corp,,1
+272,2022,otter tail corp,,1
+275,1993,niagara mohawk power corp /ny/,,2
+275,1995,niagara mohawk power corp /ny/,,1
+275,1996,niagara mohawk power corp /ny/,,2
+275,1997,niagara mohawk power corp /ny/,,3
+275,1998,niagara mohawk power corp /ny/,,1
+275,1999,niagara mohawk power corp /ny/,niagara mohawk holdings inc/ny,2
+275,2000,niagara mohawk power corp /ny/,,1
+275,2001,niagara mohawk power corp /ny/,,2
+275,2002,niagara mohawk power corp /ny/,,3
+275,2003,niagara mohawk power corp /ny/,,2
+275,2004,niagara mohawk power corp /ny/,,1
+275,2005,niagara mohawk power corp /ny/,,1
+275,2006,niagara mohawk power corp /ny/,,1
+290,1993,potomac electric power co,,1
+290,1995,potomac electric power co,,1
+290,1996,potomac electric power co,,1
+290,1997,potomac electric power co,,1
+290,1998,potomac electric power co,,1
+290,1999,potomac electric power co,,1
+290,2000,potomac electric power co,,1
+290,2001,potomac electric power co,,1
+290,2002,potomac electric power co,,1
+290,2003,potomac electric power co,,1
+290,2004,potomac electric power co,,2
+290,2005,potomac electric power co,atlantic city electric co; delmarva power & light co /de/; pepco holdings inc,4
+290,2006,potomac electric power co,atlantic city electric co; delmarva power & light co /de/; pepco holdings inc,4
+290,2007,potomac electric power co,atlantic city electric co; delmarva power & light co /de/; pepco holdings inc,4
+290,2008,potomac electric power co,atlantic city electric co; delmarva power & light co /de/; pepco holdings inc,4
+290,2009,potomac electric power co,atlantic city electric co; delmarva power & light co /de/; pepco holdings inc,4
+290,2010,potomac electric power co,atlantic city electric co; delmarva power & light co /de/; pepco holdings inc,4
+290,2011,potomac electric power co,atlantic city electric co; delmarva power & light co /de/; pepco holdings inc,8
+290,2012,potomac electric power co,atlantic city electric co; delmarva power & light co /de/; pepco holdings inc,4
+290,2013,potomac electric power co,atlantic city electric co; delmarva power & light co /de/; pepco holdings inc,4
+290,2014,potomac electric power co,atlantic city electric co; delmarva power & light co /de/; pepco holdings inc,4
+290,2015,potomac electric power co,atlantic city electric co; delmarva power & light co /de/; pepco holdings inc,4
+290,2016,potomac electric power co,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; exelon generation co llc; peco energy co; pepco holdings llc,9
+290,2017,potomac electric power co,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; exelon generation co llc; peco energy co; pepco holdings llc,9
+290,2018,potomac electric power co,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; exelon generation co llc; peco energy co; pepco holdings llc,9
+290,2019,potomac electric power co,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; exelon generation co llc; peco energy co; pepco holdings llc,9
+290,2020,potomac electric power co,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; exelon generation co llc; peco energy co; pepco holdings llc,9
+290,2021,potomac electric power co,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; peco energy co; pepco holdings llc,8
+290,2022,potomac electric power co,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; delmarva power & light co /de/; exelon corp; peco energy co; pepco holdings llc,8
+291,1993,delmarva power & light co /de/,,1
+291,1994,delmarva power & light co /de/,,1
+291,1995,delmarva power & light co /de/,,1
+291,1996,delmarva power & light co /de/,,1
+291,1997,delmarva power & light co /de/,,1
+291,1998,delmarva power & light co /de/,,1
+291,1999,delmarva power & light co /de/,,1
+291,2000,delmarva power & light co /de/,,1
+291,2001,delmarva power & light co /de/,,1
+291,2002,delmarva power & light co /de/,,1
+291,2003,delmarva power & light co /de/,,2
+291,2004,delmarva power & light co /de/,,2
+291,2005,delmarva power & light co /de/,atlantic city electric co; pepco holdings inc; potomac electric power co,4
+291,2006,delmarva power & light co /de/,atlantic city electric co; pepco holdings inc; potomac electric power co,4
+291,2007,delmarva power & light co /de/,atlantic city electric co; pepco holdings inc; potomac electric power co,4
+291,2008,delmarva power & light co /de/,atlantic city electric co; pepco holdings inc; potomac electric power co,4
+291,2009,delmarva power & light co /de/,atlantic city electric co; pepco holdings inc; potomac electric power co,4
+291,2010,delmarva power & light co /de/,atlantic city electric co; pepco holdings inc; potomac electric power co,4
+291,2011,delmarva power & light co /de/,atlantic city electric co; pepco holdings inc; potomac electric power co,8
+291,2012,delmarva power & light co /de/,atlantic city electric co; pepco holdings inc; potomac electric power co,4
+291,2013,delmarva power & light co /de/,atlantic city electric co; pepco holdings inc; potomac electric power co,4
+291,2014,delmarva power & light co /de/,atlantic city electric co; pepco holdings inc; potomac electric power co,4
+291,2015,delmarva power & light co /de/,atlantic city electric co; pepco holdings inc; potomac electric power co,4
+291,2016,delmarva power & light co /de/,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; exelon corp; exelon generation co llc; peco energy co; pepco holdings llc; potomac electric power co,9
+291,2017,delmarva power & light co /de/,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; exelon corp; exelon generation co llc; peco energy co; pepco holdings llc; potomac electric power co,9
+291,2018,delmarva power & light co /de/,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; exelon corp; exelon generation co llc; peco energy co; pepco holdings llc; potomac electric power co,9
+291,2019,delmarva power & light co /de/,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; exelon corp; exelon generation co llc; peco energy co; pepco holdings llc; potomac electric power co,9
+291,2020,delmarva power & light co /de/,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; exelon corp; exelon generation co llc; peco energy co; pepco holdings llc; potomac electric power co,9
+291,2021,delmarva power & light co /de/,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; exelon corp; peco energy co; pepco holdings llc; potomac electric power co,8
+291,2022,delmarva power & light co /de/,atlantic city electric co; baltimore gas & electric co; commonwealth edison co; exelon corp; peco energy co; pepco holdings llc; potomac electric power co,8
+299,1993,united illuminating co,,1
+299,1994,united illuminating co,,1
+299,1995,united illuminating co,,3
+299,1996,united illuminating co,,1
+299,1997,united illuminating co,,1
+299,1998,united illuminating co,,4
+299,1999,united illuminating co,,1
+302,1995,maine public service co,,1
+302,1996,maine public service co,,1
+302,1997,maine public service co,,1
+302,1998,maine public service co,,1
+302,1999,maine public service co,,2
+302,2000,maine public service co,,1
+302,2001,maine public service co,,1
+302,2002,maine public service co,,2
+302,2003,maine & maritimes corp;maine public service co,,2
+302,2004,maine & maritimes corp,,1
+302,2005,maine & maritimes corp,,2
+302,2006,maine & maritimes corp,,1
+302,2007,maine & maritimes corp,,1
+302,2008,maine & maritimes corp,,1
+302,2009,maine & maritimes corp,,2
+303,1993,pacificorp /or/,,2
+303,1994,pacificorp /or/,,2
+303,1995,pacificorp /or/,,2
+303,1996,pacificorp /or/,,2
+303,1997,pacificorp /or/,,2
+303,1998,pacificorp /or/,,3
+303,1999,pacificorp /or/,,1
+303,2000,pacificorp /or/,,1
+303,2001,pacificorp /or/,,1
+303,2002,pacificorp /or/,,1
+303,2003,pacificorp /or/,,1
+303,2004,pacificorp /or/,,1
+303,2005,pacificorp /or/,,1
+303,2006,pacificorp /or/,,1
+303,2007,pacificorp /or/,,1
+303,2008,pacificorp /or/,,1
+303,2009,pacificorp /or/,,1
+303,2010,pacificorp /or/,,1
+303,2011,pacificorp /or/,,1
+303,2012,pacificorp /or/,,1
+303,2013,pacificorp /or/,,1
+303,2014,pacificorp /or/,,1
+303,2015,pacificorp /or/;pacificorp holdings ltd.,berkshire hathaway energy co; midamerican energy co; midamerican funding llc; nevada power co; sierra pacific power co,7
+303,2016,pacificorp /or/;pacificorp holdings ltd.,berkshire hathaway energy co; midamerican energy co; midamerican funding llc; nevada power co; sierra pacific power co,8
+303,2017,pacificorp /or/,berkshire hathaway energy co; midamerican energy co; midamerican funding llc; nevada power co; sierra pacific power co,6
+303,2018,pacificorp /or/,berkshire hathaway energy co; midamerican energy co; midamerican funding llc; nevada power co; sierra pacific power co,6
+303,2019,pacificorp /or/,berkshire hathaway energy co; midamerican energy co; midamerican funding llc; nevada power co; sierra pacific power co,6
+303,2020,pacificorp /or/,"berkshire hathaway energy co; eastern energy gas holdings, llc; midamerican energy co; midamerican funding llc; nevada power co; sierra pacific power co",7
+303,2021,pacificorp /or/,"berkshire hathaway energy co; eastern energy gas holdings, llc; midamerican energy co; midamerican funding llc; nevada power co; sierra pacific power co",7
+303,2022,pacificorp /or/,"berkshire hathaway energy co; eastern energy gas holdings, llc; eastern gas transmission & storage, inc.; midamerican energy co; midamerican funding llc; nevada power co; sierra pacific power co",8
+307,1995,minnesota power & light co,,1
+307,1996,minnesota power & light co,,1
+307,1997,minnesota power & light co,,1
+307,1998,minnesota power inc,,1
+307,1999,minnesota power inc,,1
+307,2000,allete,,1
+307,2001,allete inc,,1
+307,2002,allete inc,,1
+307,2003,allete inc,,1
+307,2004,allete inc,,1
+307,2005,allete inc,,1
+307,2006,allete inc,,1
+307,2007,allete inc,,1
+307,2008,allete inc,,2
+307,2009,allete inc,,1
+307,2010,allete inc,,1
+307,2011,allete inc,,1
+307,2012,allete inc,,1
+307,2013,allete inc,,1
+307,2014,allete inc,,1
+307,2015,allete inc,,1
+307,2016,allete inc,,1
+307,2017,allete inc,,1
+307,2018,allete inc,,1
+307,2019,allete inc,,1
+307,2020,allete inc,,1
+307,2021,allete inc,,1
+307,2022,allete inc,,1
+335,1993,madison gas & electric co,,1
+335,1995,madison gas & electric co,,1
+335,1996,madison gas & electric co,,1
+335,1997,madison gas & electric co,,1
+335,1998,madison gas & electric co,,1
+335,1999,madison gas & electric co,,2
+335,2000,madison gas & electric co,,1
+335,2001,madison gas & electric co,,1
+335,2002,madison gas & electric co,,1
+335,2003,madison gas & electric co,,1
+335,2004,madison gas & electric co,,1
+335,2005,madison gas & electric co,,1
+335,2006,madison gas & electric co,,1
+335,2007,madison gas & electric co,,1
+335,2008,madison gas & electric co,,1
+335,2009,madison gas & electric co,,1
+335,2010,madison gas & electric co,,1
+335,2011,madison gas & electric co,mge energy inc,2
+335,2012,madison gas & electric co,mge energy inc,2
+335,2013,madison gas & electric co,mge energy inc,2
+335,2014,madison gas & electric co,mge energy inc,2
+335,2015,madison gas & electric co,mge energy inc,2
+335,2016,madison gas & electric co,mge energy inc,2
+335,2017,madison gas & electric co,mge energy inc,2
+335,2018,madison gas & electric co,mge energy inc,2
+335,2019,madison gas & electric co,mge energy inc,2
+335,2020,madison gas & electric co,mge energy inc,2
+335,2021,madison gas & electric co,mge energy inc,2
+335,2022,madison gas & electric co,mge energy inc,2
+190,1993,orange & rockland utilities inc,,1
+190,1994,orange & rockland utilities inc,,2
+190,1995,orange & rockland utilities inc,,1
+190,1996,orange & rockland utilities inc,,1
+190,1997,orange & rockland utilities inc,,1
+190,1998,orange & rockland utilities inc,,1
+190,1999,orange & rockland utilities inc,consolidated edison co of new york inc; consolidated edison inc,3
+190,2000,orange & rockland utilities inc,consolidated edison co of new york inc; consolidated edison inc,3
+190,2001,orange & rockland utilities inc,consolidated edison co of new york inc; consolidated edison inc,3
+190,2002,orange & rockland utilities inc,consolidated edison co of new york inc; consolidated edison inc,3
+190,2003,orange & rockland utilities inc,consolidated edison co of new york inc,2
+190,2004,orange & rockland utilities inc,consolidated edison co of new york inc; consolidated edison inc,3
+266,1993,southern california water co,,1
+266,1995,southern california water co,,1
+266,1996,southern california water co,,1
+266,1997,southern california water co,,1
+266,1998,southern california water co,american states water co,2
+266,1999,southern california water co,american states water co,2
+266,2000,southern california water co,american states water co,2
+266,2003,southern california water co,american states water co,2
+266,2004,southern california water co,american states water co,2
+266,2005,golden state water co,american states water co,2
+266,2006,golden state water co,american states water co,2
+266,2007,golden state water co,american states water co,2
+266,2008,golden state water co,american states water co,2
+266,2009,golden state water co,american states water co,2
+266,2010,golden state water co,american states water co,2
+266,2011,golden state water co,american states water co,2
+266,2012,golden state water co,american states water co,2
+266,2013,golden state water co,american states water co,2
+266,2014,golden state water co,american states water co,2
+266,2015,golden state water co,american states water co,2
+266,2016,golden state water co,american states water co,2
+266,2017,golden state water co,american states water co,2
+266,2018,golden state water co,american states water co,2
+266,2019,golden state water co,american states water co,2
+266,2020,golden state water co,american states water co,2
+266,2021,golden state water co,american states water co,2
+266,2022,golden state water co,american states water co,2
+405,1993,central vermont public service corp,,1
+405,1994,central vermont public service corp,,1
+405,1995,central vermont public service corp,,1
+405,1996,central vermont public service corp,,1
+405,1997,central vermont public service corp,,1
+405,1998,central vermont public service corp,,1
+405,1999,central vermont public service corp,,1
+405,2000,central vermont public service corp,,1
+405,2001,central vermont public service corp,,1
+405,2002,central vermont public service corp,,2
+405,2003,central vermont public service corp,,1
+405,2004,central vermont public service corp,,3
+405,2005,central vermont public service corp,,1
+405,2006,central vermont public service corp,,3
+405,2007,central vermont public service corp,,1
+405,2008,central vermont public service corp,,1
+405,2009,central vermont public service corp,,1
+405,2010,central vermont public service corp,,1
+405,2011,central vermont public service corp,,2
+10,1993,citizens utilities co,,6
+10,1994,citizens utilities co,,1
+10,1995,citizens utilities co,,1
+10,1996,citizens utilities co,,1
+10,1997,citizens utilities co,,1
+10,1998,citizens utilities co,,1
+10,1999,citizens utilities co,,1
+10,2000,citizens communications co,,1
+10,2001,citizens communications co,,1
+10,2002,citizens communications co,,1
+10,2003,citizens communications co,,2
+10,2004,citizens communications co,,1
+10,2005,citizens communications co,,2
+10,2006,citizens communications co,,1
+10,2007,citizens communications co,,1
+16,1995,great bay power corp,,2
+22,1993,iowa illinois gas & electric co,,1
+22,1994,iowa illinois gas & electric co,,1
+267,1994,pennsylvania power & light co /pa,,1
+267,1995,pennsylvania power & light co /pa,,1
+267,1996,pennsylvania power & light co /pa,,1
+267,1997,pp&l inc,,1
+267,1998,pp&l inc,,1
+267,1999,ppl electric utilities corp,,1
+267,2000,ppl electric utilities corp,,1
+267,2001,ppl electric utilities corp,ppl corp; ppl energy supply llc; ppl montana llc,4
+267,2002,ppl electric utilities corp,ppl corp; ppl energy supply llc; ppl montana llc,4
+267,2003,ppl electric utilities corp,ppl corp; ppl energy supply llc; ppl montana llc,4
+267,2004,ppl electric utilities corp,ppl corp; ppl energy supply llc,3
+267,2005,ppl electric utilities corp,ppl corp; ppl energy supply llc,3
+267,2006,ppl electric utilities corp,ppl corp; ppl energy supply llc,3
+267,2007,ppl electric utilities corp,ppl corp; ppl energy supply llc,3
+267,2008,ppl electric utilities corp,ppl corp; ppl energy supply llc,3
+267,2009,ppl electric utilities corp,ppl corp; ppl energy supply llc,4
+267,2010,ppl electric utilities corp,ppl corp; ppl energy supply llc,3
+267,2011,ppl electric utilities corp,kentucky utilities co; lg&e & ku energy llc; louisville gas & electric co /ky/; ppl corp; ppl energy supply llc,6
+267,2012,ppl electric utilities corp,kentucky utilities co; lg&e & ku energy llc; louisville gas & electric co /ky/; ppl corp; ppl energy supply llc,6
+267,2013,ppl electric utilities corp,kentucky utilities co; lg&e & ku energy llc; louisville gas & electric co /ky/; ppl corp; ppl energy supply llc,6
+267,2014,ppl electric utilities corp,kentucky utilities co; lg&e & ku energy llc; louisville gas & electric co /ky/; ppl corp; ppl energy supply llc,6
+267,2015,ppl electric utilities corp,kentucky utilities co; lg&e & ku energy llc; louisville gas & electric co /ky/; ppl corp,5
+267,2016,ppl electric utilities corp,kentucky utilities co; lg&e & ku energy llc; louisville gas & electric co /ky/; ppl corp,5
+267,2017,ppl electric utilities corp,kentucky utilities co; lg&e & ku energy llc; louisville gas & electric co /ky/; ppl corp,5
+267,2018,ppl electric utilities corp,kentucky utilities co; lg&e & ku energy llc; louisville gas & electric co /ky/; ppl corp,5
+267,2019,ppl electric utilities corp,kentucky utilities co; lg&e & ku energy llc; louisville gas & electric co /ky/; ppl corp,5
+267,2020,ppl electric utilities corp,kentucky utilities co; lg&e & ku energy llc; louisville gas & electric co /ky/; ppl corp,5
+267,2021,ppl electric utilities corp,kentucky utilities co; louisville gas & electric co /ky/; ppl corp,4
+267,2022,ppl electric utilities corp,kentucky utilities co; louisville gas & electric co /ky/; ppl corp,4

@@ -1,0 +1,71 @@
+utility_id_eia,utility,states,parent,first_year,last_year,customers_2025,price_years,reliability_years,retail_choice_years,parent_bought_another_utility,foreign_minority_stake
+6452,Florida Power & Light Co,FL,NextEra Energy,2001,2025,6013740,25,13,0,2019,
+14328,Pacific Gas & Electric Co.,CA,PG&E Corp.,2001,2025,5728333,25,13,1,,
+17609,Southern California Edison Co,CA,Edison International,2001,2025,5331336,25,13,1,,
+4110,Commonwealth Edison Co,IL,Exelon,2001,2025,4158413,25,13,24,2012; 2016,
+4226,Consolidated Edison Co-NY Inc,NY,Consolidated Edison,2001,2025,3677521,25,13,25,,
+5416,"Duke Energy Carolinas, LLC","NC, SC",Duke Energy,2001,2025,2962438,25,13,0,2006; 2012,
+8901,CenterPoint Energy,TX,CenterPoint Energy,2001,2025,2858029,2,13,14,2019,
+7140,Georgia Power Co,GA,Southern Company,2001,2025,2833530,25,13,0,,
+19876,Virginia Electric & Power Co,"NC, VA",Dominion Energy,2001,2025,2809753,25,13,5,2019,
+15477,Public Service Elec & Gas Co,NJ,PSEG,2001,2025,2405805,25,12,25,,
+5109,DTE Electric Company,MI,DTE Energy,2001,2025,2294780,25,13,7,,
+66101,FirstEnergy Pennsylvania Electric Co,"NY, PA",FirstEnergy,2024,2025,2097103,2,2,2,2001; 2011,"2022 on, transmission only"
+4254,Consumers Energy Co - (MI),MI,CMS Energy,2001,2025,1901950,25,13,7,,
+14940,PECO Energy Co,PA,Exelon,2001,2025,1708048,25,13,25,2012; 2016,
+15466,Public Service Co of Colorado,CO,Xcel Energy,2001,2025,1605246,25,13,0,,
+13781,Northern States Power Co - Minnesota,"MN, ND, SD",Xcel Energy,2001,2025,1594256,25,13,0,,
+195,Alabama Power Co,AL,Southern Company,2001,2025,1557733,25,13,0,,
+14006,Ohio Power Co,OH,American Electric Power,2001,2025,1543033,25,13,25,,"2025, some transmission companies"
+16609,San Diego Gas & Electric Co,CA,Sempra,2001,2025,1540213,25,13,1,2018,
+14715,PPL Electric Utilities Corp,PA,PPL,2001,2025,1504019,25,13,25,,
+803,Arizona Public Service Co,AZ,Pinnacle West,2001,2025,1433294,25,13,3,,
+4176,Connecticut Light & Power Co,CT,Eversource (Northeast Utilities),2001,2025,1309946,25,13,25,2004; 2012,
+19436,Union Electric Co - (MO),"IL, MO",Ameren,2001,2025,1271896,25,13,0,2003; 2004,
+56697,Ameren Illinois Company,IL,Ameren,2010,2025,1229940,16,13,16,2003; 2004,
+20847,Wisconsin Electric Power Co,"MI, WI",WEC Energy Group,2001,2025,1179163,25,13,0,2015,
+11241,Entergy Louisiana LLC,LA,Entergy,2001,2025,1113665,25,13,0,,
+13998,Ohio Edison Co,OH,FirstEnergy,2001,2025,1077592,25,13,25,2001; 2011,"2022 on, transmission only"
+733,Appalachian Power Co,"VA, WV",American Electric Power,2001,2025,968643,25,13,5,,"2025, some transmission companies"
+3278,AEP Texas Central Company,TX,American Electric Power,2001,2025,929438,2,13,14,,"2025, some transmission companies"
+14063,Oklahoma Gas & Electric Co,"AR, OK",OGE Energy,2001,2025,909620,25,13,0,,
+12341,MidAmerican Energy Co,"IA, IL, SD",Berkshire Hathaway,2001,2025,838128,25,13,0,,
+3755,Cleveland Electric Illum Co,OH,FirstEnergy,2001,2025,759847,25,13,25,2001; 2011,"2022 on, transmission only"
+814,Entergy Arkansas LLC,"AR, TN",Entergy,2001,2025,737063,25,13,0,,
+9191,Idaho Power Co,"ID, NV, OR",IDACORP,2001,2025,657261,25,13,0,,
+9324,Indiana Michigan Power Co,"IN, MI",American Electric Power,2001,2025,618178,25,13,0,,"2025, some transmission companies"
+15474,Public Service Co of Oklahoma,OK,American Electric Power,2001,2025,588941,25,13,0,,"2025, some transmission companies"
+15473,Public Service Co of NM,NM,PNM Resources (TXNM),2001,2025,556585,25,13,0,2005,
+17698,Southwestern Electric Power Co,"AR, LA, TX",American Electric Power,2001,2025,556313,25,13,0,,"2025, some transmission companies"
+15472,Public Service Co of NH,NH,Eversource (Northeast Utilities),2001,2025,546815,25,13,25,2004; 2012,
+55937,Entergy Texas Inc.,TX,Entergy,2008,2025,531824,18,13,0,,
+9417,Interstate Power and Light Co,"IA, IL, MN",Alliant Energy,2002,2025,506498,24,13,0,,
+20856,Wisconsin Power & Light Co,WI,Alliant Energy,2001,2025,505706,25,13,0,,
+13756,Northern Indiana Pub Serv Co,IN,NiSource,2001,2025,496542,25,7,0,,
+12685,Entergy Mississippi LLC,MS,Entergy,2001,2025,458925,25,13,0,,
+20169,Avista Corp,"ID, MT, WA",Avista Corporation (self/independent),2001,2025,424411,25,10,0,,
+17718,Southwestern Public Service Co,"KS, NM, OK, TX",Xcel Energy,2001,2025,411159,25,13,0,,
+18997,The Toledo Edison Co,OH,FirstEnergy,2001,2025,316975,25,13,25,2001; 2011,"2022 on, transmission only"
+19547,Hawaiian Electric Co Inc,HI,Hawaiian Electric Industries,2001,2025,310559,25,13,0,,
+13780,Northern States Power Co,"MI, WI",Xcel Energy,2001,2025,273992,25,13,0,,
+14154,Orange & Rockland Utils Inc,NY,Consolidated Edison,2001,2025,247349,25,13,25,,
+13478,"Entergy New Orleans, LLC",LA,Entergy,2001,2025,208895,25,13,0,,
+20404,AEP Texas North Company,TX,American Electric Power,2001,2025,201422,2,13,14,,"2025, some transmission companies"
+12686,Mississippi Power Co,MS,Southern Company,2001,2025,193135,25,13,0,,
+11479,Madison Gas & Electric Co,WI,MGE Energy,2001,2025,168439,25,13,0,,
+22053,Kentucky Power Co,KY,American Electric Power,2001,2025,161847,25,13,0,,"2025, some transmission companies"
+12199,Montana-Dakota Utilities Co,"MT, ND, SD, WY",MDU Resources,2001,2025,146550,25,13,0,,
+14232,Otter Tail Power Co,"MN, ND, SD",Otter Tail Corp.,2001,2025,134544,25,13,0,,
+8287,Hawaii Electric Light Co Inc,HI,Hawaiian Electric Industries,2001,2025,90899,25,13,0,,
+24590,Unitil Energy Systems,NH,Unitil,2003,2025,82001,23,13,23,,
+16213,Rockland Electric Co,NJ,Consolidated Edison,2001,2025,76407,25,13,25,,
+11843,Maui Electric Co Ltd,HI,Hawaiian Electric Industries,2001,2025,71962,25,13,0,,
+19390,"UGI Utilities, Inc",PA,UGI Corp.,2001,2025,63067,25,13,25,,
+10331,Kingsport Power Co,TN,American Electric Power,2001,2025,49694,25,13,0,,"2025, some transmission companies"
+20521,Wheeling Power Co,WV,American Electric Power,2001,2025,41072,25,13,0,,"2025, some transmission companies"
+60631,Upper Michigan Energy Resources Corp.,MI,WEC Energy Group,2017,2025,37486,9,9,0,2015,
+6374,Fitchburg Gas & Elec Light Co,MA,Unitil,2001,2025,31053,25,13,25,,
+17612,Bear Valley Electric Service,CA,American States Water,2001,2025,24891,25,10,1,,
+392,Alpena Power Co,MI,Alpena Power Co,2001,2025,16865,25,12,7,,
+13815,Northwestern Wisconsin Elec Co,"MN, WI",Northwestern Wisconsin Electric Company (self/independent),2001,2025,15142,25,0,0,,
+4715,Dahlberg Light & Power Co,WI,Dahlberg Light & Power Co,2001,2025,12339,25,0,0,,

@@ -1,0 +1,32 @@
+operator_id_eia,first_year,last_year,controlling_party,control_country,basis
+17601565NY,2007,,National Grid,UK,"Brooklyn Union: KeySpan (US) to National Grid, closed 2007-08-24 (deal 14)"
+17617823NY,2007,,National Grid,UK,KeySpan Gas East (Long Island): same as Brooklyn Union (deal 14)
+17610204NY,2002,,National Grid,UK,"Niagara Mohawk gas, closed 2002-01-31 (deal 8)"
+17610199NY,2008,,Iberdrola (via Avangrid),Spain,NYSEG gas: Energy East to Iberdrola 2008-09-17 (deal 16)
+17611639NY,2008,,Iberdrola (via Avangrid),Spain,RG&E gas: Energy East to Iberdrola 2008-09-17 (deal 16)
+17602168NY,2013,,Fortis,Canada,Central Hudson gas: Fortis 2013-06-27 (deal 27)
+17611894NY,2001,,Enbridge -> Liberty/Algonquin,Canada,"St. Lawrence Gas: Enbridge owner before 2019 (start year not verified); Liberty from 2019-11-01 (deal 56)"
+17601391MA,2007,,National Grid,UK,"Boston Gas: KeySpan (US) 2000-07, National Grid from Aug 2007 (deal 14)"
+17601248MA,2007,,National Grid,UK,Colonial Gas: same as Boston Gas (deal 14); merged into Boston Gas 2022
+17605593MA,2007,,National Grid,UK,"Essex Gas: KeySpan subsidiary, same path as Boston Gas (unverified)"
+17604829NH,2007,,National Grid -> Liberty,UK -> Canada,"EnergyNorth: KeySpan 2000, National Grid 2007, Liberty 2012 (deal 24)"
+17675803NH,2012,,Liberty/Algonquin,Canada,"Liberty EnergyNorth (new EIA id after 2012 sale, deal 24)"
+17604115MA,2013,,Liberty/Algonquin,Canada,New England Gas (Fall River) to Liberty 2013-12-20 (deal 26)
+17610268MA,2013,,Liberty/Algonquin,Canada,"North Attleboro Gas, part of New England Gas MA (deal 26)"
+17601093MA,2008,2009,Iberdrola,Spain,Berkshire Gas: Energy East->Iberdrola 2008 (deal 16)
+17601093MA,2015,,Iberdrola (via Avangrid),Spain,UIL (US) 2010-15 (deal 20); Avangrid Dec 2015 (deal 29)
+17619018CT,2008,2009,Iberdrola,Spain,CNG: Energy East->Iberdrola 2008 (deal 16)
+17619018CT,2015,,Iberdrola (via Avangrid),Spain,UIL (US) 2010-15 (deal 20); Avangrid Dec 2015 (deal 29)
+17619865CT,2008,2009,Iberdrola,Spain,Southern CT Gas: Energy East->Iberdrola 2008 (deal 16)
+17619865CT,2015,,Iberdrola (via Avangrid),Spain,UIL (US) 2010-15 (deal 20); Avangrid Dec 2015 (deal 29)
+17698117ME,2008,,Iberdrola (via Avangrid),Spain,"Maine Natural Gas: kept by Iberdrola, not sold to UIL (unverified)"
+17698114RI,2006,2021,National Grid,UK,RI gas: Southern Union (US) to National Grid 2006-08-24 (deal 50); PPL (US) from 2022 (deal 37)
+17618610VT,1986,,Energir (Gaz Metro),Canada,"Vermont Gas Systems, 1986-12-30 (deal 1)"
+17614606DC,2018,,AltaGas,Canada,"Washington Gas, deal 35, closed 2018-07-06"
+17616172MD,2018,,AltaGas,Canada,"Washington Gas, deal 35, closed 2018-07-06"
+17671254VA,2018,,AltaGas,Canada,"Washington Gas, deal 35, closed 2018-07-06"
+17616173VA,2018,,AltaGas,Canada,"Washington Gas, deal 35, closed 2018-07-06"
+17670317OH,2024,,Enbridge,Canada,"East Ohio Gas, deal 41, closed 2024-03-06"
+17616239WV,2011,2020,iCON Infrastructure (Mountaintop Energy Holdings),UK,"Sold by iCON to UGI (US), closed 2021-09-01 (UGI release / SEC 8-K). iCON entry Feb 2011 per iCON asset page; control from 2011 assumed."
+17672110WV,2011,2020,iCON Infrastructure (Mountaintop Energy Holdings),UK,"Sold by iCON to UGI (US), closed 2021-09-01 (UGI release / SEC 8-K). iCON entry Feb 2011 per iCON asset page; control from 2011 assumed."
+17673240WV,2011,2020,iCON Infrastructure (Mountaintop Energy Holdings),UK,"Sold by iCON to UGI (US), closed 2021-09-01 (UGI release / SEC 8-K). iCON entry Feb 2011 per iCON asset page; control from 2011 assumed."

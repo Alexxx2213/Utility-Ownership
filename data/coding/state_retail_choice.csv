@@ -1,0 +1,36 @@
+state,first_year,last_year,choice_status,choice_res,choice_nonres,note
+CT,2001,2025,full,2,2,
+DC,2001,2025,full,2,2,
+DE,2001,2025,full,2,2,
+MA,2001,2025,full,2,2,
+MD,2001,2025,full,2,2,
+ME,2001,2025,full,2,2,
+NH,2001,2025,full,2,2,
+NJ,2001,2025,full,2,2,
+NY,2001,2025,full,2,2,
+OH,2001,2025,full,2,2,
+PA,2001,2025,full,2,2,
+RI,2001,2025,full,2,2,
+AZ,2001,2003,full,2,2,open in law only; no competitive sales in EIA-861
+AZ,2004,2025,none,0,0,competition rules struck down Jan 2004; statute repealed 2022
+CA,2001,2001,full,2,2,suspended 20 Sep 2001
+CA,2002,2009,closed_to_new,0,0,no new direct access contracts; old ones continue
+CA,2010,2025,limited,0,1,non-residential direct access under a cap; community choice (CCA) is separate
+IL,2001,2001,limited,0,2,residential opens 1 May 2002
+IL,2002,2025,full,2,2,
+MI,2001,2001,limited,0,1,phase-in before 1 Jan 2002
+MI,2002,2008,full,2,2,
+MI,2009,2025,limited,1,1,capped at 10% of each utility's sales
+MT,2001,2003,limited,1,1,"large loads open; residential pilot, full opening postponed"
+MT,2004,2007,limited,1,1,"50-5,000 kW capped; small customers only through approved programmes"
+MT,2008,2025,limited,0,1,"closed 1 Oct 2007 to customers under 5,000 kW still with the utility"
+NV,2001,2001,none,0,0,AB 661 enacted 17 Jul 2001
+NV,2002,2025,limited,0,1,"loads of 1 MW or more, with commission approval"
+OR,2001,2001,none,0,0,opens 1 Mar 2002
+OR,2002,2025,limited,0,2,non-residential only
+TX,2001,2001,none,0,0,pilot from 31 Jul 2001
+TX,2002,2025,full,2,2,ERCOT investor-owned areas only; see utility exceptions
+VA,2001,2001,none,0,0,opens 1 Jan 2002
+VA,2002,2003,limited,1,1,phase-in
+VA,2004,2008,full,2,2,ended 31 Dec 2008; almost no competitive sales
+VA,2009,2025,limited,1,1,"over 5 MW, approved aggregation, or 100% renewable supply under conditions"

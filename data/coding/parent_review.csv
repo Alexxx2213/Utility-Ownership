@@ -1,0 +1,66 @@
+step,utility_id_ferc1,first_year,last_year,only_inferred_rows,outcome,column,value,source
+1,307,1994,1994,Y,confirmed,,,"10-K for 1994, own common stock listed on the NYSE: https://www.sec.gov/Archives/edgar/data/66756/0000066756-95-000022.txt"
+2,182,2023,2025,Y,confirmed,,,Avista still listed (AVA): 10-K for 2023 https://www.sec.gov/Archives/edgar/data/104918/000095017024017421/ava-20231231.htm ; 2025 results https://investor.avistacorp.com/node/30311
+3,246,2024,2025,Y,confirmed,,,CH Energy Group financial statements for 2025 and Fortis 40-F for 2025: https://chenergygroup.com/financial information/CHEnergyGroup_2025_Q4.pdf ; https://www.sec.gov/Archives/edgar/data/1666175/000166617526000013/a2025annual-991aif.htm
+4,186,1994,1995,Y,confirmed,,,"10-K for 1996: in bankruptcy from 1992-01 to 1996-02-12, own stock before and after; the Central and South West merger never closed: https://www.sec.gov/Archives/edgar/data/31978/000093066197000741/0000930661-97-000741.txt"
+5,264,2025,2025,Y,confirmed,,,Unitil 10-K and results for 2025; no sale of its Massachusetts utility reported: https://www.globenewswire.com/news-release/2026/02/09/3234925/0/en/Unitil-Reports-2025-Year-End-Earnings.html
+6,16,1994,1994,Y,confirmed (country),ultimate_parent,"Great Bay Power Corporation (Omega Advisors-led investors, about 60%)","NRC filing ML2006/ML20063K683 and 10-K405 for 1995: reorganized 1994-11-23, investor group led by Omega Advisors (US) about 60%"
+7,281,1994,1995,Y,confirmed,ultimate_parent,"Long Island Lighting Co. (self, listed)",respondent was Long Island Lighting (listed) until the 1998-05-28 KeySpan combination: https://www.sec.gov/Archives/edgar/data/0001062379/000106237999000008/0001062379-99-000008.txt
+8,229,1997,1999,Y,confirmed,,,NSP filed its own 10-K with its own common stock and dividends until the Xcel merger of 2000-08: https://www.sec.gov/Archives/edgar/data/72903/0000912057-00-014257-index.html
+9,428,2007,2011,Y,confirmed,,,Omya Inc. was still the seller of the Vermont Marble Power Division to CVPS in 2011: https://vermontbiz.com/node/189891 ; Swiss parent from page 102 for 2004-06
+10,190,2014,2025,Y,confirmed,,,page 102 for 2013; Con Edison reports O&R as its subsidiary through 2025: https://investor.conedison.com/news-releases/news-release-details/con-edison-reports-2025-earnings/
+11,443,2021,2023,,changed,ultimate_parent,Morongo Band of Mission Indians,"page 102: Morongo Band of Mission Indians 51%, Coachella Partners (Axium Infrastructure, Canada) 49% and manager"
+11,443,2021,2023,,changed,control_country,US,"page 102: Morongo Band of Mission Indians 51%, Coachella Partners (Axium Infrastructure, Canada) 49% and manager"
+11,443,2021,2023,,changed,foreign_control,N,"page 102: Morongo Band of Mission Indians 51%, Coachella Partners (Axium Infrastructure, Canada) 49% and manager"
+11,443,2021,2023,,changed,parent_type,tribe,"page 102: Morongo Band of Mission Indians 51%, Coachella Partners (Axium Infrastructure, Canada) 49% and manager"
+11,443,2021,2023,,changed,ownership_pct,51,"page 102: Morongo Band of Mission Indians 51%, Coachella Partners (Axium Infrastructure, Canada) 49% and manager"
+11,443,2021,2023,,changed,foreign_minority_holder,Axium Infrastructure (Coachella Partners; also manager),"page 102: Morongo Band of Mission Indians 51%, Coachella Partners (Axium Infrastructure, Canada) 49% and manager"
+11,443,2021,2023,,changed,foreign_minority_country,Canada,"page 102: Morongo Band of Mission Indians 51%, Coachella Partners (Axium Infrastructure, Canada) 49% and manager"
+11,443,2021,2023,,changed,foreign_minority_pct,49,"page 102: Morongo Band of Mission Indians 51%, Coachella Partners (Axium Infrastructure, Canada) 49% and manager"
+12,443,2024,2025,,changed,ultimate_parent,Morongo Band of Mission Indians,page 102 for 2024: the Morongo Band bought out the 49% in 2024-06
+12,443,2024,2025,,changed,control_country,US,page 102 for 2024: the Morongo Band bought out the 49% in 2024-06
+12,443,2024,2025,,changed,foreign_control,N,page 102 for 2024: the Morongo Band bought out the 49% in 2024-06
+12,443,2024,2025,,changed,parent_type,tribe,page 102 for 2024: the Morongo Band bought out the 49% in 2024-06
+12,443,2024,2025,,changed,ownership_pct,100,page 102 for 2024: the Morongo Band bought out the 49% in 2024-06
+12,443,2024,2025,,changed,foreign_minority_holder,,page 102 for 2024: the Morongo Band bought out the 49% in 2024-06
+12,443,2024,2025,,changed,foreign_minority_country,,page 102 for 2024: the Morongo Band bought out the 49% in 2024-06
+12,443,2024,2025,,changed,foreign_minority_pct,,page 102 for 2024: the Morongo Band bought out the 49% in 2024-06
+13,388,2020,2023,,changed (minority added),foreign_minority_holder,Igneo Infrastructure Partners,"Masdar release 2024-10-01: Igneo held 50% from 2020-12, ECP the other 50%"
+13,388,2020,2023,,changed (minority added),foreign_minority_country,Australia,"Masdar release 2024-10-01: Igneo held 50% from 2020-12, ECP the other 50%"
+13,388,2020,2023,,changed (minority added),foreign_minority_pct,50,"Masdar release 2024-10-01: Igneo held 50% from 2020-12, ECP the other 50%"
+13,388,2020,2023,,changed (minority added),ownership_pct,50,"Masdar release 2024-10-01: Igneo held 50% from 2020-12, ECP the other 50%"
+14,388,2024,2025,,changed,ultimate_parent,Terra-Gen (Masdar 50% / Igneo 50%),Masdar closed the purchase of ECP's 50% on or just before 2024-10-01: https://masdar.ae/en/news/newsroom/masdar-accelerates-us-renewables-expansion-closes-acquisition-of-50-stake-in-terra-gen
+14,388,2024,2025,,changed,control_country,UAE/Australia,Masdar closed the purchase of ECP's 50% on or just before 2024-10-01: https://masdar.ae/en/news/newsroom/masdar-accelerates-us-renewables-expansion-closes-acquisition-of-50-stake-in-terra-gen
+14,388,2024,2025,,changed,foreign_control,Y,Masdar closed the purchase of ECP's 50% on or just before 2024-10-01: https://masdar.ae/en/news/newsroom/masdar-accelerates-us-renewables-expansion-closes-acquisition-of-50-stake-in-terra-gen
+14,388,2024,2025,,changed,ownership_pct,100,Masdar closed the purchase of ECP's 50% on or just before 2024-10-01: https://masdar.ae/en/news/newsroom/masdar-accelerates-us-renewables-expansion-closes-acquisition-of-50-stake-in-terra-gen
+14,388,2024,2025,,changed,foreign_minority_holder,,Masdar closed the purchase of ECP's 50% on or just before 2024-10-01: https://masdar.ae/en/news/newsroom/masdar-accelerates-us-renewables-expansion-closes-acquisition-of-50-stake-in-terra-gen
+14,388,2024,2025,,changed,foreign_minority_country,,Masdar closed the purchase of ECP's 50% on or just before 2024-10-01: https://masdar.ae/en/news/newsroom/masdar-accelerates-us-renewables-expansion-closes-acquisition-of-50-stake-in-terra-gen
+14,388,2024,2025,,changed,foreign_minority_pct,,Masdar closed the purchase of ECP's 50% on or just before 2024-10-01: https://masdar.ae/en/news/newsroom/masdar-accelerates-us-renewables-expansion-closes-acquisition-of-50-stake-in-terra-gen
+15,284,2015,2015,,changed,ultimate_parent,"DQE Holdings consortium (GIC largest, 31.01%)","page 102 at 2015-12-31: GIC 31.01%, Macquarie (CLH) 30.43%, IFM 25.18%, First State 6.64%, State Super 6.74%; largest-holder rule moves from Macquarie to GIC (foreign either way)"
+15,284,2015,2015,,changed,control_country,Singapore,"page 102 at 2015-12-31: GIC 31.01%, Macquarie (CLH) 30.43%, IFM 25.18%, First State 6.64%, State Super 6.74%; largest-holder rule moves from Macquarie to GIC (foreign either way)"
+15,284,2015,2015,,changed,parent_type,sovereign_fund,"page 102 at 2015-12-31: GIC 31.01%, Macquarie (CLH) 30.43%, IFM 25.18%, First State 6.64%, State Super 6.74%; largest-holder rule moves from Macquarie to GIC (foreign either way)"
+15,284,2015,2015,,changed,ownership_pct,31.01,"page 102 at 2015-12-31: GIC 31.01%, Macquarie (CLH) 30.43%, IFM 25.18%, First State 6.64%, State Super 6.74%; largest-holder rule moves from Macquarie to GIC (foreign either way)"
+15,284,2015,2015,,changed,manager_registered_country,Singapore (Epsom Investment Pte),"page 102 at 2015-12-31: GIC 31.01%, Macquarie (CLH) 30.43%, IFM 25.18%, First State 6.64%, State Super 6.74%; largest-holder rule moves from Macquarie to GIC (foreign either way)"
+15,284,2015,2015,,changed,known_foreign_lp,,"page 102 at 2015-12-31: GIC 31.01%, Macquarie (CLH) 30.43%, IFM 25.18%, First State 6.64%, State Super 6.74%; largest-holder rule moves from Macquarie to GIC (foreign either way)"
+15,284,2015,2015,,changed,foreign_minority_holder,Macquarie 30.43%; IFM 25.18%; First State Super 6.64%; State Super 6.74%,"page 102 at 2015-12-31: GIC 31.01%, Macquarie (CLH) 30.43%, IFM 25.18%, First State 6.64%, State Super 6.74%; largest-holder rule moves from Macquarie to GIC (foreign either way)"
+15,284,2015,2015,,changed,foreign_minority_country,Australia,"page 102 at 2015-12-31: GIC 31.01%, Macquarie (CLH) 30.43%, IFM 25.18%, First State 6.64%, State Super 6.74%; largest-holder rule moves from Macquarie to GIC (foreign either way)"
+15,284,2015,2015,,changed,foreign_minority_pct,68.99,"page 102 at 2015-12-31: GIC 31.01%, Macquarie (CLH) 30.43%, IFM 25.18%, First State 6.64%, State Super 6.74%; largest-holder rule moves from Macquarie to GIC (foreign either way)"
+16,284,2016,2016,,changed,ultimate_parent,"DQE Holdings consortium (GIC largest, 31.01%)",page 102 at 2016-12-31 and PA PUC letter: Macquarie sold its 30.43% to Three Rivers in 2016; GIC largest at 31.01%: https://www.puc.pa.gov/pcdocs/1481370.pdf
+16,284,2016,2016,,changed,control_country,Singapore,page 102 at 2016-12-31 and PA PUC letter: Macquarie sold its 30.43% to Three Rivers in 2016; GIC largest at 31.01%: https://www.puc.pa.gov/pcdocs/1481370.pdf
+16,284,2016,2016,,changed,parent_type,sovereign_fund,page 102 at 2016-12-31 and PA PUC letter: Macquarie sold its 30.43% to Three Rivers in 2016; GIC largest at 31.01%: https://www.puc.pa.gov/pcdocs/1481370.pdf
+16,284,2016,2016,,changed,ownership_pct,31.01,page 102 at 2016-12-31 and PA PUC letter: Macquarie sold its 30.43% to Three Rivers in 2016; GIC largest at 31.01%: https://www.puc.pa.gov/pcdocs/1481370.pdf
+16,284,2016,2016,,changed,manager_registered_country,Singapore (Epsom Investment Pte),page 102 at 2016-12-31 and PA PUC letter: Macquarie sold its 30.43% to Three Rivers in 2016; GIC largest at 31.01%: https://www.puc.pa.gov/pcdocs/1481370.pdf
+16,284,2016,2016,,changed,known_foreign_lp,,page 102 at 2016-12-31 and PA PUC letter: Macquarie sold its 30.43% to Three Rivers in 2016; GIC largest at 31.01%: https://www.puc.pa.gov/pcdocs/1481370.pdf
+16,284,2016,2016,,changed,foreign_minority_holder,"IFM 25.18%; First State Super 6.64%; State Super 6.74%; Three Rivers 30.43% (PGGM 2/3, John Hancock 1/3)",page 102 at 2016-12-31 and PA PUC letter: Macquarie sold its 30.43% to Three Rivers in 2016; GIC largest at 31.01%: https://www.puc.pa.gov/pcdocs/1481370.pdf
+16,284,2016,2016,,changed,foreign_minority_country,Australia; Netherlands,page 102 at 2016-12-31 and PA PUC letter: Macquarie sold its 30.43% to Three Rivers in 2016; GIC largest at 31.01%: https://www.puc.pa.gov/pcdocs/1481370.pdf
+16,284,2016,2016,,changed,foreign_minority_pct,58.85,page 102 at 2016-12-31 and PA PUC letter: Macquarie sold its 30.43% to Three Rivers in 2016; GIC largest at 31.01%: https://www.puc.pa.gov/pcdocs/1481370.pdf
+17,284,2017,2025,,confirmed (holders identified),known_foreign_lp,"Three Rivers 30.43%: PGGM (Netherlands) 66.67%, John Hancock 33.33%. AIA Montana 25.18%: CalSTRS 49.8%, Sogra LLC 49.8%, Argo 0.4% (as filed in 2017)",http://www.energychoicematters.com/stories/20160706b.html (FERC EC16-140) ; S&P Global on FERC EC17-68; https://www.puc.pa.gov/pcdocs/1700404.pdf
+17,284,2017,2025,,confirmed (holders identified),foreign_minority_holder,PGGM (through Three Rivers),http://www.energychoicematters.com/stories/20160706b.html (FERC EC16-140) ; S&P Global on FERC EC17-68; https://www.puc.pa.gov/pcdocs/1700404.pdf
+17,284,2017,2025,,confirmed (holders identified),foreign_minority_country,Netherlands,http://www.energychoicematters.com/stories/20160706b.html (FERC EC16-140) ; S&P Global on FERC EC17-68; https://www.puc.pa.gov/pcdocs/1700404.pdf
+17,284,2017,2025,,confirmed (holders identified),foreign_minority_pct,20.29,http://www.energychoicematters.com/stories/20160706b.html (FERC EC16-140) ; S&P Global on FERC EC17-68; https://www.puc.pa.gov/pcdocs/1700404.pdf
+18,41,2005,2005,,changed,ultimate_parent,PNM Resources (TXNM),PNM Resources bought TNP Enterprises in 2005-06; year-end rule
+18,41,2005,2005,,changed,control_country,US,PNM Resources bought TNP Enterprises in 2005-06; year-end rule
+18,41,2005,2005,,changed,foreign_control,N,PNM Resources bought TNP Enterprises in 2005-06; year-end rule
+19,52,1994,2025,Y,still inferred,,,"no ownership document found; state or federal lists show a small investor-owned company or a private generator, no sign of a foreign owner"
+20,427,1994,2025,Y,still inferred,,,"no ownership document found; state or federal lists show a small investor-owned company or a private generator, no sign of a foreign owner"
+21,414,1994,2025,Y,still inferred,,,"no ownership document found; state or federal lists show a small investor-owned company or a private generator, no sign of a foreign owner"

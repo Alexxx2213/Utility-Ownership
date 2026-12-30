@@ -1,0 +1,8 @@
+numpy==2.5.5
+pandas==3.1.1
+pyarrow==26.0.1
+openpyxl==3.1.5
+xlrd==2.0.2
+notebook
+nbconvert
+ipykernel

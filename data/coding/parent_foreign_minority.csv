@@ -1,0 +1,16 @@
+pattern,first_year,last_year,holder,country,pct,note
+^Oncor,2008,2100,Texas Transmission Investment (OMERS Canada / GIC Singapore),Canada/Singapore,19.75,deal 60; page 102 from 2018
+^(International Transmission|ITC |Michigan Electric Transmission),2016,2100,GIC,Singapore,19.9,deal 32; page 102
+^Indianapolis Power,2015,2015,CDPQ,Canada,11.6,page 102
+^Indianapolis Power,2016,2100,CDPQ,Canada,30.0,17.65% direct + 15% of AES US Investments (page 102)
+^The Dayton Power,2025,2100,CDPQ (Astrid Holdings),Canada,,minority in DPL LLC from 2025-04-04; % not on page 102
+^Duke Energy Indiana,2021,2021,GIC,Singapore,11.05,deal 61
+^Duke Energy Indiana,2022,2100,GIC,Singapore,19.9,deal 61; page 102
+"^(ALLETE|Superior Water, Light)",2025,2100,CPP Investments,Canada,40.0,deal 43
+^Duquesne Light,2011,2016,GIC (Epsom Investment),Singapore,31.01,page 102 (28.95% in 2011 per deal 22)
+^Duquesne Light,2007,2016,IFM,Australia,22.8,page 102
+^Puget Sound Energy,2019,2100,PGGM,Netherlands,10.0,deal 57
+^Puget Sound Energy,2022,2100,Macquarie (Washington Clean Energy Inv.),Australia,15.8,"deal 63, approx."
+^(American Transmission Systems|Mid-Atlantic Interstate|Trans-Allegheny),2022,2023,Brookfield,Canada,19.9,deal 38 (FET)
+^(American Transmission Systems|Mid-Atlantic Interstate|Trans-Allegheny),2024,2100,Brookfield,Canada,49.9,deals 38+39 (FET)
+^(AEP Ohio Transmission|AEP Indiana Michigan Transmission),2025,2100,KKR (US) + PSP Investments (Canada),US/Canada,19.9,deal 42

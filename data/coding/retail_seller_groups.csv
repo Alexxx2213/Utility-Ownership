@@ -1,0 +1,151 @@
+rule,utility_ids_eia,pattern,first_year,group
+1,19327 19329 57394,^TXU |4Change|Value Based Brands,2001,TXU / EFH
+1,19327 19329 57394,^TXU |4Change|Value Based Brands,2016,Vistra
+2,59385,Dynegy Energy Services,2001,Dynegy
+2,59385,Dynegy Energy Services,2018,Vistra
+3,970,Homefield|Ameren Energy Marketing,2001,Ameren
+3,970,Homefield|Ameren Energy Marketing,2013,Dynegy
+3,970,Homefield|Ameren Energy Marketing,2018,Vistra
+4,56502,Duke Energy Retail,2009,Duke Energy
+4,56502,Duke Energy Retail,2015,Dynegy
+4,56502,Duke Energy Retail,2018,Vistra
+5,56212,^Ambit,2006,Ambit
+5,56212,^Ambit,2019,Vistra
+6,19126,TriEagle,2003,TriEagle
+6,19126,TriEagle,2017,Crius
+6,19126,TriEagle,2019,Vistra
+7,58142,"Viridian|^Public Power,? LLC|Cincinnati Bell Energy|FTR Energy",2008,Crius
+7,58142,"Viridian|^Public Power,? LLC|Cincinnati Bell Energy|FTR Energy",2019,Vistra
+8,55874,,2007,US Gas & Electric
+8,55874,,2017,Crius
+8,55874,,2019,Vistra
+9,6458 25381,First ?Energy Solutions|Energy Harbor,2001,FirstEnergy
+9,6458 25381,First ?Energy Solutions|Energy Harbor,2018,Energy Harbor
+9,6458 25381,First ?Energy Solutions|Energy Harbor,2024,Vistra
+10,15847 15852,Reliant Energy (Retail|Elec|North),2001,Reliant / RRI
+10,15847 15852,Reliant Energy (Retail|Elec|North),2009,NRG
+11,15894,Reliant Energy Solutions|RRI En,2001,Reliant / RRI
+12,57037 57132 57426,US Retailers|Everything Energy|Independence Energy,2009,NRG
+13,7554,Green Mountain Energy,2001,Green Mountain Energy
+13,7554,Green Mountain Energy,2010,NRG
+14,56265,Energy Plus,2008,Energy Plus
+14,56265,Energy Plus,2011,NRG
+15,3579,^Cirro,2002,Cirro
+15,3579,^Cirro,2008,Dominion Energy
+15,3579,^Cirro,2014,NRG
+16,3763,Dominion Retail|Dominion Energy Solutions,2001,Dominion Energy
+16,3763,Dominion Retail|Dominion Energy Solutions,2014,NRG
+17,,XOOM,2011,XOOM
+17,,XOOM,2018,NRG
+18,50041 56737 57074,^Stream ,2005,Stream
+18,50041 56737 57074,^Stream ,2019,NRG
+19,54820,^Direct Energy|Energy America,2001,Centrica (Direct Energy)
+19,54820,^Direct Energy|Energy America,2021,NRG
+20,15871,,2002,Centrica (Direct Energy)
+21,13151 13153,(CPL|WTU) (Retail|Energy),2001,American Electric Power
+21,13151 13153,(CPL|WTU) (Retail|Energy),2002,Centrica (Direct Energy)
+22,18193,Strategic Energy,2001,Great Plains Energy
+22,18193,Strategic Energy,2008,Centrica (Direct Energy)
+22,18193,Strategic Energy,2021,NRG
+23,6325,First Choice Power,2001,TNP Enterprises
+23,6325,First Choice Power,2005,PNM Resources (TXNM)
+23,6325,First Choice Power,2011,Centrica (Direct Energy)
+24,5603,Econnergy|Gateway Energy,2001,Econnergy/Gateway
+24,5603,Econnergy|Gateway Energy,2011,Centrica (Direct Energy)
+24,5603,Econnergy|Gateway Energy,2021,NRG
+25,56292,Bounce Energy,2008,Bounce
+25,56292,Bounce Energy,2013,Centrica (Direct Energy)
+25,56292,Bounce Energy,2021,NRG
+26,22509,Hess,2001,Hess
+26,22509,Hess,2013,Centrica (Direct Energy)
+26,22509,Hess,2021,NRG
+27,28022,AES NewEnergy,2001,AES Corp.
+28,13374 4166,Constellation (NewEnergy|Power Source|Energy Services)|CECG,2001,Constellation Energy
+28,13374 4166,Constellation (NewEnergy|Power Source|Energy Services)|CECG,2012,Exelon
+28,13374 4166,Constellation (NewEnergy|Power Source|Energy Services)|CECG,2022,Constellation Energy Corp. (post-2022)
+29,8775 19527,^Exelon Energy,2001,Exelon
+30,50149,MxEnergy,2001,MxEnergy
+30,50149,MxEnergy,2011,Constellation Energy
+30,50149,MxEnergy,2012,Exelon
+30,50149,MxEnergy,2022,Constellation Energy Corp. (post-2022)
+31,55875,StarTex,2004,StarTex
+31,55875,StarTex,2011,Constellation Energy
+31,55875,StarTex,2012,Exelon
+32,21795 21258 54892,WPS Energy Serv|Integrys Energy Serv,2001,Integrys (WPS Resources)
+32,21795 21258 54892,WPS Energy Serv|Integrys Energy Serv,2014,Exelon
+32,21795 21258 54892,WPS Energy Serv|Integrys Energy Serv,2022,Constellation Energy Corp. (post-2022)
+33,14787,Peoples Energy Serv,2001,Peoples Energy
+33,14787,Peoples Energy Serv,2007,Integrys (WPS Resources)
+34,15567,^Quest Energy,2001,Integrys (WPS Resources)
+35,4191,Consolidated Edison Sol,2001,Consolidated Edison
+35,4191,Consolidated Edison Sol,2016,Exelon
+36,2830 2796 2857 2838,^Calpine (Power America|Corp|Energy Services|Central),2001,Calpine
+37,54862,Champion Energy,2005,Champion Energy
+37,54862,Champion Energy,2015,Calpine
+38,16840,Sempra Energy Sol|Noble Americas|Calpine Energy Sol,2001,Sempra
+38,16840,Sempra Energy Sol|Noble Americas|Calpine Energy Sol,2010,Noble Group
+38,16840,Sempra Energy Sol|Noble Americas|Calpine Energy Sol,2016,Calpine
+39,19107 57067 57307,Suez Energy Res|Tractebel|GDF Suez|ENGIE,2001,Engie (Suez)
+40,7279,^Gexa,2002,Gexa
+40,7279,^Gexa,2005,NextEra Energy
+41,64682 49891 57368 56620,NextEra|FPL Energy|NEPM,2001,NextEra Energy
+42,55722,Blue ?Star Energy|^AEP Energy,2002,BlueStar
+42,55722,Blue ?Star Energy|^AEP Energy,2012,American Electric Power
+43,856,AEP Texas C,2002,American Electric Power
+44,499 23279,Allegheny Energy Supply,2001,Allegheny Energy
+44,499 23279,Allegheny Energy Supply,2011,FirstEnergy
+45,28802,PPL Energy ?Plus|Talen,2001,PPL
+45,28802,PPL Energy ?Plus|Talen,2015,Talen
+46,14405,Pepco Energy|PEPCO Energy,2001,Pepco Holdings
+46,14405,Pepco Energy|PEPCO Energy,2016,Exelon
+47,20659,Washington Gas Energy|WGL Energy,2001,WGL Holdings
+47,20659,Washington Gas Energy|WGL Energy,2018,AltaGas
+48,50062,DPL Energy Res,2001,DPL Inc.
+48,50062,DPL Energy Res,2011,AES Corp.
+48,50062,DPL Energy Res,2016,IGS
+49,56379,MC Squared,2009,MC Squared
+49,56379,MC Squared,2011,AES Corp.
+49,56379,MC Squared,2015,MC Squared
+50,58957,Interstate Gas Supply,2014,IGS
+51,59619 56315 58457 58708,EDF (Energy Serv|Industrial),2009,EDF
+52,64314 540,^BP Energy,2002,BP
+53,4410,Coral Power|Shell Energy,2002,Shell
+54,59808,MP2 Energy,2010,MP2
+54,59808,MP2 Energy,2017,Shell
+55,59310,Inspire Energy,2014,Inspire
+55,59310,Inspire Energy,2021,Shell
+56,5513,,2001,Dynegy
+57,26650 5877,NYSEG Solutions|Energetix,2001,Energy East
+57,26650 5877,NYSEG Solutions|Energetix,2008,Iberdrola S.A.
+58,16989 15177,^Select Energy,2001,Eversource (Northeast Utilities)
+59,10304,KeySpan Energy Serv,2001,KeySpan
+59,10304,KeySpan Energy Serv,2007,National Grid plc
+60,3991,CMS (Marketing|Energy Res|E),2001,CMS Energy
+61,59931 12341,MidAmerican Energy,2001,Berkshire Hathaway
+62,19119,TransCanada,2001,TransCanada (TC Energy)
+63,14349,Iberdrola Ren|Avangrid,2007,Iberdrola S.A.
+64,5953,Entergy Sol,2002,Entergy
+65,708,APS Energy Serv,2001,Pinnacle West
+66,9949 56196,Just Energy|New York Energy Savings|Energy Savings,2001,Just Energy
+67,4100,Commerce Energy|Commonwealth Energy Corp,2001,Commerce Energy
+67,4100,Commerce Energy|Commonwealth Energy Corp,2009,Just Energy
+68,55878,Hudson Energy,2002,Hudson Energy
+68,55878,Hudson Energy,2010,Just Energy
+69,49853 18476,Amigo Energy|Tara Energy,2002,Fulcrum (Amigo/Tara)
+69,49853 18476,Amigo Energy|Tara Energy,2011,Just Energy
+70,17710,^Spark Energy|Oasis Power|CenStar|Perigee,2001,Spark / Via
+71,56504,Major Energy,2009,Major Energy
+71,56504,Major Energy,2016,Spark / Via
+72,58085 58086 58747,Electricity (Maine|N\.?H)|Provider Power,2011,Provider Power
+72,58085 58086 58747,Electricity (Maine|N\.?H)|Provider Power,2016,Spark / Via
+73,59620,Verde Energy,2009,Verde Energy
+73,59620,Verde Energy,2017,Spark / Via
+74,55815 59809,IDT Energy|Residents Energy,2004,Genie (IDT)
+75,59059,Town ?Square Energy,2010,Town Square
+75,59059,Town ?Square Energy,2017,Genie (IDT)
+76,56286,^Frontier Utilities,2008,Frontier Utilities
+76,56286,^Frontier Utilities,2020,NextEra Energy
+77,,Starion Energy,2009,Starion
+78,,SFE Energy,2012,SFE Energy
+79,,Liberty Power,2002,Liberty Power
+80,,Clearview E,2008,Clearview

@@ -1,0 +1,17 @@
+utility_id_eia,first_year,last_year,holder,country,foreign_stake_pct,pct_of_customers_affected,company_or_note
+13998,2022,2023,Brookfield,Canada,19.9,100,Ohio Edison (ATSI)
+3755,2022,2023,Brookfield,Canada,19.9,100,Cleveland Electric (ATSI)
+18997,2022,2023,Brookfield,Canada,19.9,100,Toledo Edison (ATSI)
+14716,2022,2023,Brookfield,Canada,19.9,100,Penn Power (ATSI)
+12390,2022,2023,Brookfield,Canada,19.9,100,Met-Ed (MAIT)
+14711,2022,2023,Brookfield,Canada,19.9,100,Penelec (MAIT)
+13998,2024,,Brookfield,Canada,49.9,100,Ohio Edison (ATSI)
+3755,2024,,Brookfield,Canada,49.9,100,Cleveland Electric (ATSI)
+18997,2024,,Brookfield,Canada,49.9,100,Toledo Edison (ATSI)
+14716,2024,,Brookfield,Canada,49.9,100,Penn Power (ATSI)
+12390,2024,,Brookfield,Canada,49.9,100,Met-Ed (MAIT)
+14711,2024,,Brookfield,Canada,49.9,100,Penelec (MAIT)
+66101,2024,,Brookfield,Canada,49.9,,"FirstEnergy Pennsylvania from 2024; only the former Met-Ed, Penelec and Penn Power customers count"
+14006,2025,,"KKR (US) and PSP Investments (Canada), 50/50",US/Canada,9.95,100,"Ohio Power (AEP Ohio Transmission Co); 19.9% held jointly, half counted as foreign"
+9324,2025,,"KKR (US) and PSP Investments (Canada), 50/50",US/Canada,9.95,100,"Indiana Michigan Power (I&M Transmission Co); 19.9% held jointly, half counted as foreign"
+4922,2025,,CDPQ,Canada,30.0,100,"AES Ohio, stake in the distribution utility"

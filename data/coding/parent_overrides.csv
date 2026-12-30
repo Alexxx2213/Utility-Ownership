@@ -1,0 +1,66 @@
+pattern,first_year,last_year,ultimate_parent,control_country,parent_type,ownership_pct,note
+^Niagara Mohawk Power,1999,2001,"Niagara Mohawk Holdings (self, listed)",US,strategic_listed,,National Grid closed 2002-01-31; 2000-01 text describes the pending deal
+^UGI Utilities,1990,2100,UGI Corp.,US,strategic_listed,,text 'N/A' in some years; UGI Corp. owns 100%
+^Cleveland Electric,2025,2025,FirstEnergy,US,strategic_listed,,2025 page 102 text only gives respondent name
+^(Wisconsin Power and Light|Interstate Power|IES Utilities|South Beloit),1998,2100,Alliant Energy,US,strategic_listed,,text only refers to 10-K; Interstate Energy Corp (renamed Alliant 1999) formed 1998-04
+^Duke Energy Carolinas,1994,2005,Duke Energy,US,strategic_listed,,respondent was itself Duke Power/Duke Energy Corp (listed) until 2006 holdco restructuring
+"^(ALLETE|Superior Water, Light)",2025,2025,Alloy Parent (GIP/BlackRock 60% + CPP Investments 40%),US,infra_fund,100.0,"taken private 2025-12-15 (deal 43); GIP controls, CPP 40% foreign minority"
+^Public Service Electric and Gas,1994,1994,PSEG,US,strategic_listed,,text refers to 10-K
+^NSTAR Electric,2021,2021,Eversource (Northeast Utilities),US,strategic_listed,,2021 XBRL text truncated (name missing)
+^(Columbus Southern|Appalachian Power|Kentucky Power),1994,2100,American Electric Power,US,strategic_listed,,AEP operating company; some years text omits AEP name
+^New York State Electric,1998,2007,Energy East,US,strategic_listed,,Energy East holdco formed 1998; text refers to 10-K
+^Consolidated Water Power,1994,1999,Consolidated Papers Inc.,US,industrial,,Stora Enso bought Consolidated Papers 2000-08
+^Alcoa Power Generating|^Yadkin|^Long Sault|^Alcoa Generating,1990,2100,Alcoa,US,industrial,,Aluminum Company of America
+^Portland General Electric,1994,1996,"Portland General Corp. (self, listed)",US,strategic_listed,,Enron bought PGC 1997-07
+^Portland General Electric,2006,2100,"Portland General Electric (self, listed)",US,strategic_listed,,Enron shares cancelled and PGE stock distributed 2006-04-03
+^Ohio Valley Electric|^Indiana-Kentucky Electric,1990,2100,"OVEC sponsoring utilities (AEP largest, ~43%)",US,utility_jv,,utility JV
+"^Electric Energy, Inc",1990,2100,"Electric Energy Inc. (utility JV, Ameren-led)",US,utility_jv,,utility JV
+^Maine Electric Power,2008,2100,Iberdrola S.A.,Spain,strategic_listed,78.28,CMP holds 78.28% voting stock
+^Duquesne Light,2007,2012,,,,64.34,Macquarie-affiliated DUET+CLH+GIF2 = 64.34% of DQE Holdings (page 102)
+^Duquesne Light,2013,2016,,,,37.06,"Macquarie-affiliated CLH+GIF2 = 37.06%, largest bloc; GIC/Epsom 31.01% (page 102)"
+^Duquesne Light,2017,2100,,,,44.39,GIC/Epsom 44.39% largest; no majority holder. Who is behind Three Rivers Utility Holdings (30.43%) and AIA Montana (25.18%) not checked
+^Puget Sound Energy,2009,2018,,,,not known,"consortium: Macquarie funds + CPPIB, bcIMC, AIMCo (deal 18); Macquarie share not on page 102"
+^Tucson Electric,1997,1997,"Tucson Electric Power (self, listed)",US,strategic_listed,,UniSource holdco effective 1998-01-01
+^(Mt. Carmel|Northwestern Wisconsin Electric),1990,2100,SELF,US,self,,small locally owned utility
+^Massachusetts Electric,2017,2019,National Grid plc,UK,strategic_listed,,page 102 empty these years; National Grid before and after
+^Emera Maine|^Versant,2021,2100,ENMAX Corp. (City of Calgary),Canada,other_public_owner,,no page-102 XBRL rows 2021+; ENMAX owner since 2020-03-24 (deal 36)
+^Alaska Electric Light,2014,2100,Avista,US,strategic_listed,,Avista bought AERC 2014-07
+^Electric Transmission Texas|^ETT,1990,2100,ETT (AEP 50% / Berkshire Hathaway Energy 50% JV),US,utility_jv,,JV
+^South Carolina Electric,1994,2018,SCANA,US,strategic_listed,,Dominion closed 2019-01-01
+^Cheyenne Light,2005,2100,Black Hills Corp.,US,strategic_listed,,Black Hills bought from Xcel 2005-01
+^MDU Resources,1990,2100,MDU Resources,US,strategic_listed,,respondent is/was the listed MDU Resources Group (holdco reorg 2019)
+^Nantucket Electric,1996,2100,National Grid plc,UK,strategic_listed,,NEES sub since 1996; National Grid from 2000
+^AROOSTOOK VALLEY,1994,1998,Central Maine Power / CMP Group,US,strategic_listed,,CMP owns 100%
+^(Avista Corporation|Maine Public Service|Northern States Power Company \(Minnesota\)|PACIFIC GAS AND ELECTRIC|San Diego Gas),1994,1996,SELF,US,self,,page 102 not applicable / pre-holdco
+^(Big Rivers|Buckeye Power),1990,2100,Member-owned cooperative,US,cooperative,,cooperative
+^Blackstone Valley,1994,1999,Eastern Utilities Associates,US,strategic_listed,,EUA subsidiary
+^IES Utilities,1994,1997,IES Industries,US,strategic_listed,,IES Industries holdco
+^Northern States Power Company \(Wisconsin,1990,1999,"Northern States Power (self, listed)",US,strategic_listed,,NSP-MN owns 100%
+^PPL Electric,1995,1999,PPL,US,strategic_listed,,PP&L Resources holdco formed 1995-04
+^South Beloit,1994,1997,WPL Holdings,US,strategic_listed,,WP&L sub
+^Upper Peninsula Power,1994,1997,Upper Peninsula Energy Corp. (listed),US,strategic_listed,,UPEN holdco until 1998 WPS merger
+^Sharyland,2010,2100,Sharyland Utilities (Hunt family),US,other_private,,Hunt family
+^(International Transmission|ITC Great Plains|ITC Interconnection|ITC Midwest|Michigan Electric Transmission),2016,2016,Fortis Inc.,Canada,strategic_listed,,Fortis closed 2016-10-14 (deal 32)
+^International Transmission,1990,2002,DTE Energy,US,strategic_listed,,DTE sold ITC 2003-02-28
+^International Transmission,2003,2004,ITC Holdings (KKR/Trimaran funds),US,private_equity,,PE-owned until 2005 IPO
+^International Transmission,2005,2015,ITC Holdings,US,strategic_listed,,listed 2005-07
+^ITC Midwest,2007,2015,ITC Holdings,US,strategic_listed,,bought IPL transmission 2007-12
+^Michigan Electric Transmission,2002,2005,Trans-Elect / Michigan Transco Holdings (private),US,other_private,,CMS sold METC 2002-05
+^Michigan Electric Transmission,2006,2015,ITC Holdings,US,strategic_listed,,ITC bought METC 2006-10
+^Holyoke Power and Electric,1990,2100,Eversource (Northeast Utilities),US,strategic_listed,,Holyoke Water Power sub (SEC Ex21 cross-check)
+^Maine Electric Power,1994,1997,"Central Maine Power (self, listed)",US,strategic_listed,78.28,CMP majority owner
+^Maine Electric Power,1998,2007,Energy East,US,strategic_listed,78.28,CMP majority owner (SEC Ex21 cross-check)
+^The Narragansett Electric,2022,2022,PPL,US,strategic_listed,,PPL closed 2022-05-25 (deal 37); 2022 page 102 text still names National Grid
+^Safe Harbor Water Power,1990,2100,Utility JV (several utility owners),mixed,utility_jv,,JV
+^missing respondent 517,2017,2018,Cube Hydro (I Squared Capital),US,infra_fund,,page 102 names Cube Hydro Carolinas; I Squared was owner until OPG deal
+^missing respondent 517,2019,2100,Ontario Power Generation (Province of Ontario),Canada,other_public_owner,,"OPG finalized Cube Hydro acquisition by 2019-10-08 (OPG release, prnewswire 300933990); seller I Squared"
+^Smoky Mountain Transmission,2012,2100,Brookfield Renewable + Brookfield-managed institutional fund,Canada,infra_fund,,"Brookfield bought Alcoa's Tapoco hydro + 86 miles of related transmission, closed by 2012-11-15 (Brookfield release 2012-06-29; Power Engineering 2012-11-15); Brookfield Renewable ~25%, rest a Brookfield Asset Management fund"
+^dcr transmission,2018,2100,DCR Transmission JV (led by Lotus Infrastructure Partners),US,infra_fund,,IREI 2024-06-14: DCRT is a JV led by affiliates of Lotus Infrastructure Partners; other JV partners and shares not checked
+^bear valley electric,2020,2100,American States Water,US,strategic_listed,,BVES split from Golden State Water into a separate AWR subsidiary in 2020; page 102 empty (not checked in a document)
+^Pike County Light,2004,2004,Consolidated Edison,US,strategic_listed,,2005 page 102: O&R owns 100%; O&R part of Con Ed since 1999
+(\bEMC\b|E\.M\.C\.),1990,2100,Member-owned cooperative,US,cooperative,,electric membership corporation = cooperative
+^California Power Exchange|^GRIDAMERICA,1990,2100,Market operator / ITC (non-profit or independent),US,nonprofit,,not a utility with an owner of interest
+^Hermiston Generating,1990,2100,Utility JV (several utility owners),mixed,utility_jv,,50/50 generation partnership (PacifiCorp one partner)
+^DTE Electric,1995,1995,SELF,US,self,,"1995 page 102: no controlling corporation at 1995-12-31; DTE Energy became parent 1996-01-01 (FY1995 10-K was filed jointly, after that date)"
+^The Empire District,2016,2016,SELF,US,self,,"Algonquin closed 2017-01-01 (deal 33), so still independent at 2016 year-end"
+^ALLETE,2023,2024,SELF,US,self,,listed until take-private closed 2025-12-15 (deal 43)

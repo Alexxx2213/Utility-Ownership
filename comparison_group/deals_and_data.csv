@@ -1,0 +1,78 @@
+deal_id,year,utility,states,direction,eia_utility_ids,price_years_before,price_years_after,reliability_years_before,reliability_years_after,price_usable,reliability_usable,retail_choice,other_control_change_within_3_years,rate_freeze,note,comparison_never_sold,comparison_not_sold_in_window
+7,2001,Bangor Hydro,ME,US to foreign,1179,0,12,0,13,N,N,Y,,Not checked,,,
+96,2001,"GPU (JCP&L, Met-Ed, Penelec) to FirstEnergy","NJ, PA",US to US,9726; 12390; 14711,0,24,0,13,N,N,Y,,Not checked,,,
+N01,2001,"IPALCO Enterprises (Indianapolis Power & Light, now AES Indiana)",IN,US to US,9273,0,24,0,13,N,N,N,,Not checked,,,
+8,2002,Niagara Mohawk,NY,US to foreign,13573,1,23,0,13,N,N,Y,,Not checked,,,
+9,2002,LG&E / KU,KY,Foreign to foreign,10171; 11249,1,23,0,13,N,N,N,,Not checked,,,
+97,2002,RGS Energy (RG&E) to Energy East,NY,US to US,16183,1,23,0,13,N,N,Y,,Not checked,,,
+98,2002,"Conectiv (Delmarva, ACE) to Pepco Holdings","DE, MD, NJ, VA",US to US,5027; 963,1,23,0,13,N,N,Y,,Not checked,,,
+N02,2002,Montana Power transmission and distribution business,MT,US to US,12825,1,23,0,13,N,N,N,,Not checked,,,
+N57,2002,Michigan Electric Transmission (METC),MI,US to US,,,,,,,,,,,transmission only,,
+100,2003,CILCORP (CILCO) to Ameren,IL,US to US,3252,2,6,0,0,N,N,Y,,Not checked,,,
+102,2003,"Citizens Communications Arizona electric & gas to UniSource (UNS Electric, UNS Gas)",AZ,US to US,3611 (AZ only); 19728,2,22,0,13,N,N,N,,Not checked,,,
+N58,2003,International Transmission (ITC),MI,US to US,,,,,,,,,,,transmission only,,
+103,2004,Illinois Power to Ameren,IL,US to US,9208,3,5,0,0,Y,N,Y,,Limit already existed (law or earlier rate settlement),,15,27
+N48,2004,Connecticut Valley Electric,NH,US to US,4184,3,0,0,0,N,N,Y,,Terms not located,,,
+106,2005,"Cheyenne Light, Fuel & Power to Black Hills",WY,US to US,3461,4,20,0,13,Y,N,N,,Terms not located,,39,65
+107,2005,TNP Enterprises (Texas-New Mexico Power) to PNM Resources,"TX, NM",US to US,40051,4,1,0,13,N,N,N,,Freeze or stay-out set by the deal,,,
+108,2006,"Cinergy (CG&E, PSI, ULH&P) to Duke Energy","OH, IN, KY",US to US,3542; 15470; 19446,5,19,0,13,Y,N,N,,Terms not located,,39,64
+11,2006,PacifiCorp,"OR, UT, WY, WA, ID, CA",Foreign to US,14354,5,19,0,13,Y,N,N,,No freeze found in what was read,,39,64
+N49,2006,Cap Rock Energy,TX,US to US,3109,5,3,0,0,Y,N,,,No freeze found in what was read,,39,64
+N59,2006,Michigan Electric Transmission (METC),MI,US to US,,,,,,,,,,,transmission only,,
+N64,2006,"Portland General Electric (spin-off to creditors, listed again)",OR,US to US,15248,5,19,0,13,Y,N,N,,No freeze: the document shows this,,39,64
+111,2007,"Peoples Energy (Peoples Gas, North Shore Gas) to WPS Resources (Integrys)",IL,US to US,,,,,,,,,,,gas utilities only,,
+13,2007,Duquesne Light,PA,US to foreign,5487,6,18,0,13,Y,N,Y,,Freeze or stay-out set by the deal,,19,34
+14,2007,"KeySpan: Brooklyn Union, KeySpan LI, Boston Gas, Colonial Gas","NY, MA",US to foreign,10304,0,0,0,0,N,N,,,Freeze or stay-out set by the deal,,,
+15,2007,Green Mountain Power,VT,US to foreign,7601,6,18,0,13,Y,N,N,,No freeze found in what was read,,39,64
+67,2007,TXU (incl. Oncor) to Energy Future Holdings LBO,TX,US to US,19327; 44372,3,0,0,13,N,N,,,No freeze: the document shows this,,,
+N60,2007,Interstate Power & Light transmission (ITC Midwest),"IA, MN, IL",US to US,,,,,,,,,,,sale of transmission lines only,,
+113,2008,Aquila Missouri electric to Great Plains Energy (KCP&L GMO),MO,US to US,12698 (MO only),7,17,0,13,Y,N,N,,No freeze found in what was read,,40,64
+114,2008,Aquila Colorado electric + IA/KS/NE/CO gas to Black Hills,"CO, IA, KS, NE",US to US,12698 (CO only); 56146,7,17,0,13,Y,N,N,,No freeze found in what was read,,40,64
+16,2008,"Energy East: CMP, NYSEG, RG&E, CNG, Southern CT Gas, Berkshire Gas","ME, NY, CT, MA",US to foreign,13511; 16183; 3266,7,17,0,13,Y,N,Y,,Freeze or stay-out set by the deal,,18,26
+117,2009,Florida Public Utilities to Chesapeake Utilities,FL,US to US,6457,8,16,0,13,Y,N,N,,Terms not located,,46,69
+18,2009,Puget Sound Energy,WA,US to foreign,15500,8,16,0,13,Y,N,N,,No freeze found in what was read,,46,69
+19,2010,LG&E / KU,KY,Foreign to US,10171; 11249,9,15,0,13,Y,N,N,,Freeze or stay-out set by the deal,,46,70
+21,2010,Maine Public Service,ME,US to foreign,11522,0,0,0,1,N,N,Y,,Freeze or stay-out set by the deal,,,
+N50,2010,Cap Rock Energy,TX,US to US,3109; 17008,9,4,0,2,Y,N,,,Terms not located,,46,70
+118,2011,"Allegheny Energy (West Penn, Mon Power, Potomac Edison) to FirstEnergy","PA, WV, MD, VA",US to US,20387; 12796; 15263,10,14,0,13,Y,N,Y,,Freeze or stay-out set by the deal,,9,13
+52,2011,"California Pacific Electric (CalPeco), Lake Tahoe",CA,US to foreign,17166 (CA only); 57483,10,14,0,13,Y,N,N,,No freeze: the document shows this,,46,68
+N03,2011,"DPL Inc. (Dayton Power & Light, now AES Ohio)",OH,US to US,4922,10,14,0,13,Y,N,Y,,Limit already existed (law or earlier rate settlement),,9,13
+120,2012,Constellation Energy (BGE) to Exelon,MD,US to US,1167,11,13,0,13,Y,N,Y,,No freeze found in what was read,,9,12
+121,2012,NSTAR to Northeast Utilities (Eversource),MA,US to US,1998; 2886; 4089; 54913,11,13,0,13,Y,N,Y,,Freeze or stay-out set by the deal,,9,12
+122,2012,"Progress Energy (PEC, PEF) to Duke Energy","NC, SC, FL",US to US,3046; 6455,11,13,0,13,Y,N,N,,No freeze found in what was read,,45,68
+23,2012,Central Vermont Public Service,VT,US to foreign,3292; 7601,11,13,0,13,Y,N,N,,No freeze found in what was read,,45,68
+24,2012,Granite State Electric + EnergyNorth Gas,NH,Foreign to foreign,26510,11,13,0,13,Y,N,Y,,Terms not located,,9,12
+124,2013,"NV Energy (Nevada Power, Sierra Pacific) to MidAmerican (Berkshire)",NV,US to US,13407; 17166 (NV only),12,12,0,12,Y,N,N,,No freeze found in what was read,,45,66
+27,2013,Central Hudson,NY,US to foreign,3249,12,12,0,11,Y,N,Y,,Freeze or stay-out set by the deal,,9,10
+N117,2013,DATC Path 15,CA,US to US,,,,,,,,,,,transmission only,,
+126,2014,Alaska Electric Light & Power to Avista,AK,US to US,213,13,11,1,11,Y,N,N,,Terms not located,,45,67
+28,2014,UNS Energy / Tucson Electric,AZ,US to foreign,19728; 24211,13,11,1,11,Y,N,N,,No freeze found in what was read,,45,67
+55,2014,Upper Peninsula Power Co (UPPCO),MI,US to foreign,19578,13,11,1,11,Y,N,N,,No freeze found in what was read,,45,67
+127,2015,"Integrys (WPS, Peoples Gas, MERC, MGU, UPPCO already sold) to Wisconsin Energy (WEC)","WI, IL, MN, MI",US to US,20860,14,10,2,10,Y,N,N,,Freeze or stay-out set by the deal,,44,63
+29,2015,"UIL: United Illuminating, CNG, SCG, Berkshire Gas","CT, MA",US to foreign,19497,14,10,2,10,Y,N,Y,,Freeze or stay-out set by the deal,,12,20
+128,2016,"Pepco Holdings (Pepco, Delmarva, ACE) to Exelon","DC, MD, DE, NJ",US to US,15270; 5027; 963,15,9,3,9,Y,Y,Y,,No freeze: the document shows this,,14,24
+30,2016,Cleco,LA,US to foreign,3265,15,9,3,9,Y,Y,N,,Freeze or stay-out set by the deal,,43,63
+31,2016,"TECO Energy: Tampa Electric, Peoples Gas, New Mexico Gas","FL, NM",US to foreign,18454,15,9,3,9,Y,Y,N,,Limit already existed (law or earlier rate settlement),,43,63
+32,2016,ITC Holdings (transmission),"MI, IA, MN, others",US to foreign,,,,,,,,,,,transmission only,,
+N24,2016,Pike County Light & Power,PA,US to US,15045,15,9,3,9,Y,Y,Y,,No freeze found in what was read,,14,24
+33,2017,Empire District Electric,"MO, KS, OK, AR",US to foreign,5860,16,8,4,8,Y,Y,N,,Freeze or stay-out set by the deal,,43,64
+134,2018,Westar Energy + Great Plains Energy to Evergy,"KS, MO",US to US,22500; 10005; 10000; 12698,17,7,5,7,Y,Y,N,,Freeze or stay-out set by the deal,,43,65
+71,2018,Oncor (80%),TX,US to US,44372,1,0,5,7,N,Y,Y,,Freeze or stay-out set by the deal,,,
+137,2019,Gulf Power to NextEra,FL,US to US,7801,18,2,6,2,N,N,N,,No freeze found in what was read,,,
+138,2019,"SCANA (SCE&G, PSNC) to Dominion","SC, NC",US to US,17539,18,6,6,6,Y,Y,N,,Freeze or stay-out set by the deal,,44,67
+139,2019,Vectren to CenterPoint,"IN, OH",US to US,17633,18,6,6,6,Y,Y,N,,No freeze found in what was read,,44,67
+57,2019,Puget Sound Energy (Puget Holdings) - Macquarie exit,WA,Foreign to foreign,15500,18,6,6,6,Y,Y,N,,Terms not located,,44,67
+N52,2019,InfraREIT,TX,US to US,,,,,,,,,,,transmission only,,
+N61,2019,Trans Bay Cable,CA,US to US,,,,,,,,,,,transmission only,,
+36,2020,Emera Maine (renamed Versant Power),ME,Foreign to foreign,1179,7,5,7,5,Y,Y,Y,,Freeze or stay-out set by the deal,,16,30
+73,2020,El Paso Electric,"TX, NM",US to US,5701,19,5,7,5,Y,Y,N,,No freeze found in what was read,,44,68
+N63,2020,Wind Energy Transmission Texas,TX,Foreign to foreign,,,,,,,,,,,transmission only,,
+58,2021,Upper Peninsula Power Co (UPPCO),MI,Foreign to foreign,19578,20,4,8,4,Y,Y,N,,Freeze or stay-out set by the deal,,44,68
+N62,2021,GridLiance,"KS, OK, MO, IL, KY, NV",US to US,,,,,,,,,,,transmission only,,
+37,2022,Narragansett Electric (now Rhode Island Energy),RI,Foreign to US,13214,21,3,9,3,Y,Y,Y,,Freeze or stay-out set by the deal,,16,26
+N23,2022,"Corning Natural Gas Holding (Corning, Pike County Light & Power, Leatherstocking)","NY, PA",US to US,15045,21,3,9,3,Y,Y,Y,,Terms not located,,16,26
+43,2025,ALLETE / Minnesota Power,"MN, WI",US to foreign,12647; 18336,24,0,12,0,N,N,N,,Not checked,,,
+N123,2025,DATC Path 15,CA,US to US,,,,,,,,,,,transmission only,,
+145,2026,NorthWestern + Black Hills merger,"MT, SD, NE, CO, WY, AR, IA, KS",US to US,12825; 13809; 19545; 3461; 56146,25,0,13,0,N,N,N,,Not checked,,,
+45,2026,"AES (AES Indiana, AES Ohio)","IN, OH",US to foreign,4922; 9273,25,0,13,0,N,N,Y,,Not checked,,,
+N10,2026,Cleco,LA,Foreign to US,3265,25,0,13,0,N,N,N,,Not checked,,,

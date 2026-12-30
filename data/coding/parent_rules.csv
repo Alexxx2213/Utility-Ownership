@@ -1,0 +1,194 @@
+pattern,ultimate_parent,control_country,parent_type,first_year,last_year
+national grid,National Grid plc,UK,strategic_listed,2000,2100
+niagara mohawk holdings,National Grid plc,UK,strategic_listed,2002,2100
+keyspan,National Grid plc,UK,strategic_listed,2007,2100
+new england electric system|\\bnees\\b|eastern utilities associates,National Grid plc,UK,strategic_listed,2000,2100
+iberdrola|avangrid,Iberdrola S.A.,Spain,strategic_listed,2008,2100
+energy east,Iberdrola S.A.,Spain,strategic_listed,2008,2100
+uil holdings,Iberdrola S.A.,Spain,strategic_listed,2016,2100
+\bfortis\b|fortisus,Fortis Inc.,Canada,strategic_listed,2013,2100
+\benmax\b,ENMAX Corp. (City of Calgary),Canada,other_public_owner,2020,2100
+\bemera\b|bhe holdings,Emera Inc.,Canada,strategic_listed,2001,2100
+gaz m[ée]tro|[ée]nergir|noverco|northern new england energy,Energir (Gaz Metro),Canada,strategic_private,1986,2100
+scottish ?power,ScottishPower plc,UK,strategic_listed,1999,2005
+\be\.? ?on\b,E.ON AG,Germany,strategic_listed,2002,2010
+\bpower ?gen\b(?!erat),PowerGen plc,UK,strategic_listed,2000,2001
+algonquin|liberty utilities,Algonquin Power & Utilities,Canada,strategic_listed,2010,2100
+altagas,AltaGas Ltd.,Canada,strategic_listed,2012,2100
+enbridge,Enbridge Inc.,Canada,strategic_listed,2000,2100
+transcanada|\btcpl\b|tc energy,TransCanada (TC Energy),Canada,strategic_listed,1990,2100
+balfour beatty,Balfour Beatty Infrastructure Partners,UK,infra_fund,2014,2100
+\baxium\b|axinfra,Axium Infrastructure,Canada,infra_fund,2014,2100
+puget holdings|puget equico|puget intermediate,Puget Holdings (Macquarie-led consortium),Australia,infra_fund,2009,2018
+puget holdings|puget equico|puget intermediate,Puget Holdings (Canadian pension consortium),Canada,infra_fund,2019,2100
+epsom investment|gic/,"DQE Holdings consortium (GIC largest, 44.39%)",Singapore,sovereign_fund,2017,2100
+macquarie|duet investment|dqe holdings,Macquarie-led consortium,Australia,infra_fund,2007,2100
+cleco (partners|group|corporate holdings),Cleco Partners (Macquarie-led consortium),Australia,infra_fund,2016,2100
+billerud,Billerud AB,Sweden,industrial,2022,2100
+\bomya\b,Omya AG,Switzerland,industrial,1990,2100
+shell new energies|edf renewables,Shell / EDF Renewables JV,UK/France,strategic_listed,2018,2100
+cube hydro,Cube Hydro (I Squared Capital; OPG from 2019 - unverified),US,infra_fund,2014,2100
+upper peninsula power holding,Axium Infrastructure,Canada,infra_fund,2021,2100
+teco holdings,Emera Inc.,Canada,strategic_listed,2016,2100
+central maine power,Iberdrola S.A.,Spain,strategic_listed,2008,2100
+atlantic path 15|atlantic holdings path|atlantic power,Atlantic Power Corp.,US,strategic_listed,2004,2012
+starwood energy|seif/|meads investment|lotus predecessor,Starwood Energy Infrastructure Fund (now Lotus),US,infra_fund,2005,2100
+terra-gen|terra-power,Terra-Gen (Energy Capital Partners),US,private_equity,2010,2100
+sempra,Sempra,US,strategic_listed,1998,2100
+energy future|\befh\b|texas energy future,Energy Future Holdings (KKR/TPG/GS),US,private_equity,2007,2017
+infrastructure investments fund|\biif\b|sun jupiter,Infrastructure Investments Fund (IIF),US,infra_fund,2020,2100
+steelriver,SteelRiver Infrastructure,US,infra_fund,2008,2100
+gridliance,GridLiance (Blackstone-backed),US,private_equity,2014,2020
+\bls power\b|lsp transmission,LS Power,US,private_equity,1990,2100
+laurel hill|sw acquisition,SW Acquisition (Laurel Hill Capital et al.),US,private_equity,2000,2005
+transource,American Electric Power,US,strategic_listed,2012,2100
+alaska energy and resource,Avista,US,strategic_listed,2014,2100
+alaska energy and resource,Alaska Energy and Resources Co.,US,other_private,1990,2013
+commonwealth edison company,Exelon,US,strategic_listed,2000,2100
+commonwealth edison company,Unicom,US,strategic_listed,1994,1999
+orange and rockland|orange & rockland,Consolidated Edison,US,strategic_listed,1999,2100
+orange and rockland|orange & rockland,Orange and Rockland Utilities,US,strategic_listed,1990,1998
+central and south west,Central and South West Corp.,US,strategic_listed,1990,1999
+metropolitan edison|pennsylvania electric,FirstEnergy,US,strategic_listed,2002,2100
+metropolitan edison|pennsylvania electric,GPU Inc.,US,strategic_listed,1990,2001
+ugi corp,UGI Corp.,US,strategic_listed,1990,2100
+mdu resources|mdu energy capital,MDU Resources,US,strategic_listed,1990,2100
+interstate energy|wpl holdings|ies industries,Alliant Energy,US,strategic_listed,1998,2100
+wpl holdings,WPL Holdings,US,strategic_listed,1990,1997
+sigcorp,SIGCORP,US,strategic_listed,1995,1999
+commonwealth energy system,Commonwealth Energy System,US,strategic_listed,1990,1998
+atlantic energy,Atlantic Energy,US,strategic_listed,1990,1997
+eselco,ESELCO,US,strategic_listed,1990,1997
+hawaiian electric company|\bhei\b,Hawaiian Electric Industries,US,strategic_listed,1983,2100
+pnmr,PNM Resources (TXNM),US,strategic_listed,2001,2100
+midamerican funding|mhc inc|midamerican energy holdings|midwest resources,"MidAmerican Energy Holdings (self, listed)",US,strategic_listed,1994,1999
+duke power,Duke Energy,US,strategic_listed,1990,2100
+floria progress,Progress Energy,US,strategic_listed,1990,2012
+pg&e co,PG&E Corp.,US,strategic_listed,1997,2100
+illinois power (holdings|resources),Dynegy,US,strategic_listed,2013,2016
+catalyst energy|catalyst vidalia,Catalyst Energy,US,other_private,1990,2100
+c & t enterprises,C&T Enterprises,US,other_private,1999,2100
+sharyland,Sharyland Utilities (Hunt family),US,other_private,1999,2100
+eastern edison,Eastern Utilities Associates,US,strategic_listed,1990,1999
+oxbow,Oxbow,US,other_private,1990,2100
+phelps dodge,Phelps Dodge / Freeport,US,industrial,1990,2100
+baycorp,BayCorp Holdings,US,other_private,1990,2100
+epi holdings,Entergy,US,strategic_listed,1990,2100
+pjm interconnection,PJM Interconnection (RTO),US,nonprofit,1990,2100
+southern california edison|\bsce\b(?!&),Edison International,US,strategic_listed,1988,2100
+niagara mohawk power,National Grid plc,UK,strategic_listed,2002,2100
+niagara mohawk power,"Niagara Mohawk (self, listed)",US,strategic_listed,1990,2001
+"electric energy, inc","Electric Energy Inc. (utility JV, Ameren-led)",US,utility_jv,1990,2100
+wabash valley power,Wabash Valley Power (cooperative),US,cooperative,1990,2100
+vermont electric power company,VELCO (Vermont utilities JV),US,utility_jv,1990,2100
+enova,Enova Corp.,US,strategic_listed,1996,1997
+valley link transmission,Valley Link (FirstEnergy/Dominion/Transource JV),US,utility_jv,2024,2100
+milliken,Pacolet Milliken,US,other_private,1900,2100
+hydro energy development,Hydro Energy Development Corp.,US,other_private,1990,2100
+connecticut light and power|connecticut light & power,Eversource (Northeast Utilities),US,strategic_listed,1990,2100
+wisconsin public service corp,Integrys (WPS Resources),US,strategic_listed,1994,2014
+wisconsin public service corp,WEC Energy Group,US,strategic_listed,2015,2100
+minnesota power,ALLETE,US,strategic_listed,1990,2100
+northern states power company,Xcel Energy,US,strategic_listed,2000,2100
+northern states power company,"Northern States Power (self, listed)",US,strategic_listed,1990,1999
+dcr transmission,DCR Transmission Holdings (owner unknown),unknown,other_private,2018,2100
+smoky mountain holdings,Smoky Mountain Holdings (Brookfield? - unverified),Canada,infra_fund,2012,2100
+green mountain power,Energir (Gaz Metro),Canada,strategic_private,2007,2100
+berkshire hath|midamerican energy holdings|\bbhe\b(?! holdings),Berkshire Hathaway,US,strategic_listed,2000,2100
+nextera|fpl group,NextEra Energy,US,strategic_listed,1984,2100
+duke energy corporation|duke energy corp|duke energy carolinas|\bduke energy\b,Duke Energy,US,strategic_listed,1997,2100
+exelon,Exelon,US,strategic_listed,2000,2100
+firstenergy|first energy,FirstEnergy,US,strategic_listed,1997,2100
+dominion,Dominion Energy,US,strategic_listed,1983,2100
+american electric power|\baep\b,American Electric Power,US,strategic_listed,1906,2100
+entergy,Entergy,US,strategic_listed,1949,2100
+southern company|the southern co,Southern Company,US,strategic_listed,1945,2100
+"xcel energy|northern states power company.{0,40}(holding|parent)",Xcel Energy,US,strategic_listed,2000,2100
+new century energies,New Century Energies,US,strategic_listed,1997,1999
+ameren,Ameren,US,strategic_listed,1997,2100
+\bppl\b|pp&l resources,PPL,US,strategic_listed,1995,2100
+public service enterprise|\bpseg\b,PSEG,US,strategic_listed,1986,2100
+consolidated edison|con edison,Consolidated Edison,US,strategic_listed,1998,2100
+eversource|northeast utilities,Eversource (Northeast Utilities),US,strategic_listed,1966,2100
+\bnstar\b,NSTAR,US,strategic_listed,1999,2011
+unitil,Unitil,US,strategic_listed,1984,2100
+black hills,Black Hills Corp.,US,strategic_listed,1990,2100
+pinnacle west,Pinnacle West,US,strategic_listed,1985,2100
+dte energy|dte electric,DTE Energy,US,strategic_listed,1996,2100
+cms energy,CMS Energy,US,strategic_listed,1987,2100
+alliant,Alliant Energy,US,strategic_listed,1998,2100
+wec energy|wisconsin energy corp,WEC Energy Group,US,strategic_listed,1986,2100
+integrys|wps resources,Integrys (WPS Resources),US,strategic_listed,1994,2014
+upper peninsula power holding,Balfour Beatty Infrastructure Partners,UK,infra_fund,2014,2020
+evergy,Evergy,US,strategic_listed,2018,2100
+great plains energy,Great Plains Energy,US,strategic_listed,2001,2017
+westar|western resources,Westar Energy,US,strategic_listed,1990,2017
+oge energy,OGE Energy,US,strategic_listed,1996,2100
+centerpoint|reliant energy|houston industries,CenterPoint Energy,US,strategic_listed,1990,2100
+\bnisource|nipsco industries,NiSource,US,strategic_listed,1988,2100
+vectren,Vectren,US,strategic_listed,2000,2018
+\baes\b|the aes corporation,AES Corp.,US,strategic_listed,1990,2100
+pnm resources|txnm,PNM Resources (TXNM),US,strategic_listed,2001,2100
+tnp enterprises,TNP Enterprises,US,strategic_listed,1990,1999
+idacorp,IDACORP,US,strategic_listed,1998,2100
+edison international|scecorp,Edison International,US,strategic_listed,1988,2100
+pg&e corp,PG&E Corp.,US,strategic_listed,1997,2100
+enova|pacific enterprises,Sempra,US,strategic_listed,1998,2100
+hawaiian electric industries,Hawaiian Electric Industries,US,strategic_listed,1983,2100
+allete|minnesota power.*holding,ALLETE,US,strategic_listed,1990,2100
+otter tail,Otter Tail Corp.,US,strategic_listed,2009,2100
+mge energy,MGE Energy,US,strategic_listed,2002,2100
+progress energy|florida progress|carolina power & light.*holding|cp&l energy,Progress Energy,US,strategic_listed,1990,2012
+allegheny energy|allegheny power system,Allegheny Energy,US,strategic_listed,1925,2010
+constellation energy,Constellation Energy,US,strategic_listed,1999,2100
+"pepco holdings|potomac electric power company.{0,60}parent",Pepco Holdings,US,strategic_listed,2002,2015
+conectiv,Pepco Holdings,US,strategic_listed,2002,2015
+conectiv,Conectiv,US,strategic_listed,1998,2001
+cinergy,Cinergy,US,strategic_listed,1994,2005
+sierra pacific resources|nv energy|nve holdings,NV Energy (Sierra Pacific Resources),US,strategic_listed,1990,2013
+unisource energy|uns energy,UniSource Energy (UNS),US,strategic_listed,1998,2013
+teco energy,Emera Inc.,Canada,strategic_listed,2016,2100
+teco energy,TECO Energy,US,strategic_listed,1981,2015
+ch energy|central hudson,CH Energy Group,US,strategic_listed,1999,2012
+energy east|rgs energy|cmp group,Energy East,US,strategic_listed,1998,2007
+uil holdings,UIL Holdings,US,strategic_listed,2000,2015
+keyspan,KeySpan,US,strategic_listed,1998,2006
+new england electric system|\bnees\b,New England Electric System,US,strategic_listed,1926,1999
+eastern utilities associates,Eastern Utilities Associates,US,strategic_listed,1926,1999
+itc holdings,ITC Holdings,US,strategic_listed,2003,2015
+duquesne light holdings|\bdqe\b,DQE / Duquesne Light Holdings,US,strategic_listed,1989,2006
+puget energy|puget holdings|puget equico,"Puget Energy (self, listed)",US,strategic_listed,2001,2008
+txu|texas utilities,TXU,US,strategic_listed,1990,2006
+lg&e energy|lge energy|lg&e and ku energy|ku energy,LG&E Energy / KU Energy,US,strategic_listed,1990,1999
+dpl inc,DPL Inc.,US,strategic_listed,1986,2011
+ipalco,IPALCO,US,strategic_listed,1990,2000
+empire district,Empire District Electric,US,strategic_listed,1990,2016
+cleco corporation|cleco corp,Cleco Corp.,US,strategic_listed,1999,2015
+scana,SCANA,US,strategic_listed,1984,2018
+green mountain power,Green Mountain Power Corp.,US,strategic_listed,1990,2006
+central vermont public service,Central Vermont Public Service,US,strategic_listed,1990,2011
+maine & maritimes|maine and maritimes,Maine & Maritimes,US,strategic_listed,2003,2009
+bangor hydro,Bangor Hydro-Electric (self),US,strategic_listed,1990,2000
+illinova|dynegy,Illinova / Dynegy,US,strategic_listed,1994,2004
+cilcorp,CILCORP,US,strategic_listed,1990,2003
+cipsco,CIPSCO,US,strategic_listed,1990,1997
+unicom,Unicom,US,strategic_listed,1994,2000
+peco energy,PECO Energy,US,strategic_listed,1990,2000
+general public utilities|\bgpu\b,GPU Inc.,US,strategic_listed,1990,2001
+centerior,Centerior Energy,US,strategic_listed,1986,1997
+ohio edison,Ohio Edison,US,strategic_listed,1990,1997
+utilicorp|aquila,UtiliCorp / Aquila,US,strategic_listed,1990,2008
+kansas city power & light|kcp&l,Great Plains Energy,US,strategic_listed,2001,2017
+northwestern,NorthWestern Corp.,US,strategic_listed,1990,2100
+avista,Avista,US,strategic_listed,1990,2100
+el paso electric,El Paso Electric (self),US,strategic_listed,1990,2019
+alcoa,Alcoa,US,industrial,1900,2100
+ohio valley electric,OVEC (sponsoring utilities),US,utility_jv,1900,2100
+citizens energy|citizens enterprises,Citizens Energy Corp.,US,nonprofit,1990,2100
+american transmission company|atc management,American Transmission Co. (utility-owned),US,utility_jv,2000,2100
+pacolet milliken,Pacolet Milliken,US,other_private,1900,2100
+cap rock,Cap Rock Energy,US,other_private,1990,2100
+golden state water|american states water,American States Water,US,strategic_listed,1990,2100
+portland general holdings|enron,Enron,US,strategic_listed,1997,2006
+stora enso,Stora Enso,Finland,industrial,2000,2007
+newpage|verso,NewPage / Verso (paper),US,industrial,2007,2100
