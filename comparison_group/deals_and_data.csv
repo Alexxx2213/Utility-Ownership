@@ -53,7 +53,7 @@ N117,2013,DATC Path 15,CA,US to US,,,,,,,,,,,transmission only,,
 128,2016,"Pepco Holdings (Pepco, Delmarva, ACE) to Exelon","DC, MD, DE, NJ",US to US,15270; 5027; 963,15,9,3,9,Y,Y,Y,,No freeze: the document shows this,,14,24
 30,2016,Cleco,LA,US to foreign,3265,15,9,3,9,Y,Y,N,,Freeze or stay-out set by the deal,,43,63
 31,2016,"TECO Energy: Tampa Electric, Peoples Gas, New Mexico Gas","FL, NM",US to foreign,18454,15,9,3,9,Y,Y,N,,Limit already existed (law or earlier rate settlement),,43,63
-32,2016,ITC Holdings (transmission),"MI, IA, MN, others",US to foreign,,,,,,,,,,,transmission only,,
+32,2016,ITC Holdings (transmission),"MI, IA, MN, IL, MO, KS, OK",US to foreign,,,,,,,,,,,transmission only,,
 N24,2016,Pike County Light & Power,PA,US to US,15045,15,9,3,9,Y,Y,Y,,No freeze found in what was read,,14,24
 33,2017,Empire District Electric,"MO, KS, OK, AR",US to foreign,5860,16,8,4,8,Y,Y,N,,Freeze or stay-out set by the deal,,43,64
 134,2018,Westar Energy + Great Plains Energy to Evergy,"KS, MO",US to US,22500; 10005; 10000; 12698,17,7,5,7,Y,Y,N,,Freeze or stay-out set by the deal,,43,65
